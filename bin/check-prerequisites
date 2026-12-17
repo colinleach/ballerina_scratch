@@ -136,7 +136,7 @@ def main():
 
     roadmap, order = parse_roadmap()
     config = json.loads(CONFIG.read_text())
-    config_concepts = {c["slug"] for c in config["concepts"]}
+    config_concepts = {c["slug"] for c in config.get("concepts", [])}
     exercises = {}  # concept -> config entry
     for ex in config["exercises"].get("concept", []):
         for c in ex["concepts"]:

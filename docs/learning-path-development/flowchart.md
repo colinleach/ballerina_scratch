@@ -1,0 +1,91 @@
+# Concept tree for the Ballerina syllabus
+
+Each box is a concept exercise, and each arrow is labelled with the concept that the exercise it points to teaches.
+An arrow comes from a prerequisite concept's exercise.
+Arrows implied by a longer path are left out: if C needs A and B, and B already needs A, only the arrow from B is drawn.
+
+Green boxes have the concept and its exercise written; white boxes are still planned.
+
+The diagram is generated from `LEARNING_PATH_ROADMAP.md`, which is the source of truth, by the `flowchart` Claude Code skill.
+Don't edit it by hand.
+
+Docs-only concepts have no exercise, so they don't appear, and arrows from them are left out: `xml`.
+
+```mermaid
+graph TD
+
+start(("Start")) --basics--> basics["lasagna"]
+
+basics --booleans--> booleans["annalyns-infiltration"]
+
+booleans --numbers--> numbers["currency-exchange"]
+
+numbers --conditionals--> conditionals["cars-assemble"]
+
+conditionals --strings--> strings["log-levels"]
+
+conditionals --arrays--> arrays["elyses-enchantments"]
+
+arrays --loops--> loops["bird-watcher"]
+
+strings --match--> match["blackjack"]
+
+strings --nil--> nil["name-badges"]
+loops --nil--> nil["name-badges"]
+
+nil --records--> records["need-for-speed"]
+
+records --union-types--> union-types["sorting-room"]
+
+union-types --errors--> errors["factory-sensors"]
+
+strings --tuples--> tuples["tisbury-treasure-hunt"]
+arrays --tuples--> tuples["tisbury-treasure-hunt"]
+
+nil --maps--> maps["inventory-management"]
+
+strings --string-templates--> string-templates["party-robot"]
+
+strings --code-points--> code-points["squeaky-clean"]
+loops --code-points--> code-points["squeaky-clean"]
+
+tuples --function-parameters--> function-parameters["lasagna-master"]
+
+loops --higher-order-functions--> higher-order-functions["cheese-club"]
+
+higher-order-functions --sorting--> sorting["ordering-ordeal"]
+records --sorting--> sorting["ordering-ordeal"]
+
+match --enums--> enums["logs-logs-logs"]
+union-types --enums--> enums["logs-logs-logs"]
+
+loops --decimal--> decimal["interest-is-interesting"]
+
+records --query-expressions--> query-expressions["boutique-suggestions"]
+higher-order-functions --query-expressions--> query-expressions["boutique-suggestions"]
+
+records --tables--> tables["high-score-board"]
+maps --tables--> tables["high-score-board"]
+
+records --readonly--> readonly["authentication-system"]
+maps --readonly--> readonly["authentication-system"]
+
+errors --objects--> objects["jedliks-toys"]
+
+objects --object-types--> object-types["airport-robot"]
+
+maps --json--> json["json-exercise"]
+errors --json--> json["json-exercise"]
+
+nil --regular-expressions--> regular-expressions["regular-chatbot"]
+
+numbers --bitwise-operations--> bitwise-operations["secrets"]
+
+conditionals --recursion--> recursion["pipers-pie"]
+
+string-templates --randomness--> randomness["captains-log"]
+errors --randomness--> randomness["captains-log"]
+
+errors --dates-times--> dates-times["booking-up-for-beauty"]
+string-templates --dates-times--> dates-times["booking-up-for-beauty"]
+```
