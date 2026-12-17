@@ -97,11 +97,12 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
   `about.md` mentions matching on structure with binding patterns.
 - **Concept Exercise**: *Blackjack* (`blackjack`, existing story, from `r/blackjack`): value cards and decide the first move.
 
-### `nil`
+### `nil` ✅
 
 - **Prerequisites**: `strings`, `loops`
-- **Teaches**: The value `()` and its type, optional types such as `string?`, testing with `is ()` and narrowing the type in each branch, the Elvis operator `?:`, functions that return nothing, and library functions that return `T?`, such as `indexOf`.
-- **Concept Exercise**: *Name Badges* (`name-badges`, existing story, from `julia/name-badges`): print badges for employees with missing IDs or departments, and total some salaries.
+- **Teaches**: The value `()` and its type, optional types such as `string?` and `int?[]`, testing with `is ()` or `== ()` and narrowing the type in each branch, the Elvis operator `?:`, functions that return nothing, and library functions that return `T?`, such as `indexOf`.
+  `about.md` also covers nil lifting, and how nil is printed.
+- **Concept Exercise**: *Name Badges* (`name-badges`, existing story, from `julia/name-badges`, with `print_name_badge` renamed `nameBadge`): make badges for employees with missing IDs or departments, and total some salaries.
 
 ### `records`
 

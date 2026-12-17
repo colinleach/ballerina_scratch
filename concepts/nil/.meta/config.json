@@ -1,0 +1,7 @@
+{
+  "blurb": "Nil, the value () that means no value: optional types such as string?, testing for nil and narrowing the type, the Elvis operator ?:, and where nil comes from.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

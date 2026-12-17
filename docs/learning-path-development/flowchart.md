@@ -40,6 +40,7 @@ style match fill:#0f0
 
 strings --nil--> nil["name-badges"]
 loops --nil--> nil["name-badges"]
+style nil fill:#0f0
 
 nil --records--> records["need-for-speed"]
 

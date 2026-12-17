@@ -127,6 +127,19 @@
           "strings"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "name-badges",
+        "name": "Name Badges",
+        "uuid": "1c47541b-d368-4ebe-9bbb-5464b65f5208",
+        "concepts": [
+          "nil"
+        ],
+        "prerequisites": [
+          "strings",
+          "loops"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -859,6 +872,11 @@
       "uuid": "822bbe5b-bbd3-4b43-a2e2-9816def7add1",
       "slug": "match",
       "name": "Match"
+    },
+    {
+      "uuid": "90bdc94f-d02d-4474-9fbf-eba863b10f8f",
+      "slug": "nil",
+      "name": "Nil"
     }
   ],
   "key_features": [

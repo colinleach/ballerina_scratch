@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://ballerina.io/learn/by-example/nil/",
+    "description": "Nil, by example"
+  },
+  {
+    "url": "https://ballerina.io/learn/by-example/unions/",
+    "description": "Union types, including optional types, by example"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Elvis_operator",
+    "description": "The Elvis operator in various languages"
+  }
+]

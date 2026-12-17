@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "name_badges.bal"
+    ],
+    "test": [
+      "tests/name_badges_test.bal"
+    ],
+    "exemplar": [
+      ".meta/reference/name_badges.bal"
+    ]
+  },
+  "forked_from": [
+    "julia/name-badges"
+  ],
+  "blurb": "Learn about nil by making name badges for factory employees."
+}
