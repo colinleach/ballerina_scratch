@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "sorting_room.bal"
+    ],
+    "test": [
+      "tests/sorting_room_test.bal"
+    ],
+    "exemplar": [
+      ".meta/reference/sorting_room.bal"
+    ]
+  },
+  "forked_from": [
+    "go/sorting-room"
+  ],
+  "blurb": "Learn about union types by labelling numbers and boxes in a factory's sorting room."
+}

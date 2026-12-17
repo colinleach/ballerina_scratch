@@ -110,12 +110,12 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: Record type definitions with `type`, closed records `record {| |}` and open records `record { }`, record literals, field access and update, optional fields `field?` (read with `.` as an optional type, and `?.` when the record itself may be nil), default field values, `public type` for types used outside the module, the field shorthand `{x, y}`, records being shared, not copied, and `==` comparing records by their fields.
 - **Concept Exercise**: *Need for Speed* (`need-for-speed`, existing story, from `go/need-for-speed`): create a remote-controlled car and a track, drive the car, and check whether it can finish.
 
-### `union-types`
+### `union-types` ✅
 
 - **Prerequisites**: `records`
-- **Teaches**: Union types such as `int|string`, the `is` test and narrowing, type definitions of unions, singleton types such as `"on"|"off"`, and `T?` as the union `T|()`.
+- **Teaches**: Union types such as `int|string`, the `is` test and narrowing, type definitions of unions, singleton types such as `"on"|"off"`, `T?` as the union `T|()`, `anydata`, and library functions returning unions such as `int|error` from `int:fromString`, narrowed with `is`.
   `about.md` also covers `any` and `anydata`, and structural typing.
-- **Concept Exercise**: *Sorting Room* (`sorting-room`, existing story, from `go/sorting-room`, adapted): describe numbers, boxes of numbers and anything else, by the type of each value.
+- **Concept Exercise**: *Sorting Room* (`sorting-room`, existing story, from `go/sorting-room`, adapted): describe numbers, boxes of numbers and anything else, by the type of each value; Go's two same-shaped fancy boxes become one whose string may not hold a number.
 
 ### `errors`
 

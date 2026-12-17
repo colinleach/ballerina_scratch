@@ -1,0 +1,7 @@
+{
+  "blurb": "Union types such as int|string: testing with is and narrowing the type, naming unions, singleton types such as \"on\"|\"off\", anydata and any, and structural typing.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

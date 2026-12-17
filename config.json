@@ -152,6 +152,18 @@
           "nil"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "sorting-room",
+        "name": "Sorting Room",
+        "uuid": "bcde8126-ca13-4500-a36b-941deeae9f0c",
+        "concepts": [
+          "union-types"
+        ],
+        "prerequisites": [
+          "records"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -894,6 +906,11 @@
       "uuid": "1bc68507-a530-49e3-860d-0847a06247c7",
       "slug": "records",
       "name": "Records"
+    },
+    {
+      "uuid": "f27060f1-56d8-4af0-ab18-70ca70174721",
+      "slug": "union-types",
+      "name": "Union Types"
     }
   ],
   "key_features": [

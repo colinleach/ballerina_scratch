@@ -46,6 +46,7 @@ nil --records--> records["need-for-speed"]
 style records fill:#0f0
 
 records --union-types--> union-types["sorting-room"]
+style union-types fill:#0f0
 
 union-types --errors--> errors["factory-sensors"]
 
