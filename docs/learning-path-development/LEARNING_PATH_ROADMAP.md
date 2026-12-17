@@ -123,12 +123,12 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: The `error` type, creating errors with `error("message")`, `message()`, returning `T|error`, testing with `is error`, `check`, error details and distinct error types, and `panic` and `trap`, with when to use each.
 - **Concept Exercise**: *Factory Sensors* (`factory-sensors`, existing story, from `julia/factory-sensors`): check sensor readings, return errors of distinct types with details, collect the problems into a `MachineError` (in place of Julia's logs), and read a reading from text with `check`.
 
-### `tuples`
+### `tuples` ✅
 
 - **Prerequisites**: `strings`, `arrays`
 - **Teaches**: Tuple types such as `[string, int]`, tuple literals and indexing, returning several values in a tuple, and destructuring with list binding patterns, as in `var [x, y] = t;`.
   `about.md` also covers rest types in tuples.
-- **Concept Exercise**: *Tisbury Treasure Hunt* (`tisbury-treasure-hunt`, existing story, from `julia/tisbury-treasure-hunt`): extract, format, match and combine treasure coordinates.
+- **Concept Exercise**: *Tisbury Treasure Hunt* (`tisbury-treasure-hunt`, existing story, from `julia/tisbury-treasure-hunt`): extract, format, match and combine treasure coordinates, with coordinates as tuples of one-character strings, such as `["2", "A"]`; `createRecord` may assume that the coordinates match, since an empty-tuple result would need union types.
 
 ### `maps`
 

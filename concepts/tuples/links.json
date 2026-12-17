@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://ballerina.io/learn/by-example/tuples/",
+    "description": "Tuples, by example"
+  },
+  {
+    "url": "https://ballerina.io/learn/by-example/list-binding-pattern/",
+    "description": "List binding patterns, by example"
+  },
+  {
+    "url": "https://ballerina.io/learn/by-example/rest-type-in-tuples/",
+    "description": "Rest types in tuples, by example"
+  }
+]

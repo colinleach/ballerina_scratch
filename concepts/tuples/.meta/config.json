@@ -1,0 +1,7 @@
+{
+  "blurb": "Tuples are fixed-length lists whose members can have different types: tuple types and literals, indexing, returning several values, destructuring with binding patterns, and rest types.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

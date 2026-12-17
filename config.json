@@ -176,6 +176,19 @@
           "union-types"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "tisbury-treasure-hunt",
+        "name": "Tisbury Treasure Hunt",
+        "uuid": "ecbcc8aa-c9b7-4064-8543-61920242e6b5",
+        "concepts": [
+          "tuples"
+        ],
+        "prerequisites": [
+          "strings",
+          "arrays"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -928,6 +941,11 @@
       "uuid": "e9a8f259-a113-469d-b16f-6d89cbc6c82b",
       "slug": "errors",
       "name": "Errors"
+    },
+    {
+      "uuid": "66f6d00a-97be-473d-952b-38d1e86f500f",
+      "slug": "tuples",
+      "name": "Tuples"
     }
   ],
   "key_features": [

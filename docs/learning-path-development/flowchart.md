@@ -53,6 +53,7 @@ style errors fill:#0f0
 
 strings --tuples--> tuples["tisbury-treasure-hunt"]
 arrays --tuples--> tuples["tisbury-treasure-hunt"]
+style tuples fill:#0f0
 
 nil --maps--> maps["inventory-management"]
 

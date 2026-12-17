@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "tisbury_treasure_hunt.bal"
+    ],
+    "test": [
+      "tests/tisbury_treasure_hunt_test.bal"
+    ],
+    "exemplar": [
+      ".meta/reference/tisbury_treasure_hunt.bal"
+    ]
+  },
+  "forked_from": [
+    "julia/tisbury-treasure-hunt"
+  ],
+  "blurb": "Learn about tuples by helping Azara and Rui organize their treasure hunt."
+}
