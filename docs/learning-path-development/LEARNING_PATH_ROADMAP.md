@@ -69,10 +69,10 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: The comparison operators `==`, `!=`, `<`, `>`, `<=` and `>=`, `if`, `else if` and `else`, and the conditional expression `condition ? a : b`.
 - **Concept Exercise**: *Cars, Assemble!* (`cars-assemble`, existing story, from `julia/cars-assemble`): compute success rates and production by speed band.
 
-### `strings`
+### `strings` ✅
 
 - **Prerequisites**: `conditionals`
-- **Teaches**: String literals and escapes, `+` for concatenation, calling library functions as methods, as in `s.length()`, `substring`, `startsWith` and `endsWith`, `includes`, `trim`, `toUpperAscii` and `toLowerAscii`, comparing strings with `==` and `<`, and `int:toString` and `int:fromString`.
+- **Teaches**: String literals and escapes, `+` for concatenation, calling library functions as methods, as in `s.length()`, `substring`, `startsWith` and `endsWith`, `includes`, `trim`, `toUpperAscii` and `toLowerAscii`, comparing strings with `==` and `<`, indexing a string, converting a value to a string with `toString()`, and `int:fromString`.
 - **Concept Exercise**: *Log Levels* (`log-levels`, existing story, from `julia/log-levels`, adapted as on the Scheme track): extract the level and message from log lines, and reformat them.
 - **Note**: `indexOf` returns `int?`, and `int:fromString` returns `int|error`, which `nil` and `errors` teach.
   The exercise avoids both: the level is found by comparing the start of the line with each level, and the message by its position, as on the Scheme track; `about.md` mentions them.

@@ -27,6 +27,7 @@ numbers --conditionals--> conditionals["cars-assemble"]
 style conditionals fill:#0f0
 
 conditionals --strings--> strings["log-levels"]
+style strings fill:#0f0
 
 conditionals --arrays--> arrays["elyses-enchantments"]
 

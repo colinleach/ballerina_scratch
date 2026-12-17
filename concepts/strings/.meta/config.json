@@ -1,0 +1,7 @@
+{
+  "blurb": "Ballerina's string type: literals and escapes, joining with +, length, substrings, searching, changing case, trimming, comparing, and converting numbers with toString().",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}
