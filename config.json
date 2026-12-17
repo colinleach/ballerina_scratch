@@ -164,6 +164,18 @@
           "records"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "factory-sensors",
+        "name": "Factory Sensors",
+        "uuid": "fcbab740-1c56-4fd3-9afb-459b8fe6800d",
+        "concepts": [
+          "errors"
+        ],
+        "prerequisites": [
+          "union-types"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -911,6 +923,11 @@
       "uuid": "f27060f1-56d8-4af0-ab18-70ca70174721",
       "slug": "union-types",
       "name": "Union Types"
+    },
+    {
+      "uuid": "e9a8f259-a113-469d-b16f-6d89cbc6c82b",
+      "slug": "errors",
+      "name": "Errors"
     }
   ],
   "key_features": [

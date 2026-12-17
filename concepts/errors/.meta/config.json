@@ -1,0 +1,7 @@
+{
+  "blurb": "Ballerina's error values: creating and returning errors, T|error and error?, handling them with is and check, details, causes and distinct error types, and panic and trap.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

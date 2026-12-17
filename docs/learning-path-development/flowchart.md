@@ -49,6 +49,7 @@ records --union-types--> union-types["sorting-room"]
 style union-types fill:#0f0
 
 union-types --errors--> errors["factory-sensors"]
+style errors fill:#0f0
 
 strings --tuples--> tuples["tisbury-treasure-hunt"]
 arrays --tuples--> tuples["tisbury-treasure-hunt"]

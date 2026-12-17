@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "factory_sensors.bal"
+    ],
+    "test": [
+      "tests/factory_sensors_test.bal"
+    ],
+    "exemplar": [
+      ".meta/reference/factory_sensors.bal"
+    ]
+  },
+  "forked_from": [
+    "julia/factory-sensors"
+  ],
+  "blurb": "Learn about errors by monitoring the machines of a newspaper factory."
+}

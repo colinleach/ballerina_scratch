@@ -117,11 +117,11 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
   `about.md` also covers `any` and `anydata`, and structural typing.
 - **Concept Exercise**: *Sorting Room* (`sorting-room`, existing story, from `go/sorting-room`, adapted): describe numbers, boxes of numbers and anything else, by the type of each value; Go's two same-shaped fancy boxes become one whose string may not hold a number.
 
-### `errors`
+### `errors` ✅
 
 - **Prerequisites**: `union-types`
 - **Teaches**: The `error` type, creating errors with `error("message")`, `message()`, returning `T|error`, testing with `is error`, `check`, error details and distinct error types, and `panic` and `trap`, with when to use each.
-- **Concept Exercise**: *Factory Sensors* (`factory-sensors`, existing story, from `julia/factory-sensors`): check sensor readings, return errors, and handle each kind of error.
+- **Concept Exercise**: *Factory Sensors* (`factory-sensors`, existing story, from `julia/factory-sensors`): check sensor readings, return errors of distinct types with details, collect the problems into a `MachineError` (in place of Julia's logs), and read a reading from text with `check`.
 
 ### `tuples`
 
