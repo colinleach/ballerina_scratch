@@ -103,6 +103,18 @@
           "conditionals"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "bird-watcher",
+        "name": "Bird Watcher",
+        "uuid": "1bc6d5ff-afa7-4b50-baf9-87388c6dd9a4",
+        "concepts": [
+          "loops"
+        ],
+        "prerequisites": [
+          "arrays"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -825,6 +837,11 @@
       "uuid": "de132845-3e2a-482b-9007-30979760b93a",
       "slug": "arrays",
       "name": "Arrays"
+    },
+    {
+      "uuid": "6e9a3ec3-23cf-4e74-90b8-f67e33a97846",
+      "slug": "loops",
+      "name": "Loops"
     }
   ],
   "key_features": [

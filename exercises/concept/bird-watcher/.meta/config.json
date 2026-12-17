@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "bird_watcher.bal"
+    ],
+    "test": [
+      "tests/bird_watcher_test.bal"
+    ],
+    "exemplar": [
+      ".meta/reference/bird_watcher.bal"
+    ]
+  },
+  "forked_from": [
+    "go/bird-watcher"
+  ],
+  "blurb": "Learn about loops by analyzing the birds that visit your garden."
+}

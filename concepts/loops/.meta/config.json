@@ -1,0 +1,7 @@
+{
+  "blurb": "Repeating code with foreach, over arrays and integer ranges, and with while; leaving a loop with break, continue and return; and compound assignment such as +=.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

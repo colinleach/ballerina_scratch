@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://ballerina.io/learn/by-example/foreach-statement/",
+    "description": "The foreach statement, by example"
+  },
+  {
+    "url": "https://ballerina.io/learn/by-example/while-statement/",
+    "description": "The while statement, by example"
+  },
+  {
+    "url": "https://ballerina.io/learn/by-example/break-statement/",
+    "description": "The break statement, by example"
+  },
+  {
+    "url": "https://ballerina.io/learn/by-example/continue-statement/",
+    "description": "The continue statement, by example"
+  }
+]

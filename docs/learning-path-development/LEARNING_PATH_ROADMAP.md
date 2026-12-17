@@ -84,11 +84,11 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
   `about.md` also covers `==` comparing contents and `===` comparing identity, and nested arrays.
 - **Concept Exercise**: *Elyse's Enchantments* (`elyses-enchantments`, existing story, from `julia/elyses-enchantments`): manipulate a stack of cards held in an array.
 
-### `loops`
+### `loops` ✅
 
 - **Prerequisites**: `arrays`
-- **Teaches**: `foreach` over an array, integer ranges `a ..< b` and `a ... b`, `while`, `break` and `continue`, and compound assignment such as `+=`.
-- **Concept Exercise**: *Bird Watcher* (`bird-watcher`, existing story, from `go/bird-watcher`): total and query daily bird counts, and fix a counting mistake.
+- **Teaches**: `foreach` over an array, integer ranges `a ..< b` and `a ... b`, `while`, `break`, `continue` and `return` inside a loop, the loop variable being final, and compound assignment such as `+=` (there is no `%=`, `++` or C-style `for`).
+- **Concept Exercise**: *Bird Watcher* (`bird-watcher`, existing story, from `go/bird-watcher`, plus `hasDayWithoutBirds` from the JavaScript and C# versions): total and query daily bird counts, find a day without birds, and fix a counting mistake.
 
 ### `match`
 
