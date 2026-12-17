@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://ballerina.io/learn/by-example/if-statement/",
+    "description": "The if statement, by example"
+  },
+  {
+    "url": "https://ballerina.io/learn/by-example/binary-operators/",
+    "description": "Binary operators, including comparisons, by example"
+  },
+  {
+    "url": "https://ballerina.io/spec/lang/2024R1/#section_6.32",
+    "description": "The conditional expression, in the language specification"
+  }
+]
