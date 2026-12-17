@@ -1,0 +1,7 @@
+{
+  "blurb": "String templates build strings from text and values with string `...${expr}...`; which values can be interpolated, formatting floats with toFixedString, and padding with padStart, padEnd and padZero.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

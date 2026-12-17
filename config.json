@@ -202,6 +202,18 @@
           "tuples"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "party-robot",
+        "name": "Party Robot",
+        "uuid": "b41e2fab-bf45-459c-b5b5-6334eb050599",
+        "concepts": [
+          "string-templates"
+        ],
+        "prerequisites": [
+          "strings"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -964,6 +976,11 @@
       "uuid": "0e0171c1-c6e6-47e1-902d-cdbba93a7317",
       "slug": "maps",
       "name": "Maps"
+    },
+    {
+      "uuid": "01841889-378f-49b1-a23b-949cc5706b1b",
+      "slug": "string-templates",
+      "name": "String Templates"
     }
   ],
   "key_features": [

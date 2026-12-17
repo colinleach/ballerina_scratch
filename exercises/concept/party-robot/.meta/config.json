@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "party_robot.bal"
+    ],
+    "test": [
+      "tests/party_robot_test.bal"
+    ],
+    "exemplar": [
+      ".meta/reference/party_robot.bal"
+    ]
+  },
+  "forked_from": [
+    "go/party-robot"
+  ],
+  "blurb": "Learn about string templates by programming a party robot."
+}

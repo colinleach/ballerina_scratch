@@ -136,11 +136,11 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: Map types such as `map<int>`, mapping literals, `m[key]` returning `T?`, `get` panicking for a missing key, `hasKey`, assignment to add or update, `remove` and `removeIfHasKey`, `keys()`, `length()`, and `foreach` over values and over `entries()`.
 - **Concept Exercise**: *Inventory Management* (`inventory-management`, existing story, from `julia/inventory-management`): build and update an inventory of items from arrays, and list the available items as `[string, int]` tuples in the map's order (Julia sorts them, but `sorting` is not a prerequisite).
 
-### `string-templates`
+### `string-templates` ✅
 
 - **Prerequisites**: `strings`
 - **Teaches**: String templates `` string `...${expr}...` ``, which values can be interpolated, `float`'s `toFixedString`, and `padStart`, `padEnd` and `padZero`.
-- **Concept Exercise**: *Party Robot* (`party-robot`, existing story, from `go/party-robot`): welcome guests and give directions with formatted strings.
+- **Concept Exercise**: *Party Robot* (`party-robot`, existing story, from `go/party-robot`): welcome guests and give directions with formatted strings; no task needs `padStart` or `padEnd`.
 
 ### `code-points`
 

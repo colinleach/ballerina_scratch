@@ -60,6 +60,7 @@ tuples --maps--> maps["inventory-management"]
 style maps fill:#0f0
 
 strings --string-templates--> string-templates["party-robot"]
+style string-templates fill:#0f0
 
 strings --code-points--> code-points["squeaky-clean"]
 loops --code-points--> code-points["squeaky-clean"]
