@@ -30,6 +30,7 @@ conditionals --strings--> strings["log-levels"]
 style strings fill:#0f0
 
 conditionals --arrays--> arrays["elyses-enchantments"]
+style arrays fill:#0f0
 
 arrays --loops--> loops["bird-watcher"]
 

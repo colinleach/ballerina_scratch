@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://ballerina.io/learn/by-example/arrays/",
+    "description": "Arrays, by example"
+  },
+  {
+    "url": "https://ballerina.io/learn/by-example/list-equality/",
+    "description": "Comparing arrays and other lists, by example"
+  }
+]

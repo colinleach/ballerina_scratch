@@ -1,0 +1,7 @@
+{
+  "blurb": "Ballerina's arrays: array types and literals, indexing from 0, length, adding and removing members with push, pop, shift, unshift and remove, slices, and arrays being shared rather than copied.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

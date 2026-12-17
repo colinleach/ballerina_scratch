@@ -91,6 +91,18 @@
           "conditionals"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "elyses-enchantments",
+        "name": "Elyse's Enchantments",
+        "uuid": "093224e0-2737-4847-8ecc-60a3f08d5e9f",
+        "concepts": [
+          "arrays"
+        ],
+        "prerequisites": [
+          "conditionals"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -808,6 +820,11 @@
       "uuid": "8033af7a-5354-421e-ae1c-5a022a18eb26",
       "slug": "strings",
       "name": "Strings"
+    },
+    {
+      "uuid": "de132845-3e2a-482b-9007-30979760b93a",
+      "slug": "arrays",
+      "name": "Arrays"
     }
   ],
   "key_features": [

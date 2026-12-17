@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "elyses_enchantments.bal"
+    ],
+    "test": [
+      "tests/elyses_enchantments_test.bal"
+    ],
+    "exemplar": [
+      ".meta/reference/elyses_enchantments.bal"
+    ]
+  },
+  "forked_from": [
+    "julia/elyses-enchantments"
+  ],
+  "blurb": "Learn about arrays by helping Elyse with her magic tricks."
+}

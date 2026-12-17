@@ -77,10 +77,10 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: `indexOf` returns `int?`, and `int:fromString` returns `int|error`, which `nil` and `errors` teach.
   The exercise avoids both: the level is found by comparing the start of the line with each level, and the message by its position, as on the Scheme track; `about.md` mentions them.
 
-### `arrays`
+### `arrays` ✅
 
 - **Prerequisites**: `conditionals`
-- **Teaches**: Array types such as `int[]`, array literals, indexing from 0, `length()`, `push`, `pop`, `shift`, `unshift` and `remove`, `slice`, fixed-length arrays such as `int[3]`, an index out of range panicking, and arrays being shared, not copied, on assignment.
+- **Teaches**: Array types such as `int[]`, array literals, indexing from 0, `length()`, `push`, `pop`, `shift`, `unshift` and `remove`, `slice`, fixed-length arrays such as `int[3]`, reading an index out of range panicking (while assigning beyond the end grows the array with filler values), discarding a result with `_ =`, and arrays being shared, not copied, on assignment.
   `about.md` also covers `==` comparing contents and `===` comparing identity, and nested arrays.
 - **Concept Exercise**: *Elyse's Enchantments* (`elyses-enchantments`, existing story, from `julia/elyses-enchantments`): manipulate a stack of cards held in an array.
 
