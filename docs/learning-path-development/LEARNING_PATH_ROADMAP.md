@@ -104,10 +104,10 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
   `about.md` also covers nil lifting, and how nil is printed.
 - **Concept Exercise**: *Name Badges* (`name-badges`, existing story, from `julia/name-badges`, with `print_name_badge` renamed `nameBadge`): make badges for employees with missing IDs or departments, and total some salaries.
 
-### `records`
+### `records` ✅
 
 - **Prerequisites**: `nil`
-- **Teaches**: Record type definitions with `type`, closed records `record {| |}` and open records `record { }`, record literals, field access and update, optional fields `field?` and access with `?.`, default field values, records being shared, not copied, and `==` comparing records by their fields.
+- **Teaches**: Record type definitions with `type`, closed records `record {| |}` and open records `record { }`, record literals, field access and update, optional fields `field?` (read with `.` as an optional type, and `?.` when the record itself may be nil), default field values, `public type` for types used outside the module, the field shorthand `{x, y}`, records being shared, not copied, and `==` comparing records by their fields.
 - **Concept Exercise**: *Need for Speed* (`need-for-speed`, existing story, from `go/need-for-speed`): create a remote-controlled car and a track, drive the car, and check whether it can finish.
 
 ### `union-types`

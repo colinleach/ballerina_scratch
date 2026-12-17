@@ -140,6 +140,18 @@
           "loops"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "need-for-speed",
+        "name": "Need for Speed",
+        "uuid": "0f9705dd-2de9-47b0-8f2a-a09bffa23b0b",
+        "concepts": [
+          "records"
+        ],
+        "prerequisites": [
+          "nil"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -877,6 +889,11 @@
       "uuid": "90bdc94f-d02d-4474-9fbf-eba863b10f8f",
       "slug": "nil",
       "name": "Nil"
+    },
+    {
+      "uuid": "1bc68507-a530-49e3-860d-0847a06247c7",
+      "slug": "records",
+      "name": "Records"
     }
   ],
   "key_features": [

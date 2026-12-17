@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "need_for_speed.bal"
+    ],
+    "test": [
+      "tests/need_for_speed_test.bal"
+    ],
+    "exemplar": [
+      ".meta/reference/need_for_speed.bal"
+    ]
+  },
+  "forked_from": [
+    "go/need-for-speed"
+  ],
+  "blurb": "Learn about records by racing remote-controlled cars."
+}

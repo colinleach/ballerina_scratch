@@ -1,0 +1,7 @@
+{
+  "blurb": "Records group named fields into one value: record types, closed and open; literals, field access and update; default values and optional fields; and records being shared rather than copied.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

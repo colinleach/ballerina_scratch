@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://ballerina.io/learn/by-example/records/",
+    "description": "Records, by example"
+  },
+  {
+    "url": "https://ballerina.io/learn/by-example/default-values-for-record-fields/",
+    "description": "Default values for record fields, by example"
+  },
+  {
+    "url": "https://ballerina.io/learn/by-example/optional-fields/",
+    "description": "Optional fields, by example"
+  },
+  {
+    "url": "https://ballerina.io/learn/by-example/open-records/",
+    "description": "Open records, by example"
+  }
+]

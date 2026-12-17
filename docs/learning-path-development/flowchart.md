@@ -43,6 +43,7 @@ loops --nil--> nil["name-badges"]
 style nil fill:#0f0
 
 nil --records--> records["need-for-speed"]
+style records fill:#0f0
 
 records --union-types--> union-types["sorting-room"]
 
