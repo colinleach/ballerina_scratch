@@ -56,10 +56,10 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: The `boolean` type, `true` and `false`, `&&`, `||` and `!`, short-circuit evaluation, and precedence.
 - **Concept Exercise**: *Annalyn's Infiltration* (`annalyns-infiltration`, existing story, from `julia/annalyns-infiltration`): decide which rescue actions are possible from boolean flags.
 
-### `numbers`
+### `numbers` ✅
 
 - **Prerequisites**: `booleans`
-- **Teaches**: `int` (64-bit) and `float` (IEEE double precision), their literals, `+`, `-`, `*`, `/` and `%`, integer division truncating towards zero and `%` taking the sign of the dividend, no implicit conversion between `int` and `float`, conversion with `<float>` and `<int>` (which rounds halves to even), `floor()`, `ceiling()` and `round()`, `abs()`, and overflow and division by zero panicking.
+- **Teaches**: `int` (64-bit) and `float` (IEEE double precision), their literals, `+`, `-`, `*`, `/` and `%`, integer division truncating towards zero and `%` taking the sign of the dividend, mixing `int` and `float` (only `*`, `/` and `%` accept an `int` operand with a `float`), conversion with `<float>` and `<int>` (which rounds halves to even), `float:floor`, `float:ceiling` and `float:round`, calling a library function as a method, `abs`, `min` and `max`, and overflow and division by zero panicking, while `float` division by zero gives infinity or NaN.
 - **Concept Exercise**: *Currency Exchange* (`currency-exchange`, existing story, from `julia/currency-exchange`): work out exchanged values, numbers of bills and leftovers.
 - **Note**: The exercise must not need `if` or comparisons, since `conditionals` is not one of its prerequisites.
 

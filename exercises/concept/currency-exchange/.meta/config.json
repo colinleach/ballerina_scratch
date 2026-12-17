@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "currency_exchange.bal"
+    ],
+    "test": [
+      "tests/currency_exchange_test.bal"
+    ],
+    "exemplar": [
+      ".meta/reference/currency_exchange.bal"
+    ]
+  },
+  "forked_from": [
+    "julia/currency-exchange"
+  ],
+  "blurb": "Learn about numbers by helping Chandler exchange currency on his travels."
+}
