@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "annalyns_infiltration.bal"
+    ],
+    "test": [
+      "tests/annalyns_infiltration_test.bal"
+    ],
+    "exemplar": [
+      ".meta/reference/annalyns_infiltration.bal"
+    ]
+  },
+  "forked_from": [
+    "julia/annalyns-infiltration"
+  ],
+  "blurb": "Learn about booleans while helping Annalyn rescue her friend."
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://ballerina.io/learn/by-example/boolean/",
+    "description": "Booleans, by example"
+  },
+  {
+    "url": "https://ballerina.io/learn/by-example/binary-operators/",
+    "description": "Binary operators, by example"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Short-circuit_evaluation",
+    "description": "Short-circuit evaluation"
+  }
+]

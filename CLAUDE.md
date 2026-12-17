@@ -107,6 +107,8 @@ How it and the test runner behave shapes what an exercise can ask for:
 - Practice exercises mark every test but the first `enable: false`; `bin/verify-exercises` and the test runner strip it.
   Concept exercises leave every test enabled.
 - Concept exercises put each task's tests in a group, `@test:Config {groups: ["task-1"]}`, so that one task can be run with `--groups`.
+- For a table of cases, a test can take a `dataProvider`: a function returning a map from a description to the arguments, such as `map<[boolean, boolean]>`.
+  Each case is reported as its own test, named `<test function>#<description>`; `annalyns-infiltration` is an example.
 - The test runner implements only version 1 of the interface: `results.json` holds an overall `pass` or `fail`, and a message listing each test's name and failure message.
   There are no per-test results, no `task_id` and no `test_code`, so the website cannot show tests under their tasks, and students cannot see the code of a test.
   A concept exercise works with this, but less well; the groups are there for a runner that maps them to tasks.

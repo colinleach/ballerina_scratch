@@ -1,0 +1,7 @@
+{
+  "blurb": "Ballerina's boolean type: the values true and false, the operators &&, || and !, their precedence, and short-circuit evaluation.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}
