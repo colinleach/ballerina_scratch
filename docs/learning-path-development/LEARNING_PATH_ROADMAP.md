@@ -130,11 +130,11 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
   `about.md` also covers rest types in tuples.
 - **Concept Exercise**: *Tisbury Treasure Hunt* (`tisbury-treasure-hunt`, existing story, from `julia/tisbury-treasure-hunt`): extract, format, match and combine treasure coordinates, with coordinates as tuples of one-character strings, such as `["2", "A"]`; `createRecord` may assume that the coordinates match, since an empty-tuple result would need union types.
 
-### `maps`
+### `maps` ✅
 
-- **Prerequisites**: `nil`
+- **Prerequisites**: `nil`, `tuples`
 - **Teaches**: Map types such as `map<int>`, mapping literals, `m[key]` returning `T?`, `get` panicking for a missing key, `hasKey`, assignment to add or update, `remove` and `removeIfHasKey`, `keys()`, `length()`, and `foreach` over values and over `entries()`.
-- **Concept Exercise**: *Inventory Management* (`inventory-management`, existing story, from `julia/inventory-management`): build and update an inventory of items from arrays.
+- **Concept Exercise**: *Inventory Management* (`inventory-management`, existing story, from `julia/inventory-management`): build and update an inventory of items from arrays, and list the available items as `[string, int]` tuples in the map's order (Julia sorts them, but `sorting` is not a prerequisite).
 
 ### `string-templates`
 

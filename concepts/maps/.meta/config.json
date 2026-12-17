@@ -1,0 +1,7 @@
+{
+  "blurb": "Maps hold values under string keys: map types and literals, reading with m[key] and get, adding, updating and removing entries, and looping over keys, values and entries.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

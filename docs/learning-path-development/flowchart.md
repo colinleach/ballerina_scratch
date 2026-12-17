@@ -56,6 +56,8 @@ arrays --tuples--> tuples["tisbury-treasure-hunt"]
 style tuples fill:#0f0
 
 nil --maps--> maps["inventory-management"]
+tuples --maps--> maps["inventory-management"]
+style maps fill:#0f0
 
 strings --string-templates--> string-templates["party-robot"]
 

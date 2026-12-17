@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "inventory_management.bal"
+    ],
+    "test": [
+      "tests/inventory_management_test.bal"
+    ],
+    "exemplar": [
+      ".meta/reference/inventory_management.bal"
+    ]
+  },
+  "forked_from": [
+    "julia/inventory-management"
+  ],
+  "blurb": "Learn about maps by managing the inventory of items in a game."
+}

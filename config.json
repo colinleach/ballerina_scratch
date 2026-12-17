@@ -189,6 +189,19 @@
           "arrays"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "inventory-management",
+        "name": "Inventory Management",
+        "uuid": "2468e942-c1b3-4749-bd68-767019bc2ba6",
+        "concepts": [
+          "maps"
+        ],
+        "prerequisites": [
+          "nil",
+          "tuples"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -946,6 +959,11 @@
       "uuid": "66f6d00a-97be-473d-952b-38d1e86f500f",
       "slug": "tuples",
       "name": "Tuples"
+    },
+    {
+      "uuid": "0e0171c1-c6e6-47e1-902d-cdbba93a7317",
+      "slug": "maps",
+      "name": "Maps"
     }
   ],
   "key_features": [
