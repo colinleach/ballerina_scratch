@@ -115,6 +115,18 @@
           "arrays"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "blackjack",
+        "name": "Blackjack",
+        "uuid": "211dfb28-bbfb-4b35-89f9-9fc6a02c2ff2",
+        "concepts": [
+          "match"
+        ],
+        "prerequisites": [
+          "strings"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -842,6 +854,11 @@
       "uuid": "6e9a3ec3-23cf-4e74-90b8-f67e33a97846",
       "slug": "loops",
       "name": "Loops"
+    },
+    {
+      "uuid": "822bbe5b-bbd3-4b43-a2e2-9816def7add1",
+      "slug": "match",
+      "name": "Match"
     }
   ],
   "key_features": [

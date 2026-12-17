@@ -1,0 +1,7 @@
+{
+  "blurb": "Choosing what to do with the match statement: constant patterns, alternatives with |, the wildcard _, and match guards.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

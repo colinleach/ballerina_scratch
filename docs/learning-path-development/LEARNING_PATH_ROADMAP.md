@@ -90,10 +90,10 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: `foreach` over an array, integer ranges `a ..< b` and `a ... b`, `while`, `break`, `continue` and `return` inside a loop, the loop variable being final, and compound assignment such as `+=` (there is no `%=`, `++` or C-style `for`).
 - **Concept Exercise**: *Bird Watcher* (`bird-watcher`, existing story, from `go/bird-watcher`, plus `hasDayWithoutBirds` from the JavaScript and C# versions): total and query daily bird counts, find a day without birds, and fix a counting mistake.
 
-### `match`
+### `match` ✅
 
 - **Prerequisites**: `strings`
-- **Teaches**: The `match` statement with constant patterns, alternatives with `|`, the wildcard `_`, and match guards with `if`.
+- **Teaches**: The `match` statement with constant patterns, alternatives with `|`, the wildcard `_`, `var` binding patterns and match guards with `if`, clauses tried in order with no fall-through, and `match` being a statement, not an expression.
   `about.md` mentions matching on structure with binding patterns.
 - **Concept Exercise**: *Blackjack* (`blackjack`, existing story, from `r/blackjack`): value cards and decide the first move.
 

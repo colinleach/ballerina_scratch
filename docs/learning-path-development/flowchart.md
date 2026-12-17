@@ -36,6 +36,7 @@ arrays --loops--> loops["bird-watcher"]
 style loops fill:#0f0
 
 strings --match--> match["blackjack"]
+style match fill:#0f0
 
 strings --nil--> nil["name-badges"]
 loops --nil--> nil["name-badges"]

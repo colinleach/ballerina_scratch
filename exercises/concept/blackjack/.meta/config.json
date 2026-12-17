@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "blackjack.bal"
+    ],
+    "test": [
+      "tests/blackjack_test.bal"
+    ],
+    "exemplar": [
+      ".meta/reference/blackjack.bal"
+    ]
+  },
+  "forked_from": [
+    "r/blackjack"
+  ],
+  "blurb": "Learn about the match statement by playing the first turn of a game of Blackjack."
+}
