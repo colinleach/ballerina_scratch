@@ -70,7 +70,7 @@ The **structure reviewer** gets this prompt:
 > 3. **Track files**: `concepts[]` in config.json; each concept's blurb and links.json; each exercise's .meta/config.json and Ballerina.toml; ABOUT, LEARNING, RESOURCES, TESTS and INSTALLATION in docs/; and exercises/shared/.docs/. Is anything inconsistent with the syllabus? (For example, the shared docs tell students that tests start disabled, which is not so in concept exercises.)
 > 4. **Consistency**: terms, code style in the exemplars, the form of instructions and hints, and how results are shown.
 > 5. **Difficulty**: does it rise steadily? Name the exercises that are too easy or too hard for their place.
-> 6. **Checks**, from the repository root, all of which only report: `bin/configlet lint`, `bin/configlet generate`, `bin/configlet fmt` and `bin/check-prerequisites`. Never pass `-u`.
+> 6. **Checks**, from the repository root, all of which only report: `bin/configlet lint`, `bin/configlet generate`, `bin/configlet fmt` and `bin/check-prerequisites`. Never pass `-u`. `fmt` always reports config.json, because of its `ballerina_version` key; that is known.
 > 7. **Readiness**: what must happen before students see the syllabus, such as `status` fields, icons, missing files, or the test runner's version 1 results?
 >
 > Report under these headings, with findings tagged and located as the brief says, and end with a recommendation on readiness.

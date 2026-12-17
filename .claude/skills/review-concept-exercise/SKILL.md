@@ -49,9 +49,11 @@ Record the exact result of each:
   ```sh
   bin/configlet lint
   bin/configlet generate
-  bin/configlet fmt
+  bin/configlet fmt -e <slug>
   bin/check-prerequisites
   ```
+
+  `bin/configlet fmt` without `-e` always reports `config.json` as not formatted, because of its `ballerina_version` key (see `CLAUDE.md`); that is not a finding.
 
 If a check cannot run, say so; never report it as passed.
 

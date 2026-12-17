@@ -33,6 +33,18 @@
     ]
   },
   "exercises": {
+    "concept": [
+      {
+        "slug": "lasagna",
+        "name": "Lasagna",
+        "uuid": "74f5d9e6-e8a6-4a31-bdb6-04c903101374",
+        "concepts": [
+          "basics"
+        ],
+        "prerequisites": [],
+        "status": "wip"
+      }
+    ],
     "practice": [
       {
         "slug": "calculator-service",
@@ -723,6 +735,13 @@
       }
     ]
   },
+  "concepts": [
+    {
+      "uuid": "9275e803-0863-4d08-ab22-220f6ea776c0",
+      "slug": "basics",
+      "name": "Basics"
+    }
+  ],
   "key_features": [
     {
       "title": "Cloud native",

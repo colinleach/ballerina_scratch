@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "lasagna.bal"
+    ],
+    "test": [
+      "tests/lasagna_test.bal"
+    ],
+    "exemplar": [
+      ".meta/reference/lasagna.bal"
+    ]
+  },
+  "forked_from": [
+    "julia/lasagna"
+  ],
+  "blurb": "Learn the basics of Ballerina by cooking a delicious lasagna."
+}

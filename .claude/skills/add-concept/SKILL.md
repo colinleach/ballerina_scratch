@@ -47,7 +47,12 @@ In `introduction.md`, link only concepts up the prerequisite chain.
 These links are the one exception to checking that every link loads: they stay broken until the track is published.
 
 Never guess a documentation URL.
-Check that every link in `about.md`, `introduction.md` and `links.json` loads (for example with `curl -sIL -o /dev/null -w '%{http_code}' <url>`), and that each anchor exists on its page.
+Check that every link in `about.md`, `introduction.md` and `links.json` loads, and that each anchor exists on its page.
+ballerina.io answers a missing page with status 200 and a page titled "404", so check each page's title, not only its status:
+
+```sh
+curl -sL <url> | grep -o '<title>[^<]*</title>'
+```
 Ballerina by Example pages are the best links for most topics; the language specification is precise, but hard reading for a learner.
 
 Compile and run every example, as described under **Checking examples** below, and fix any wrong result.
@@ -89,8 +94,10 @@ There is no script for this, so do it by hand, for every example in `about.md` a
 2. Compile and run it:
 
    ```sh
-   bal run example.bal
+   bal run --offline example.bal
    ```
+
+   `--offline` uses only the modules bundled with the distribution, as the test runner does; without it, `bal` may download newer versions from Ballerina Central.
 
    Run each file in its own directory, or give each a different name: `bal run` builds a single file as its own program.
 3. Compare the output with the `// =>` comments.

@@ -57,7 +57,7 @@ You are given:
    Investigate each compiler warning, `WARNING [...]`, since students see them; the JVM's own `WARNING:` lines are noise:
 
    ```sh
-   bal run example.bal
+   bal run --offline example.bal
    ```
 
    For a claim about what Ballerina does, such as a compile error or a panic, test that claim rather than trusting it, also with values known only when the program runs: the compiler can treat a constant expression differently.

@@ -157,7 +157,8 @@ Report which checks ran and their results; if one could not run, say so, and nev
 
 6. `bal format` changes none of the stub, the exemplar and the tests (run it on copies, and `diff`).
 
-7. `bin/configlet fmt -u -y` formats `config.json` and the exercise's `.meta/config.json`; then `bin/configlet lint` passes, and `bin/configlet generate` reports nothing outdated.
+7. `bin/configlet fmt -e <slug> -u -y` formats the exercise's `.meta/config.json`; then `bin/configlet lint` passes, and `bin/configlet generate` reports nothing outdated.
+   Never run `bin/configlet fmt -u` without `-e`: it would also rewrite the top-level `config.json`, and delete its `ballerina_version` key (see `CLAUDE.md`).
 
 8. `git status` and `git diff` show changes only in `exercises/concept/<slug>/`, the exercise's entry in `config.json`, and the roadmap.
    `target/` should not appear: it is gitignored.

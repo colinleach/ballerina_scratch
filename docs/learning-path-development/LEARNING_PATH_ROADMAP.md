@@ -42,7 +42,7 @@ Streams, `transaction`, annotations, configurable variables and the many kinds o
 
 A ✅ marks a concept whose docs and exercise both exist, or whose docs exist for a docs-only concept.
 
-### `basics`
+### `basics` ✅
 
 - **Prerequisites**: None
 - **Teaches**: `public function` definitions with typed parameters and a `returns` type, `return`, the `int` type, local variable declarations, module-level `const` declarations, `+`, `-` and `*`, calling a function, `//` comments, statements ending in `;` and blocks in braces, and camelCase naming.

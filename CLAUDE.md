@@ -42,7 +42,7 @@ bin/add-exercise <slug>
 bin/configlet lint
 bin/configlet sync
 bin/configlet uuid
-bin/configlet fmt
+bin/configlet fmt -e <slug>   # never -u without -e: see Stale material
 bin/configlet generate
 
 # After changing prerequisites: check config.json against the roadmap, the concept- link rules,
@@ -184,4 +184,5 @@ Before finishing, look at `git status` and `git diff`, and run the checks that f
 
 - `ballerina_version` in `config.json` is `2201.5.0`, but the exercises and the test runner use 2201.13.3.
   `bin/add-exercise` checks the local `bal version` against it, so it refuses to run with any 2201.13 distribution.
+  configlet does not know the key: `bin/configlet fmt` reports `config.json` as not formatted, and `fmt -u` without `-e` deletes the key.
 - Some `Ballerina.toml` files still name distributions 2201.1.2 or 2201.2.2.
