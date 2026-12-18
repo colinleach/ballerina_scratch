@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://ballerina.io/learn/by-example/query-expressions/",
+    "description": "Query expressions, by example"
+  },
+  {
+    "url": "https://ballerina.io/learn/by-example/let-clause/",
+    "description": "The let clause, by example"
+  },
+  {
+    "url": "https://ballerina.io/learn/by-example/nested-query-expressions/",
+    "description": "Nested query expressions and join, by example"
+  },
+  {
+    "url": "https://ballerina.io/spec/lang/2024R1/#section_6.35",
+    "description": "Query expressions in the language specification"
+  }
+]

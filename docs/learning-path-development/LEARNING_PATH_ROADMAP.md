@@ -28,6 +28,7 @@ It is planned and built with Claude Code skills: `syllabus-design` writes and up
   They could come back as one or two concepts after `objects`, if a story can be tested reliably.
 - **`xml` (decided, 2026-12-17)**: docs only, since few students will need it and no existing story fits.
 - **`decimal` (decided, 2026-12-17)**: its own concept, after `loops`, rather than part of `numbers`, so that `numbers` stays at `int` and `float`.
+- **`query-expressions` (decided, 2026-12-17)**: split in two, since one exercise could not practise all of it: `query-expressions` keeps `from`, `where`, `let` and `select`, and `query-aggregation` takes `order by`, `limit`, `collect`, `group by` and `do`.
 - **`higher-order-functions` (decided, 2026-12-17)**: *Cheese Club*, as on the Julia and Scheme tracks, rather than Go's *Expenses*, which needs records.
 - **Types in stubs**: a test that builds a record, or calls a method, does not compile unless the stub already declares the type.
   But writing the type is much of what `records`, `objects` and `object-types` teach.
@@ -190,11 +191,19 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: A fifth task, rounding a balance to cents with `round(2)`, is added to the C# tasks, which have no rounding.
   As in C#, the interest rate is a `float`, which `interest` converts with `<decimal>`.
 
-### `query-expressions`
+### `query-expressions` ✅
 
 - **Prerequisites**: `records`, `higher-order-functions`
-- **Teaches**: `from ... in ... select`, `where`, `let`, `order by`, `limit`, several `from` clauses for combinations, `collect` with aggregates such as `sum`, and query actions with `do`.
+- **Teaches**: `from ... in ... select`, `where`, `let`, and several `from` clauses for combinations; the result type of a query (an array, or a `string` from a query over a string).
 - **Concept Exercise**: *Boutique Suggestions* (`boutique-suggestions`, existing story, from `julia/boutique-suggestions`): combine clothing items into outfits, price them, and filter out clashes.
+- **Note**: Items and outfits are records, which the stub declares, in place of Julia's dictionaries and tuples (neither is up the chain).
+  Julia's task 1, building an item from tuples, becomes `itemNames`; a new task 5, `affordableOutfits`, practises `let`.
+
+### `query-aggregation`
+
+- **Prerequisites**: `query-expressions`, `sorting`
+- **Teaches**: `order by` with `ascending` and `descending` and several keys, `limit`, `collect` with aggregates such as `sum`, `count`, `max` and `min` (on a variable bound by `let` or a binding pattern), `group by`, and query actions with `do`.
+- **Concept Exercise**: *Boutique Inventory* (`boutique-inventory`, existing story, from `elixir/boutique-inventory`): sort the inventory by price, find the cheapest items, total the stock, and restock every item.
 
 ### `tables`
 

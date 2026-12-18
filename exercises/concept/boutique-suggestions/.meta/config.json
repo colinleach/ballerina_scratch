@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "boutique_suggestions.bal"
+    ],
+    "test": [
+      "tests/boutique_suggestions_test.bal"
+    ],
+    "exemplar": [
+      ".meta/reference/boutique_suggestions.bal"
+    ]
+  },
+  "forked_from": [
+    "julia/boutique-suggestions"
+  ],
+  "blurb": "Learn about query expressions by suggesting outfits at a fashion boutique."
+}

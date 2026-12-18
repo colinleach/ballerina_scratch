@@ -86,6 +86,10 @@ style decimal fill:#0f0
 
 records --query-expressions--> query-expressions["boutique-suggestions"]
 higher-order-functions --query-expressions--> query-expressions["boutique-suggestions"]
+style query-expressions fill:#0f0
+
+query-expressions --query-aggregation--> query-aggregation["boutique-inventory"]
+sorting --query-aggregation--> query-aggregation["boutique-inventory"]
 
 records --tables--> tables["high-score-board"]
 maps --tables--> tables["high-score-board"]

@@ -1,0 +1,7 @@
+{
+  "blurb": "Query expressions build new arrays from old ones with from, where, let and select clauses, read left to right like SQL or C#'s LINQ, and several from clauses give every combination of members from several lists.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

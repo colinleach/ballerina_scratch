@@ -290,6 +290,19 @@
           "loops"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "boutique-suggestions",
+        "name": "Boutique Suggestions",
+        "uuid": "f5fd42b7-672c-4639-bca8-060bd818fdc4",
+        "concepts": [
+          "query-expressions"
+        ],
+        "prerequisites": [
+          "records",
+          "higher-order-functions"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1087,6 +1100,11 @@
       "uuid": "d6a14dec-2c8d-4290-87fb-bc29419d44cd",
       "slug": "decimal",
       "name": "Decimal"
+    },
+    {
+      "uuid": "d35c2ccd-d949-44d1-8687-2406c3dee24b",
+      "slug": "query-expressions",
+      "name": "Query Expressions"
     }
   ],
   "key_features": [
