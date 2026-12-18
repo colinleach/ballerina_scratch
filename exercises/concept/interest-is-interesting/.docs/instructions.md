@@ -48,7 +48,6 @@ It returns the smallest number of whole years, an `int`, after which the balance
 If the balance has already reached the target, it returns 0.
 You can assume that the balance is positive.
 
-
 ```ballerina
 yearsBeforeDesiredBalance(200.75d, 214.88d) // => 14
 ```

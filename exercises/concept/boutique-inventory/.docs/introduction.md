@@ -85,7 +85,6 @@ A binding pattern can name several fields, as in `var {category, quantity}`.
 `max` and `min` give nil when there are no values, so their result is optional, such as `int?`.
 `sum` and `count` give 0 when there are no values.
 
-
 ### `group by`
 
 A `group by` clause puts the members into groups, one for each value of a key, here a variable declared with `let`.

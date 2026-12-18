@@ -64,4 +64,3 @@ string[] titles = from xml b in library/<book>
 [concept-errors]: https://exercism.org/tracks/ballerina/concepts/errors
 [concept-query-expressions]: https://exercism.org/tracks/ballerina/concepts/query-expressions
 [concept-string-templates]: https://exercism.org/tracks/ballerina/concepts/string-templates
-

@@ -47,7 +47,7 @@ n!! = 2 × 4 × 6 × ... × n, for even n
 ```
 
 Implement the `doubleFactorial` function, which takes an `int`, `n`, and returns its double factorial, an `int`.
-`n` is never negative, and never more than 33, since `35!!` is too large for an `int`.
+`n` is never negative, and never more than 33, since `34!!` and larger are too large for an `int`.
 
 ```ballerina
 doubleFactorial(5) // => 15

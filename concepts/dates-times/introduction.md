@@ -48,7 +48,6 @@ time:Utc yesterday = time:utcAddSeconds(time:utcNow(), -86400); // 24 hours ago
 The seconds have the type `time:Seconds`, which is not an `int`.
 A number written directly, such as `-86400` or `24 * 60 * 60`, works, but an `int` variable or `int` constant does not: the compiler reports `incompatible types: expected '...:Seconds', found 'int'`.
 
-
 ## Converting
 
 `time:utcFromCivil` converts a `Civil` to a `Utc`.

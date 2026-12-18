@@ -46,7 +46,6 @@ Item[] doubled = from Item item in items
 // => [{name: "Shirt", price: 70}, {name: "Jeans", price: 60}]
 ```
 
-
 ### `where`
 
 A `where` clause keeps only the members for which a condition is `true`:

@@ -130,7 +130,6 @@ int flipped = ~b;     // => -241
 
 ```
 
-
 [concept-booleans]: https://exercism.org/tracks/ballerina/concepts/booleans
 [concept-errors]: https://exercism.org/tracks/ballerina/concepts/errors
 [concept-numbers]: https://exercism.org/tracks/ballerina/concepts/numbers

@@ -102,7 +102,6 @@ spans[1].substring() // => "22"
 
 `matchAt(str, i)` is like `isFullMatch`, but starts at index `i`: the match must begin at `i` and run to the end of the string.
 
-
 ## Capturing groups
 
 `findGroups` finds the first match, like `find`, and returns its groups as a `regexp:Groups`, or nil if there is no match.

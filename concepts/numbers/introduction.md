@@ -38,7 +38,6 @@ Dividing an integer by zero, or a result too large for an `int`, stops the progr
 An `int` and a `float` are not converted to each other automatically.
 Only `*`, `/` and `%` accept one of each:
 
-
 - `+` and `-` need both operands to have the same type.
 - `*`, `/` and `%` also accept an `int` as the second operand, and `*` accepts one as either operand.
   The `int` is converted to a `float` first.

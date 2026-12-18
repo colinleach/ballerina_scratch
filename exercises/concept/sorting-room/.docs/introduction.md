@@ -76,8 +76,6 @@ describe({x: 1, y: 2}) // => "something else"
 A value is a `Point` only if it was made as one.
 A record literal passed straight to an `anydata` parameter has no record type to take, so it does not become a `Point`, and `is Point` is `false`: give it its type first, by assigning it to a `Point` variable.
 
-
-
 ### Library functions that return unions
 
 Some library functions return a union.

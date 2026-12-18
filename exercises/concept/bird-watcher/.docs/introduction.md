@@ -26,7 +26,6 @@ It cannot be assigned: to change the array, assign to its members by index, as i
 There are also `-=`, `*=` and `/=`, but no `%=`.
 Compound assignment also works on an array member, as in `counts[i] += 1`.
 
-
 Ballerina has no `++` or `--`: write `n += 1` instead.
 
 ### `foreach` over a range

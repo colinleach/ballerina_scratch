@@ -112,7 +112,6 @@ if e is OverheatingError {
 }
 ```
 
-
 ### Panics
 
 Some failures are bugs rather than expected outcomes, such as dividing by zero.

@@ -61,7 +61,6 @@ As with `pop` in the [Arrays concept][concept-arrays], the result must be used; 
 _ = stock.removeIfHasKey("coal");
 ```
 
-
 ### Looping over a map
 
 `foreach` over a map gives each value, and `keys()` gives an array of the keys:

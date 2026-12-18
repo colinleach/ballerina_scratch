@@ -75,7 +75,6 @@ board.get("Dave").score // => 100
 `removeIfHasKey(key)` does the same, but returns nil instead of panicking if the key is missing.
 Both return a value, which must be used: as with `pop` in the [Arrays concept][concept-arrays], assign an unwanted result to `_`, as in `_ = board.removeIfHasKey("Dave");`.
 
-
 ## Looping over a table
 
 `foreach` goes through the records in the order they were added, as for an array:

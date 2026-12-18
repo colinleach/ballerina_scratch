@@ -21,7 +21,6 @@
 - Testing a value of an optional type with `is`, as in the [Nil concept][concept-nil], narrows its type.
 - The narrowing also holds on the right of `&&`, so the second test of an `&&` can use the narrowed value.
 
-
 ## 4. Remove an item from the inventory
 
 - One of the two functions that remove a key does not panic when the key is missing.

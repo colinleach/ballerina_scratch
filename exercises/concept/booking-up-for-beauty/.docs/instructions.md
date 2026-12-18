@@ -50,7 +50,6 @@ description({year: 2019, month: 7, day: 6, hour: 9, minute: 5, utcOffset: {hours
 // => "You have an appointment on Saturday, July 6, 2019 at 09:05"
 ```
 
-
 ## 5. Return the anniversary date
 
 Implement the `anniversaryDate` function, which returns this year's anniversary of the salon's opening, September 15th, as a `time:Date`.

@@ -66,4 +66,3 @@ Use parentheses: `(value & mask) == 0`.
 
 [concept-conditionals]: https://exercism.org/tracks/ballerina/concepts/conditionals
 [concept-numbers]: https://exercism.org/tracks/ballerina/concepts/numbers
-

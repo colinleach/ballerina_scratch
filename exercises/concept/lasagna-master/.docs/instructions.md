@@ -101,4 +101,3 @@ Use your functions from tasks 1 and 2 to do the work.
 ```ballerina
 planLasagna(["noodles", "sauce", "noodles"]) // => [6, 100, 0.2]
 ```
-

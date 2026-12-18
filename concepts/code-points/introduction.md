@@ -19,7 +19,6 @@ string:Char two = "ab"; // compile error
 A `string:Char` can be used wherever a `string` can.
 Indexing a string gives a `string:Char`: `"Hello"[0]` is `"H"`, and, as for an array, the first index is 0.
 
-
 ## Looping over a string
 
 `foreach` goes through a string one character at a time, as it goes through an array in the [Loops concept][concept-loops]:

@@ -21,7 +21,6 @@ Both operands must have the same type: as with `+` and `-` in the [Numbers conce
 This holds even for a number written directly: if `price` is a `float`, `price == 2` is a compile error, so write `price == 2.0`.
 Convert a variable first, with `<float>` or `<int>`.
 
-
 Comparisons are done before `&&` and `||`, so they combine without parentheses:
 
 ```ballerina

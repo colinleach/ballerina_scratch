@@ -81,7 +81,6 @@ orders.sort(array:DESCENDING, byQuantity)
 
 Without `isolated`, passing it is a compile error that begins `incompatible types: expected 'isolated function`.
 
-
 ## Stability
 
 The sort is *stable*: members whose keys are equal keep their original order.

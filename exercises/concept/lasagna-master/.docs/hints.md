@@ -31,7 +31,6 @@
 - `quantities` takes separate arguments, but the layers are in an array: the introduction shows how to pass an array's members to a rest parameter.
 - A tuple's members can be taken apart into variables, as in the [Tuples concept][concept-tuples].
 
-
 [concept-arrays]: https://exercism.org/tracks/ballerina/concepts/arrays
 [concept-loops]: https://exercism.org/tracks/ballerina/concepts/loops
 [concept-numbers]: https://exercism.org/tracks/ballerina/concepts/numbers
