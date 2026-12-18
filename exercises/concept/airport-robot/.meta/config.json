@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "airport_robot.bal"
+    ],
+    "test": [
+      "tests/airport_robot_test.bal"
+    ],
+    "exemplar": [
+      ".meta/reference/airport_robot.bal"
+    ]
+  },
+  "forked_from": [
+    "go/airport-robot"
+  ],
+  "blurb": "Learn about object types by teaching an airport robot to greet travellers in their own languages."
+}

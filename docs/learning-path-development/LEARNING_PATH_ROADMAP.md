@@ -232,11 +232,13 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: The stub declares the `Car` class and its methods, without fields; task 1 adds the fields and `init`.
   `drive` and `init` return errors, which Go's version does not, to practise the `errors` prerequisite.
 
-### `object-types`
+### `object-types` ✅
 
 - **Prerequisites**: `objects`
 - **Teaches**: Object type definitions, classes that satisfy an object type structurally, inclusion with `*`, and `distinct` object types.
 - **Concept Exercise**: *Airport Robot* (`airport-robot`, existing story, from `go/airport-robot`): greet travellers in different languages through one object type.
+- **Note**: The stub declares an empty `Greeter`, which task 1 fills in, and `Italian` and `Portuguese` with `*Greeter` and method stubs, so that the tests compile; a new task 4 greets with an array of greeters.
+  `distinct` object types are in `about.md` only.
 
 ### `json`
 

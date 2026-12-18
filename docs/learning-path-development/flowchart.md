@@ -104,6 +104,7 @@ errors --objects--> objects["jedliks-toys"]
 style objects fill:#0f0
 
 objects --object-types--> object-types["airport-robot"]
+style object-types fill:#0f0
 
 maps --json--> json["json-exercise"]
 errors --json--> json["json-exercise"]

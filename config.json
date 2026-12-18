@@ -354,6 +354,18 @@
           "errors"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "airport-robot",
+        "name": "Airport Robot",
+        "uuid": "fc1e7023-9674-4f89-a9c5-58fd4edcba0c",
+        "concepts": [
+          "object-types"
+        ],
+        "prerequisites": [
+          "objects"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1176,6 +1188,11 @@
       "uuid": "9b7a5f5d-343b-4241-8630-9df8f2db8064",
       "slug": "objects",
       "name": "Objects"
+    },
+    {
+      "uuid": "8531a2f0-a076-48eb-aef2-f89838a64ca8",
+      "slug": "object-types",
+      "name": "Object Types"
     }
   ],
   "key_features": [

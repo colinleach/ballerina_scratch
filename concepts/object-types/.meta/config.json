@@ -1,0 +1,7 @@
+{
+  "blurb": "An object type lists the methods an object must have, like an interface: any class whose methods fit belongs to it. Covers object type definitions, structural typing, inclusion with *, distinct object types and object constructors.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}
