@@ -1,0 +1,7 @@
+{
+  "blurb": "The json type holds JSON values: build them with literals, read and write JSON text with fromJsonString and toJsonString, read fields with lax typing, and convert JSON to records with cloneWithType.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

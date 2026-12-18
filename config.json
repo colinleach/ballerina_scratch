@@ -366,6 +366,19 @@
           "objects"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "githup-api",
+        "name": "GitHup API",
+        "uuid": "41019fa9-0bc2-4146-ab20-64ea726fe7d9",
+        "concepts": [
+          "json"
+        ],
+        "prerequisites": [
+          "maps",
+          "errors"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1193,6 +1206,11 @@
       "uuid": "8531a2f0-a076-48eb-aef2-f89838a64ca8",
       "slug": "object-types",
       "name": "Object Types"
+    },
+    {
+      "uuid": "13a29cdb-e0df-4943-9a0e-dfefb42ea08b",
+      "slug": "json",
+      "name": "JSON"
     }
   ],
   "key_features": [

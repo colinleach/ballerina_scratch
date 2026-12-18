@@ -33,7 +33,7 @@ It is planned and built with Claude Code skills: `syllabus-design` writes and up
 - **Types in stubs**: a test that builds a record, or calls a method, does not compile unless the stub already declares the type.
   But writing the type is much of what `records`, `objects` and `object-types` teach.
   Decide for each when its exercise is written; the Fortran track's choices (in `../fortran_scratch/docs/learning-path-development/LEARNING_PATH_ROADMAP.md`) are a starting point.
-- **New stories needed**: `json` has no existing story.
+- **`json` story (decided, 2026-12-17)**: *GitHup API*, from Elm, the only JSON concept exercise on any track.
 - **Test results**: the test runner reports only pass or fail with a message (version 1 of the interface), so the website cannot show tests under their tasks.
   Concept exercises work with this, but launching them is better after the runner supports version 3.
 
@@ -240,12 +240,12 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: The stub declares an empty `Greeter`, which task 1 fills in, and `Italian` and `Portuguese` with `*Greeter` and method stubs, so that the tests compile; a new task 4 greets with an array of greeters.
   `distinct` object types are in `about.md` only.
 
-### `json`
+### `json` ✅
 
 - **Prerequisites**: `maps`, `errors`
 - **Teaches**: The `json` type, JSON literals, `map<json>`, accessing fields of a `json` value, `toJson` and `toJsonString`, `fromJsonString`, and converting to a record with `cloneWithType` or `fromJsonWithType`.
-- **Concept Exercise**: *To choose* (`json-exercise`, new story needed): read and write JSON documents.
-- **Note**: The track's practice exercise `basics-transformation-json` shows the kind of task; see **Open questions**.
+- **Concept Exercise**: *GitHup API* (`githup-api`, existing story, from `elm/githup-api`): read pull-request comments from a code-hosting site's JSON, and write a new comment back as JSON.
+- **Note**: The stub declares `User`, and a `Comment` with only some of its fields, which task 4 completes; the record types do the work of most of Elm's decoders.
 
 ### `regular-expressions`
 

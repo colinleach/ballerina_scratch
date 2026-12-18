@@ -106,8 +106,9 @@ style objects fill:#0f0
 objects --object-types--> object-types["airport-robot"]
 style object-types fill:#0f0
 
-maps --json--> json["json-exercise"]
-errors --json--> json["json-exercise"]
+maps --json--> json["githup-api"]
+errors --json--> json["githup-api"]
+style json fill:#0f0
 
 nil --regular-expressions--> regular-expressions["regular-chatbot"]
 

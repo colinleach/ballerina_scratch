@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "githup_api.bal"
+    ],
+    "test": [
+      "tests/githup_api_test.bal"
+    ],
+    "exemplar": [
+      ".meta/reference/githup_api.bal"
+    ]
+  },
+  "forked_from": [
+    "elm/githup-api"
+  ],
+  "blurb": "Learn about JSON by reading and writing the comments of a code-hosting site's web API."
+}
