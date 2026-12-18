@@ -428,6 +428,19 @@
           "errors"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "booking-up-for-beauty",
+        "name": "Booking up for Beauty",
+        "uuid": "9473dfc3-761a-4b69-8e94-3e7a6f23571d",
+        "concepts": [
+          "dates-times"
+        ],
+        "prerequisites": [
+          "errors",
+          "string-templates"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1280,6 +1293,11 @@
       "uuid": "9b18ce31-1967-494e-aa69-f3edcdd458aa",
       "slug": "randomness",
       "name": "Randomness"
+    },
+    {
+      "uuid": "fc1b7f55-29a2-4f9a-a3b7-78854c40524d",
+      "slug": "dates-times",
+      "name": "Dates and Times"
     }
   ],
   "key_features": [

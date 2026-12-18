@@ -275,12 +275,12 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Captain's Log* (`captains-log`, existing story, from `julia/captains-log`): generate random planets, registry numbers and stardates.
 - **Note**: `createIntInRange` excludes its end, and `ballerina/random` cannot be seeded, so the tests are statistical. The exercise's `Dependencies.toml` must be generated with the exemplar in place, so that it lists `random` and `time`.
 
-### `dates-times`
+### `dates-times` ✅
 
 - **Prerequisites**: `errors`, `string-templates`
 - **Teaches**: Importing `ballerina/time`, the `time:Utc` and `time:Civil` types, `time:utcNow`, `time:civilFromString` and `time:utcFromString` (RFC 3339 only), `time:utcToCivil` and `time:utcFromCivil`, and `time:utcAddSeconds` and `time:utcDiffSeconds`.
 - **Concept Exercise**: *Booking up for Beauty* (`booking-up-for-beauty`, existing story, from `julia/booking-up-for-beauty`, adapted): parse, check and describe appointment dates.
-- **Note**: `ballerina/time` parses only RFC 3339, so the first task's date format must change, or be parsed with string functions.
+- **Note**: `ballerina/time` parses only RFC 3339, so task 1 parses `"2023-07-25T13:45:00Z"` instead of Julia's US format (decided 2026-12-18). A new task 6, `reminderTime`, practises `time:utcAddSeconds`.
 
 ### `xml`
 

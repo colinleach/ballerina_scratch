@@ -125,4 +125,5 @@ style randomness fill:#0f0
 
 errors --dates-times--> dates-times["booking-up-for-beauty"]
 string-templates --dates-times--> dates-times["booking-up-for-beauty"]
+style dates-times fill:#0f0
 ```

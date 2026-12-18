@@ -1,0 +1,7 @@
+{
+  "blurb": "The ballerina/time module represents moments as time:Utc, for comparing and arithmetic, and dates as people write them as time:Civil. Covers RFC 3339 parsing, utcNow, conversions between Utc and Civil, utcAddSeconds and utcDiffSeconds.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

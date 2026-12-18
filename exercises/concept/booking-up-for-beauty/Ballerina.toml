@@ -1,0 +1,5 @@
+[package]
+org = "ballerina_exercism"
+name = "booking_up_for_beauty"
+version = "0.1.0"
+distribution = "2201.13.3"
