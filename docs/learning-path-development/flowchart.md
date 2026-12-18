@@ -117,6 +117,7 @@ numbers --bitwise-operations--> bitwise-operations["secrets"]
 style bitwise-operations fill:#0f0
 
 conditionals --recursion--> recursion["pipers-pie"]
+style recursion fill:#0f0
 
 string-templates --randomness--> randomness["captains-log"]
 errors --randomness--> randomness["captains-log"]

@@ -1,0 +1,7 @@
+{
+  "blurb": "A recursive function calls itself, with a base case that stops the recursion. Covers recursive cases, the call stack and StackOverflow, the lack of tail-call optimization in Ballerina, multiple and mutual recursion.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

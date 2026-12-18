@@ -261,11 +261,12 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Secrets* (`secrets`, existing story, from `julia/secrets`): shift, set, flip and clear bits.
 - **Note**: A new task 5, `isBitSet`, practises `1 << n` and the precedence of `&` below `!=`.
 
-### `recursion`
+### `recursion` ✅
 
 - **Prerequisites**: `conditionals`
 - **Teaches**: Recursive functions, base cases, and the stack overflow when recursion goes too deep.
 - **Concept Exercise**: *Piper's Pie* (`pipers-pie`, existing story, from `elm/pipers-pie`, as on the Scheme and Fortran tracks): compute factorials, double factorials and an approximation of π.
+- **Note**: Ballerina does not optimize tail calls, and overflows the stack at around ten thousand calls deep, so the exercise asks for recursion, not tail recursion; `limit` is a reserved word, so the parameter is `maxTerm`.
 
 ### `randomness`
 

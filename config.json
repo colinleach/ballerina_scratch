@@ -403,6 +403,18 @@
           "numbers"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "pipers-pie",
+        "name": "Piper's Pie",
+        "uuid": "f36a8b35-2a89-47f5-98dd-d79df96a0845",
+        "concepts": [
+          "recursion"
+        ],
+        "prerequisites": [
+          "conditionals"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1245,6 +1257,11 @@
       "uuid": "4f27fa22-ba9d-43d4-9b3d-23f4abd5929e",
       "slug": "bitwise-operations",
       "name": "Bitwise Operations"
+    },
+    {
+      "uuid": "b4ea0a9e-4b12-4e51-9b71-c71d50e20bd7",
+      "slug": "recursion",
+      "name": "Recursion"
     }
   ],
   "key_features": [
