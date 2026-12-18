@@ -101,6 +101,7 @@ maps --readonly--> readonly["authentication-system"]
 style readonly fill:#0f0
 
 errors --objects--> objects["jedliks-toys"]
+style objects fill:#0f0
 
 objects --object-types--> object-types["airport-robot"]
 

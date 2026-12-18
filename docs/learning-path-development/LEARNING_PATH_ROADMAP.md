@@ -224,11 +224,13 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
   `final` and `const` are taught but not tested.
   In 2201.13, reading a field after `is readonly` narrows a record variable crashes the compiler, so no task needs it.
 
-### `objects`
+### `objects` ✅
 
 - **Prerequisites**: `errors`
 - **Teaches**: `class` definitions, fields, `init`, `self`, methods, `new`, and `public` and `private` visibility, and how an object differs from a record.
-- **Concept Exercise**: *Jedlik's Toys* (`jedliks-toys`, existing story, from `go/jedliks-toys`): drive a remote-controlled car, and display its distance and battery.
+- **Concept Exercise**: *Jedlik's Toys* (`jedliks-toys`, existing story, from `go/jedliks-toys`): drive a remote-controlled car, display its distance and battery, check whether it can finish a track, and reject impossible cars.
+- **Note**: The stub declares the `Car` class and its methods, without fields; task 1 adds the fields and `init`.
+  `drive` and `init` return errors, which Go's version does not, to practise the `errors` prerequisite.
 
 ### `object-types`
 

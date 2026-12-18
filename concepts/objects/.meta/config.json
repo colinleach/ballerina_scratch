@@ -1,0 +1,7 @@
+{
+  "blurb": "Objects bundle data with methods, and can hide their fields: class definitions, fields, init, self, methods, new, public and private visibility, errors from init, and how an object differs from a record.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

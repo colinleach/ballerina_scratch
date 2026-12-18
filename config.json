@@ -342,6 +342,18 @@
           "maps"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "jedliks-toys",
+        "name": "Jedlik's Toys",
+        "uuid": "cda58a91-cc9b-4e7f-b9d2-11d4dfe8aadb",
+        "concepts": [
+          "objects"
+        ],
+        "prerequisites": [
+          "errors"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1159,6 +1171,11 @@
       "uuid": "1813f69f-4188-4c36-bc1f-e362c3e05a7a",
       "slug": "readonly",
       "name": "Readonly"
+    },
+    {
+      "uuid": "9b7a5f5d-343b-4241-8630-9df8f2db8064",
+      "slug": "objects",
+      "name": "Objects"
     }
   ],
   "key_features": [

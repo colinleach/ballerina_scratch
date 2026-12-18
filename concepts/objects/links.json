@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://ballerina.io/learn/by-example/defining-classes/",
+    "description": "Defining classes, by example"
+  },
+  {
+    "url": "https://ballerina.io/learn/by-example/object/",
+    "description": "Objects, by example"
+  },
+  {
+    "url": "https://ballerina.io/learn/by-example/init-function/",
+    "description": "Returning errors from init, by example"
+  },
+  {
+    "url": "https://ballerina.io/spec/lang/2024R1/#section_8.6",
+    "description": "Class definitions in the language specification"
+  }
+]
