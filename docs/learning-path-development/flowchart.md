@@ -71,6 +71,7 @@ loops --function-parameters--> function-parameters["lasagna-master"]
 style function-parameters fill:#0f0
 
 loops --higher-order-functions--> higher-order-functions["cheese-club"]
+style higher-order-functions fill:#0f0
 
 higher-order-functions --sorting--> sorting["ordering-ordeal"]
 records --sorting--> sorting["ordering-ordeal"]

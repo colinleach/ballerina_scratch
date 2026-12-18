@@ -158,12 +158,13 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Lasagna Master* (`lasagna-master`, existing story, from `go/lasagna-master`): estimate preparation time, quantities and scaling for a recipe; `preparationTime` has a default average time, and `quantities` takes its layers as a rest parameter, as in Swift's version.
 - **Note**: `loops` was added to the prerequisites, since counting layers and scaling amounts need loops.
 
-### `higher-order-functions`
+### `higher-order-functions` ✅
 
 - **Prerequisites**: `loops`
 - **Teaches**: Function types such as `function (int) returns boolean`, functions as values, anonymous functions and arrow functions `x => x * 2`, closures, and the array functions `map`, `filter`, `reduce`, `forEach`, `some` and `every`.
 - **Concept Exercise**: *Cheese Club* (`cheese-club`, existing story, from `julia/cheese-club`, adapted as on the Scheme track): classify customers and transform their ratings.
-- **Note**: The Julia version's last task builds a matrix; replace it.
+- **Note**: As on the Scheme track, the matrix is an array of rows, `int[][]`, and a fifth task scores each cheese.
+  A customer is only an array of ratings, without a name, since `tuples` and `records` are not prerequisites.
 
 ### `sorting`
 

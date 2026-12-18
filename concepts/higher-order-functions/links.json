@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://ballerina.io/learn/by-example/function-values/",
+    "description": "Function values, by example"
+  },
+  {
+    "url": "https://ballerina.io/learn/by-example/function-types/",
+    "description": "Function types, by example"
+  },
+  {
+    "url": "https://ballerina.io/learn/by-example/anonymous-function/",
+    "description": "Anonymous and arrow functions, by example"
+  },
+  {
+    "url": "https://ballerina.io/learn/by-example/function-closure/",
+    "description": "Closures, by example"
+  }
+]

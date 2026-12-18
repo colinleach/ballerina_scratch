@@ -240,6 +240,18 @@
           "loops"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "cheese-club",
+        "name": "Cheese Club",
+        "uuid": "8b1a1606-4af7-4628-85f2-c03005b49a9f",
+        "concepts": [
+          "higher-order-functions"
+        ],
+        "prerequisites": [
+          "loops"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1017,6 +1029,11 @@
       "uuid": "3c1f6787-da05-421c-888b-c7a3258a0d9d",
       "slug": "function-parameters",
       "name": "Function Parameters"
+    },
+    {
+      "uuid": "05817081-a38c-4dac-b139-855d913c72cd",
+      "slug": "higher-order-functions",
+      "name": "Higher-Order Functions"
     }
   ],
   "key_features": [

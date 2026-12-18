@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "cheese_club.bal"
+    ],
+    "test": [
+      "tests/cheese_club_test.bal"
+    ],
+    "exemplar": [
+      ".meta/reference/cheese_club.bal"
+    ]
+  },
+  "forked_from": [
+    "julia/cheese-club"
+  ],
+  "blurb": "Learn about higher-order functions by wrangling the ratings of a cheese club's most emphatic customers."
+}

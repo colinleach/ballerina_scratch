@@ -1,0 +1,7 @@
+{
+  "blurb": "Functions are values in Ballerina: function types, anonymous and arrow functions, closures, and the array functions map, filter, reduce, forEach, some and every.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}
