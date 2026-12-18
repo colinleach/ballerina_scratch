@@ -254,11 +254,12 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Regular Chatbot* (`regular-chatbot`, existing story, from `julia/regular-chatbot`): check commands and phone numbers, remove emojis, and extract links.
 - **Note**: Task 5 (greeting by name) practises `findGroups`; `split`, `replace` and `find` are in `about.md` only. In 2201.13, groups that take no part in a match are dropped from `Groups`, which `about.md` warns about.
 
-### `bitwise-operations`
+### `bitwise-operations` ✅
 
 - **Prerequisites**: `numbers`
 - **Teaches**: `&`, `|`, `^` and `~`, the shifts `<<`, `>>` and `>>>`, and hexadecimal literals such as `0xFF` (Ballerina has no binary literals).
 - **Concept Exercise**: *Secrets* (`secrets`, existing story, from `julia/secrets`): shift, set, flip and clear bits.
+- **Note**: A new task 5, `isBitSet`, practises `1 << n` and the precedence of `&` below `!=`.
 
 ### `recursion`
 

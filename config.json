@@ -391,6 +391,18 @@
           "nil"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "secrets",
+        "name": "Secrets",
+        "uuid": "14e48411-74d2-4dcd-8f5b-727de807c8a6",
+        "concepts": [
+          "bitwise-operations"
+        ],
+        "prerequisites": [
+          "numbers"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1228,6 +1240,11 @@
       "uuid": "5bc66e02-360c-436a-aac3-207016eb23bc",
       "slug": "regular-expressions",
       "name": "Regular Expressions"
+    },
+    {
+      "uuid": "4f27fa22-ba9d-43d4-9b3d-23f4abd5929e",
+      "slug": "bitwise-operations",
+      "name": "Bitwise Operations"
     }
   ],
   "key_features": [

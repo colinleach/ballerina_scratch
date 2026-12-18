@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://ballerina.io/spec/lang/2024R1/#section_6.25",
+    "description": "Shift expressions in the language specification"
+  },
+  {
+    "url": "https://ballerina.io/spec/lang/2024R1/#section_6.30",
+    "description": "Binary bitwise expressions in the language specification"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Bitwise_operation",
+    "description": "Bitwise operations on Wikipedia"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Two%27s_complement",
+    "description": "Two's complement, how negative integers are stored"
+  }
+]

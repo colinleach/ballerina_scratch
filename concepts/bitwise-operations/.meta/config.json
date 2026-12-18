@@ -1,0 +1,7 @@
+{
+  "blurb": "Bitwise operations work on the bits of an int: AND, OR, XOR and NOT with &, |, ^ and ~, the shifts <<, >> and >>>, masks, and hexadecimal literals for writing bit patterns.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}
