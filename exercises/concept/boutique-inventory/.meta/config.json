@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "boutique_inventory.bal"
+    ],
+    "test": [
+      "tests/boutique_inventory_test.bal"
+    ],
+    "exemplar": [
+      ".meta/reference/boutique_inventory.bal"
+    ]
+  },
+  "forked_from": [
+    "elixir/boutique-inventory"
+  ],
+  "blurb": "Learn about sorting and totalling in queries by taking stock of a fashion boutique's inventory."
+}

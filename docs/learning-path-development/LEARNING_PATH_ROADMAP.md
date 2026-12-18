@@ -199,11 +199,13 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: Items and outfits are records, which the stub declares, in place of Julia's dictionaries and tuples (neither is up the chain).
   Julia's task 1, building an item from tuples, becomes `itemNames`; a new task 5, `affordableOutfits`, practises `let`.
 
-### `query-aggregation`
+### `query-aggregation` ✅
 
 - **Prerequisites**: `query-expressions`, `sorting`
 - **Teaches**: `order by` with `ascending` and `descending` and several keys, `limit`, `collect` with aggregates such as `sum`, `count`, `max` and `min` (on a variable bound by `let` or a binding pattern), `group by`, and query actions with `do`.
-- **Concept Exercise**: *Boutique Inventory* (`boutique-inventory`, existing story, from `elixir/boutique-inventory`): sort the inventory by price, find the cheapest items, total the stock, and restock every item.
+- **Concept Exercise**: *Boutique Inventory* (`boutique-inventory`, existing story, from `elixir/boutique-inventory`): sort the inventory by price, find the cheapest items, total the stock overall and by category, and restock items that are running low.
+- **Note**: Items are records with a `category` and one `quantity`, in place of Elixir's maps of quantities by size; Elixir's `with_missing_price` and `update_names` are dropped.
+  `limit 0` panics in Ballerina 2201.13, so `cheapestItems` must check for a count below 1.
 
 ### `tables`
 

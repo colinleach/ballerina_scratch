@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://ballerina.io/learn/by-example/sort-iterable-objects/",
+    "description": "Sorting with order by, by example"
+  },
+  {
+    "url": "https://ballerina.io/learn/by-example/limit-clause/",
+    "description": "The limit clause, by example"
+  },
+  {
+    "url": "https://ballerina.io/learn/by-example/aggregation/",
+    "description": "Aggregation with collect and group by, by example"
+  },
+  {
+    "url": "https://ballerina.io/learn/by-example/query-actions/",
+    "description": "Query actions with do, by example"
+  },
+  {
+    "url": "https://ballerina.io/spec/lang/2024R1/#section_6.35",
+    "description": "Query expressions in the language specification"
+  }
+]

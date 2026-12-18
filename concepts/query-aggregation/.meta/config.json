@@ -1,0 +1,7 @@
+{
+  "blurb": "More query clauses: order by sorts, limit shortens, collect and group by work out totals with aggregates such as sum and count, and a query ending in do runs a block for each member.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

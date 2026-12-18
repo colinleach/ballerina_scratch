@@ -90,6 +90,7 @@ style query-expressions fill:#0f0
 
 query-expressions --query-aggregation--> query-aggregation["boutique-inventory"]
 sorting --query-aggregation--> query-aggregation["boutique-inventory"]
+style query-aggregation fill:#0f0
 
 records --tables--> tables["high-score-board"]
 maps --tables--> tables["high-score-board"]

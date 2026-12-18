@@ -303,6 +303,19 @@
           "higher-order-functions"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "boutique-inventory",
+        "name": "Boutique Inventory",
+        "uuid": "7d9a7058-528e-488a-b072-9e4dadd825ee",
+        "concepts": [
+          "query-aggregation"
+        ],
+        "prerequisites": [
+          "query-expressions",
+          "sorting"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1105,6 +1118,11 @@
       "uuid": "d35c2ccd-d949-44d1-8687-2406c3dee24b",
       "slug": "query-expressions",
       "name": "Query Expressions"
+    },
+    {
+      "uuid": "073988d9-27bc-420c-8391-96cf0e2f60d8",
+      "slug": "query-aggregation",
+      "name": "Query Aggregation"
     }
   ],
   "key_features": [
