@@ -55,6 +55,13 @@ stock.removeIfHasKey("iron") // => 5
 stock.removeIfHasKey("gold") // => ()
 ```
 
+As with `pop` in the [Arrays concept][concept-arrays], the result must be used; to remove a key only for the effect, assign the result to `_`:
+
+```ballerina
+_ = stock.removeIfHasKey("coal");
+```
+
+
 ### Looping over a map
 
 `foreach` over a map gives each value, and `keys()` gives an array of the keys:
@@ -86,5 +93,6 @@ Like an array, a map is not copied when it is assigned or passed to a function: 
 
 `==` compares two maps entry by entry, in any order: `{"a": 1, "b": 2} == {"b": 2, "a": 1}` is `true`.
 
+[concept-arrays]: https://exercism.org/tracks/ballerina/concepts/arrays
 [concept-nil]: https://exercism.org/tracks/ballerina/concepts/nil
 [concept-tuples]: https://exercism.org/tracks/ballerina/concepts/tuples

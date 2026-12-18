@@ -256,7 +256,8 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 
 ### `bitwise-operations` ✅
 
-- **Prerequisites**: `numbers`
+- **Prerequisites**: `conditionals`
+
 - **Teaches**: `&`, `|`, `^` and `~`, the shifts `<<`, `>>` and `>>>`, and hexadecimal literals such as `0xFF` (Ballerina has no binary literals).
 - **Concept Exercise**: *Secrets* (`secrets`, existing story, from `julia/secrets`): shift, set, flip and clear bits.
 - **Note**: A new task 5, `isBitSet`, practises `1 << n` and the precedence of `&` below `!=`.
@@ -284,6 +285,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 
 ### `xml` ✅
 
-- **Prerequisites**: `query-expressions`
+- **Prerequisites**: `query-expressions`, `string-templates`, `errors`
+
 - **Teaches**: The `xml` type, XML literals and templates, XML sequences, element names, attributes and `data()`, navigation such as `x/<tag>`, and queries over XML.
 - **Concept Exercise**: None: docs only

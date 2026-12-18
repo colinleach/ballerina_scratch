@@ -24,7 +24,8 @@ public function getUrls(string message) returns string[] {
 }
 
 public function niceToMeetYou(string fullName) returns string {
-    regexp:Groups? groups = re `(\w+), (\w+)`.findGroups(fullName);
+    regexp:Groups? groups = re `^(\w+), (\w+)$`.findGroups(fullName)
+;
     if groups is regexp:Groups {
         regexp:Span? surname = groups[1];
         regexp:Span? name = groups[2];

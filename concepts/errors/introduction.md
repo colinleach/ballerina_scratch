@@ -102,10 +102,19 @@ e is OverheatingError  // => true
 e is SensorBrokenError // => false
 ```
 
-After `e is OverheatingError` narrows its type, `e.detail().temperature` gives the temperature.
+After `e is OverheatingError` narrows its type, `detail()` gives a record with the temperature field:
+
+```ballerina
+if e is OverheatingError {
+    int temperature = e.detail().temperature; // => 540
+}
+```
+
 
 ## Panics
 
 Some failures are bugs rather than expected outcomes, such as dividing by zero.
 These *panic*, stopping the program, instead of returning an error.
 Return an error for anything the caller should expect to deal with; `panic` is for situations that should never happen.
+
+[concept-union-types]: https://exercism.org/tracks/ballerina/concepts/union-types

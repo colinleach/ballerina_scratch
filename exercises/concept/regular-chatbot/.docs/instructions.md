@@ -84,4 +84,6 @@ If the full name is not in that form, the chatbot greets the user with the full 
 ```ballerina
 niceToMeetYou("Smith, John") // => "Nice to meet you, John Smith"
 niceToMeetYou("Cher")        // => "Nice to meet you, Cher"
+niceToMeetYou("Smith, John Paul") // => "Nice to meet you, Smith, John Paul"
+
 ```

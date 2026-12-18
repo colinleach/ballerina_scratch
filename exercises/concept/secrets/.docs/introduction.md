@@ -63,7 +63,8 @@ A mask with a single bit at position `n` is `1 << n`.
 
 ### Precedence
 
-`&`, `^` and `|` come after the comparisons, so `value & mask == 0` means `value & (mask == 0)`, which is a compile error.
+`&`, `^` and `|` come after the comparisons, such as `==` and `!=` from the [Conditionals concept][concept-conditionals], so `value & mask == 0` means `value & (mask == 0)`, which is a compile error.
 Use parentheses: `(value & mask) == 0`.
 
+[concept-conditionals]: https://exercism.org/tracks/ballerina/concepts/conditionals
 [concept-numbers]: https://exercism.org/tracks/ballerina/concepts/numbers

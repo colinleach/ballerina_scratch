@@ -26,3 +26,8 @@ public function scaleRecipe(float[] amounts, int portions) returns float[] {
     }
     return scaled;
 }
+
+public function planLasagna(string[] layers) returns [int, int, float] {
+    var [noodles, sauce] = quantities(...layers);
+    return [preparationTime(layers), noodles, sauce];
+}

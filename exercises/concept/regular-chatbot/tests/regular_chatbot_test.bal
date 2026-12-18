@@ -128,3 +128,9 @@ function greetsAUserWithAccentedLetters() {
 function greetsAUserWithOnlyOneName() {
     test:assertEquals(niceToMeetYou("Cher"), "Nice to meet you, Cher");
 }
+
+@test:Config {groups: ["task-5"]}
+function greetsAUserWithTwoFirstNamesByFullName() {
+    test:assertEquals(niceToMeetYou("Smith, John Paul"), "Nice to meet you, Smith, John Paul");
+}
+

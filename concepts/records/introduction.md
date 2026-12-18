@@ -14,7 +14,8 @@ public type Point record {|
 ```
 
 The `{|` and `|}` make a *closed* record: a `Point` has exactly the fields `x` and `y`, and no others.
-Like a function, a type that is used outside its module, as by the tests in an exercise, must be declared `public`.
+A type that a `public` function takes or returns should be declared `public` too; otherwise the compiler warns `attempt to expose non-public symbol`.
+
 
 Type names are written in PascalCase, and field names in camelCase.
 

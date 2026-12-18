@@ -52,6 +52,8 @@ board["Nobody"]       // => ()
 board["Dave"]?.score  // => 0
 ```
 
+`?.` reads a field of a value that may be nil: if the value is nil, the result is nil too, instead of a compile error.
+
 `hasKey(key)` says whether a key is there, `keys()` gives an array of the keys, and `length()` gives the number of records.
 
 ## Changing records
@@ -70,7 +72,9 @@ board.get("Dave").score // => 100
 ## Removing records
 
 `remove(key)` removes the record with a key and returns it, and panics if there is none.
-`removeIfHasKey(key)` does the same, but does nothing if the key is missing.
+`removeIfHasKey(key)` does the same, but returns nil instead of panicking if the key is missing.
+Both return a value, which must be used: as with `pop` in the [Arrays concept][concept-arrays], assign an unwanted result to `_`, as in `_ = board.removeIfHasKey("Dave");`.
+
 
 ## Looping over a table
 
@@ -84,5 +88,7 @@ foreach Player player in board {
 
 Since the records are shared, this changes the scores in the table.
 
+[concept-arrays]: https://exercism.org/tracks/ballerina/concepts/arrays
 [concept-maps]: https://exercism.org/tracks/ballerina/concepts/maps
+
 [concept-records]: https://exercism.org/tracks/ballerina/concepts/records

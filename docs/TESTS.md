@@ -24,43 +24,38 @@ exercism download --track ballerina --exercise <exercise-name>
 
 ## Test your solution
 
-Some Ballerina exercises will have a single test, while others will have multiple tests. The tests can be found in the respective test file of the `/tests` directory inside the root directory of the exercise.
+The tests are in the `tests` directory of the exercise.
+Run them from the exercise's directory:
 
-### Test exercise with a single test
-
-Execute the command below to run the test of the exercise.
-
-By default, only the first test is enabled. This is intentional as it allows you to focus on just making that one test pass. 
-     
 ```sh
-bal test
+bal test --offline
 ```
 
-### Test exercise with multiple tests
+`--offline` uses only the modules that come with Ballerina, as the Exercism test runner does.
 
-Follow the steps below to test an exercise with multiple tests.
+### Concept exercises
 
-1. Once the first test passes, enable the next test by removing the `enable: false` property of the `@test:Config` annotation.
+In a concept exercise, every test is enabled from the start.
+The tests of each task are in a group named after it, `task-1`, `task-2` and so on, so you can run only the tasks you have done:
 
-     ```ballerina
-     @test:Config {
-       enable: false
-     }
-     function nextTestCase() {
-     }
-     ``` 
+```sh
+bal test --offline --groups task-1,task-2
+```
 
-2.  Execute the command below to run the enabled test.
+### Practice exercises
 
-   ```sh
-     bal test
-   ```
+In a practice exercise, only the first test is enabled at first, so that you can focus on making that one test pass.
+Once it passes, enable the next test by removing `enable: false` from its `@test:Config` annotation:
 
-3. Repeat the two steps above to enable the remaining tests.
+```ballerina
+@test:Config {
+    enable: false
+}
+function nextTestCase() {
+}
+```
 
-You have successfully completed the exercise by enabling all tests and making sure that your implementation passes each one.
-
-Good luck and have fun solving the exercises!
+Then run the tests again, and repeat until every test is enabled and passes.
 
 If you need any help, do not forget to reach out on the channels below.
 - [Ballerina forum](https://forum.exercism.org/c/programming/ballerina/232)

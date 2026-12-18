@@ -71,7 +71,7 @@ int totalStock = from Item item in inventory
 // => 14
 ```
 
-The aggregate must be given a variable of the query, here declared with `let`: `sum(item.quantity)` is a compile error.
+The aggregate must be given a variable of the query, here declared with `let`: `sum(item.quantity)` is a compile error, with the unhelpful message `undefined function 'sum'`.
 
 A *binding pattern* in the `from` clause is shorter: `var {quantity}` takes each record apart, and declares a variable named after its field:
 
@@ -83,6 +83,8 @@ int totalStock = from var {quantity} in inventory
 
 A binding pattern can name several fields, as in `var {category, quantity}`.
 `max` and `min` give nil when there are no values, so their result is optional, such as `int?`.
+`sum` and `count` give 0 when there are no values.
+
 
 ### `group by`
 

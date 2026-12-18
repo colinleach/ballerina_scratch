@@ -35,7 +35,9 @@ Dividing an integer by zero, or a result too large for an `int`, stops the progr
 
 ## Mixing `int` and `float`
 
-An `int` is never converted to a `float`, or the other way round, without your asking, except by `*`, `/` and `%`:
+An `int` and a `float` are not converted to each other automatically.
+Only `*`, `/` and `%` accept one of each:
+
 
 - `+` and `-` need both operands to have the same type.
 - `*`, `/` and `%` also accept an `int` as the second operand, and `*` accepts one as either operand.

@@ -36,7 +36,14 @@ string[] names = from Item item in items
 // => ["Shirt", "Jeans"]
 ```
 
-A record literal can follow `select` too, to build a new record for each member.
+A record literal can follow `select` too, to build a new record for each member:
+
+```ballerina
+Item[] doubled = from Item item in items
+    select {name: item.name, price: item.price * 2};
+// => [{name: "Shirt", price: 70}, {name: "Jeans", price: 60}]
+```
+
 
 ## `where`
 

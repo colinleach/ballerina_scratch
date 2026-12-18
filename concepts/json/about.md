@@ -147,12 +147,18 @@ An open record cannot, since its extra fields could hold values that are not JSO
 `==` compares JSON values by their contents, so two values parsed from differently formatted text are equal if they hold the same data.
 The order of an object's keys does not matter to `==`, though it is kept when the value is printed.
 
+## XML
+
+Ballerina also has XML built into the language, with an `xml` type, XML templates and operators to navigate XML; the [XML concept][concept-xml] describes them.
+
 [concept-errors]: https://exercism.org/tracks/ballerina/concepts/errors
 [concept-maps]: https://exercism.org/tracks/ballerina/concepts/maps
 [concept-nil]: https://exercism.org/tracks/ballerina/concepts/nil
 [concept-records]: https://exercism.org/tracks/ballerina/concepts/records
 [concept-string-templates]: https://exercism.org/tracks/ballerina/concepts/string-templates
 [concept-union-types]: https://exercism.org/tracks/ballerina/concepts/union-types
+[concept-xml]: https://exercism.org/tracks/ballerina/concepts/xml
+
 [ref-bbe-access-json-elements]: https://ballerina.io/learn/by-example/access-json-elements/
 [ref-bbe-json-type]: https://ballerina.io/learn/by-example/json-type/
 [ref-spec-json]: https://ballerina.io/spec/lang/2024R1/#section_5.6.11

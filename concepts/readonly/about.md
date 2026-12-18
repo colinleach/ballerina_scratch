@@ -14,8 +14,9 @@ The [Immutability][ref-bbe-immutability] and [Readonly type][ref-bbe-readonly-ty
 A variable declared `final` must be given a value when it is declared, and cannot be assigned again:
 
 ```ballerina
-final int limit = 5;
-limit = 6; // compile error: cannot assign a value to final 'limit'
+final int maxTries = 5;
+maxTries = 6; // compile error: cannot assign a value to final 'maxTries'
+
 ```
 
 `final` is about the variable, not the value.

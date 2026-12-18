@@ -32,6 +32,8 @@
 
 - Capturing groups can pick out the surname and the first name.
 - `\w` also matches letters with accents.
+- The pattern must match the whole name, not only part of it, or a name such as `"Smith, John Paul"` would match.
+
 - The result of finding groups, and each group in it, may be nil, as in the [Nil concept][concept-nil], so check them with `is` before use.
 
 [concept-arrays]: https://exercism.org/tracks/ballerina/concepts/arrays

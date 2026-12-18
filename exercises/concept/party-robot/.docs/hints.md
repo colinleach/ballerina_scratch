@@ -19,6 +19,8 @@
 - The function from task 1 already gives the first line.
 - `\n` does not make a new line inside a template, but it does in an ordinary string literal, as in the [Strings concept][concept-strings].
 - `padZero` adds leading zeros to a string, so convert the table number to a string first.
+- `table` is a reserved word in Ballerina, so it cannot be a variable name: use another name, such as `tableText`.
+
 - `toFixedString` gives a `float` as a string, with a fixed number of digits after the decimal point.
 - The [String Templates concept][concept-string-templates] has more about both functions.
 

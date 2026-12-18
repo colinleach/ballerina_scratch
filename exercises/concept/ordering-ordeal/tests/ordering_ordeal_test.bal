@@ -111,43 +111,67 @@ function productionScheduleLeavesOrdersUnchanged() {
 // Task 4: Make the shipping schedule
 
 @test:Config {groups: ["task-4"]}
-function shipsInArrivalOrder() {
+function shipsByCustomer() {
     Order[] schedule = [
-        {id: 2, customer: "b", quantity: 3},
-        {id: 1, customer: "a", quantity: 2},
-        {id: 3, customer: "c", quantity: 1}
+        {id: 2, customer: "Bo", quantity: 3},
+        {id: 1, customer: "Ana", quantity: 2},
+        {id: 3, customer: "Cy", quantity: 1}
     ];
     Order[] expected = [
-        {id: 1, customer: "a", quantity: 2},
-        {id: 2, customer: "b", quantity: 3},
-        {id: 3, customer: "c", quantity: 1}
+        {id: 1, customer: "Ana", quantity: 2},
+        {id: 2, customer: "Bo", quantity: 3},
+        {id: 3, customer: "Cy", quantity: 1}
     ];
     test:assertEquals(shippingSchedule(schedule), expected);
 }
 
 @test:Config {groups: ["task-4"]}
-function shipsAfterProductionInArrivalOrder() {
+function shipsByCustomerThenArrival() {
+    Order[] schedule = [
+        {id: 2, customer: "Bo", quantity: 3},
+        {id: 4, customer: "Ana", quantity: 3},
+        {id: 1, customer: "Ana", quantity: 2},
+        {id: 3, customer: "Cy", quantity: 2}
+    ];
+    Order[] expected = [
+        {id: 1, customer: "Ana", quantity: 2},
+        {id: 4, customer: "Ana", quantity: 3},
+        {id: 2, customer: "Bo", quantity: 3},
+        {id: 3, customer: "Cy", quantity: 2}
+    ];
+    test:assertEquals(shippingSchedule(schedule), expected);
+}
+
+@test:Config {groups: ["task-4"]}
+function shipsOneCustomersOrdersInArrivalOrder() {
+    Order[] schedule = [
+        {id: 5, customer: "Di", quantity: 1},
+        {id: 2, customer: "Di", quantity: 4},
+        {id: 9, customer: "Di", quantity: 2}
+    ];
+    Order[] expected = [
+        {id: 2, customer: "Di", quantity: 4},
+        {id: 5, customer: "Di", quantity: 1},
+        {id: 9, customer: "Di", quantity: 2}
+    ];
+    test:assertEquals(shippingSchedule(schedule), expected);
+}
+
+@test:Config {groups: ["task-4"]}
+function shipsAfterProductionByCustomerThenArrival() {
     Order[] orders = [
-        {id: 1, customer: "c", quantity: 6},
-        {id: 2, customer: "b", quantity: 5},
-        {id: 3, customer: "a", quantity: 7}
-    ];
-    test:assertEquals(shippingSchedule(productionSchedule(orders)), orders);
-}
-
-@test:Config {groups: ["task-4"]}
-function shipsByIdNotByCustomer() {
-    Order[] schedule = [
-        {id: 12, customer: "a", quantity: 1},
-        {id: 3, customer: "b", quantity: 1},
-        {id: 7, customer: "c", quantity: 1}
+        {id: 1, customer: "Cy", quantity: 6},
+        {id: 2, customer: "Ana", quantity: 5},
+        {id: 3, customer: "Cy", quantity: 7},
+        {id: 4, customer: "Ana", quantity: 1}
     ];
     Order[] expected = [
-        {id: 3, customer: "b", quantity: 1},
-        {id: 7, customer: "c", quantity: 1},
-        {id: 12, customer: "a", quantity: 1}
+        {id: 2, customer: "Ana", quantity: 5},
+        {id: 4, customer: "Ana", quantity: 1},
+        {id: 1, customer: "Cy", quantity: 6},
+        {id: 3, customer: "Cy", quantity: 7}
     ];
-    test:assertEquals(shippingSchedule(schedule), expected);
+    test:assertEquals(shippingSchedule(productionSchedule(orders)), expected);
 }
 
 @test:Config {groups: ["task-4"]}

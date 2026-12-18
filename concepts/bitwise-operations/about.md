@@ -118,13 +118,18 @@ Write `(value & mask) == 0` instead: parentheses make bitwise expressions cleare
 ## Bytes
 
 Ballerina also has a `byte` type, for integers from 0 to 255, which arrays of bytes, `byte[]`, use for binary data.
-`&`, `|` and `^` on two bytes give a `byte`, but `~` and the shifts give an `int`, as for any integer:
+`&` gives a `byte` if either operand is a `byte`, and `|` and `^` if both are.
+`>>` and `>>>` on a `byte` give a `byte`, but `<<` and `~` give an `int`, since they can make a larger value:
 
 ```ballerina
 byte b = 0xF0;
-byte low = b & 0x3C; // => 48
-int flipped = ~b;    // => -241
+byte low = b & 0x3C;  // => 48
+byte half = b >> 1;   // => 120
+int doubled = b << 1; // => 480
+int flipped = ~b;     // => -241
+
 ```
+
 
 [concept-booleans]: https://exercism.org/tracks/ballerina/concepts/booleans
 [concept-errors]: https://exercism.org/tracks/ballerina/concepts/errors

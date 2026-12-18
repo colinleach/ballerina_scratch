@@ -18,7 +18,7 @@
 - Use the functions from tasks 1 and 2 to get Azara's coordinate in Rui's format.
 - `==` compares two tuples member by member.
 
-## 4. Combine matched records
+## 4. Combine matched entries
 
 - A list binding pattern, such as `var [a, b] = ...`, can take each tuple apart into named variables.
 - `_` skips a member that you do not need.

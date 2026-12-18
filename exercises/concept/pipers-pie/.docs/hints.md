@@ -19,6 +19,8 @@
 
 - The sum up to `maxTerm` is the sum up to `maxTerm - 1`, plus the term for `maxTerm`.
 - Your functions from tasks 1 and 2 can work out each term.
+- You can also write a helper function of your own; a function that only your solution calls need not be `public`.
+
 - Dividing two `int`s discards the fractional part, so convert them to `float` first, as in the [Numbers concept][concept-numbers].
 
 [concept-numbers]: https://exercism.org/tracks/ballerina/concepts/numbers

@@ -30,7 +30,8 @@ Then each *match clause* is tried in order: a pattern, `=>`, and a block, whose 
 The block of the first clause whose pattern matches runs, and the `match` statement is finished.
 
 Unlike `switch` in C, Java and JavaScript, there is no falling through from one clause into the next, so no `break` is needed.
-And unlike `switch` in modern Java, or `match` in Rust and Kotlin, `match` is only a statement, never an expression: `int v = match card { ... };` is a syntax error.
+And unlike `switch` in modern Java, or `match` in Rust and `when` in Kotlin,
+ `match` is only a statement, never an expression: `int v = match card { ... };` is a syntax error.
 To get a value from a `match`, return it from each clause, as above, or assign it to a variable declared before the `match`.
 
 If no pattern matches, nothing happens: a `match` need not handle every possible value.

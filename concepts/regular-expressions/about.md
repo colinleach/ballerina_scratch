@@ -74,7 +74,7 @@ phone.isFullMatch("call 555-1234") // => false
 ```
 
 The same test can be written the other way round, with the `string` function `matches`: `"555-1234".matches(phone)`.
-`includesMatch` tells whether the pattern matches anywhere in the string.
+Another `string` function, `includesMatch`, tells whether the pattern matches anywhere in the string: `"call 555-1234".includesMatch(phone)` is `true`.
 
 ## Finding matches
 
@@ -100,7 +100,8 @@ spans.length()       // => 3
 spans[1].substring() // => "22"
 ```
 
-`matchAt` tests for a match that starts exactly at a given index.
+`matchAt(str, i)` is like `isFullMatch`, but starts at index `i`: the match must begin at `i` and run to the end of the string.
+
 
 ## Capturing groups
 

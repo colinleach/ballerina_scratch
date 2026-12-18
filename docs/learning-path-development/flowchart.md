@@ -113,7 +113,7 @@ style json fill:#0f0
 nil --regular-expressions--> regular-expressions["regular-chatbot"]
 style regular-expressions fill:#0f0
 
-numbers --bitwise-operations--> bitwise-operations["secrets"]
+conditionals --bitwise-operations--> bitwise-operations["secrets"]
 style bitwise-operations fill:#0f0
 
 conditionals --recursion--> recursion["pipers-pie"]

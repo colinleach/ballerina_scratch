@@ -14,6 +14,8 @@ string:RegExp emoji = re `emoji[0-9]+`;
 ```
 
 Inside the backticks, a backslash is part of the pattern, so `\d` means a digit, without doubling the backslash.
+`\d`, `\w` and `\s` mean a digit, a word character and a space character, as in JavaScript, except that `\d` and `\w` also match digits and letters outside ASCII, such as `é`.
+
 The compiler checks the pattern, so a mistake such as an unclosed `[` is a compile error.
 
 Flags apply to a group: `(?i:...)` ignores case inside the group.

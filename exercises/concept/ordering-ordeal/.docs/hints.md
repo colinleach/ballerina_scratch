@@ -21,7 +21,9 @@
 
 ## 4. Make the shipping schedule
 
-- This is the same kind of sort as task 3, by a different field, and in the other direction.
+- One key function picks out one field, but this order uses two: the customer, then the `id`.
+- `sort` is stable, so sorting twice works: members with equal keys in the second sort keep the order the first sort gave them.
+  Think about which field to sort by first.
 
 [concept-higher-order-functions]: https://exercism.org/tracks/ballerina/concepts/higher-order-functions
 [concept-strings]: https://exercism.org/tracks/ballerina/concepts/strings

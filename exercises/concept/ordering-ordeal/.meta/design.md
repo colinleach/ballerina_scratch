@@ -36,7 +36,7 @@ Teach the `sorting` concept: `sort` with a direction and a key function, sorting
   - task 1 sorts the quantities into a new array;
   - task 2 sorts the customers' names, ignoring case, to practise a key function on strings;
   - task 3 sorts `Order` records by quantity, in place of Julia's customers sorted by a permutation;
-  - task 4 sorts them back by `id`, in place of Julia's inverse permutation.
+  - task 4 sorts them by customer, then by `id`, in place of Julia's inverse permutation: it needs two sorts, the second relying on stability.
 - The stub defines `Order`, since the tests build orders, and writing record types is the `records` concept's job.
 - The stub does not import `ballerina/lang.array`: an unused import is a compile error, so the student adds it.
 - Tests check that the original arrays are unchanged, which catches a hand-written sort that changes its argument, and that equal quantities keep their arrival order.

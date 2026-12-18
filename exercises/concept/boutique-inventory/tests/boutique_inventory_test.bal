@@ -71,7 +71,13 @@ function findsNoItemsWhenCountIsZero() {
 }
 
 @test:Config {groups: ["task-2"]}
+function findsNoItemsWhenCountIsNegative() {
+    test:assertEquals(cheapestItems(boutiqueTestInventory(), -1), []);
+}
+
+@test:Config {groups: ["task-2"]}
 function findsNoItemsInEmptyInventory() {
+
     test:assertEquals(cheapestItems([], 2), []);
 }
 

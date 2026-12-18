@@ -2,8 +2,8 @@
 
 In this exercise, you will write some more code to help you prepare and cook your brilliant lasagna from your favorite cookbook.
 
-You have four tasks.
-The first is about the cooking itself, and the other three are about preparing the perfect lasagna.
+You have five tasks.
+The first is about the cooking itself, the next three are about preparing the perfect lasagna, and the last brings the first two together.
 
 ## 1. Estimate the preparation time
 
@@ -87,3 +87,18 @@ float[] amounts = [1.2, 3.6, 10.5];
 scaleRecipe(amounts, 4) // => [2.4, 7.2, 21.0]
 amounts                 // => [1.2, 3.6, 10.5], unchanged
 ```
+
+## 5. Plan the lasagna
+
+Before you start, you want everything you need to know about a lasagna in one place.
+
+Implement the `planLasagna` function, which takes the layers, a `string[]`.
+It returns a tuple, `[int, int, float]`, of the preparation time in minutes, the grams of noodles and the liters of sauce.
+The preparation time uses the usual average of 2 minutes per layer.
+
+Use your functions from tasks 1 and 2 to do the work.
+
+```ballerina
+planLasagna(["noodles", "sauce", "noodles"]) // => [6, 100, 0.2]
+```
+

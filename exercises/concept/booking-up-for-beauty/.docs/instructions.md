@@ -39,13 +39,17 @@ isAfternoonAppointment({year: 2023, month: 3, day: 29, hour: 15, minute: 0}) // 
 ## 4. Describe the time and date of the appointment
 
 Implement the `description` function, which takes an appointment, a `time:Civil`, and returns a description of its date and time, as a `string`.
-The hour and the minute always have two digits each.
+The hour and the minute always have two digits each, but the day of the month has no leading zero.
 The appointment may not have its day of the week filled in; if it has no time zone, the function returns an error.
 
 ```ballerina
 description({year: 2023, month: 3, day: 29, hour: 15, minute: 0, utcOffset: {hours: 0, minutes: 0}})
 // => "You have an appointment on Wednesday, March 29, 2023 at 15:00"
+
+description({year: 2019, month: 7, day: 6, hour: 9, minute: 5, utcOffset: {hours: 0, minutes: 0}})
+// => "You have an appointment on Saturday, July 6, 2019 at 09:05"
 ```
+
 
 ## 5. Return the anniversary date
 

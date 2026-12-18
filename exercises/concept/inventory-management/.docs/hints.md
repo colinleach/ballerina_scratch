@@ -18,7 +18,9 @@
 ## 3. Decrement items in the inventory
 
 - Check that the item is in the inventory, and that its quantity is above 0, before changing it.
-- Testing a nilable value with `is`, as in the [Nil concept][concept-nil], narrows its type.
+- Testing a value of an optional type with `is`, as in the [Nil concept][concept-nil], narrows its type.
+- The narrowing also holds on the right of `&&`, so the second test of an `&&` can use the narrowed value.
+
 
 ## 4. Remove an item from the inventory
 

@@ -1,4 +1,4 @@
-public function getCoordinate([string, string] azaraRecord) returns string {
+public function getCoordinate([string, string] azaraEntry) returns string {
     panic error("Please implement the 'getCoordinate' function");
 }
 
@@ -6,11 +6,11 @@ public function convertCoordinate(string coordinate) returns [string, string] {
     panic error("Please implement the 'convertCoordinate' function");
 }
 
-public function compareRecords([string, string] azaraRecord, [string, [string, string], string] ruiRecord) returns boolean {
-    panic error("Please implement the 'compareRecords' function");
+public function compareEntries([string, string] azaraEntry, [string, [string, string], string] ruiEntry) returns boolean {
+    panic error("Please implement the 'compareEntries' function");
 }
 
-public function createRecord([string, string] azaraRecord, [string, [string, string], string] ruiRecord)
+public function createEntry([string, string] azaraEntry, [string, [string, string], string] ruiEntry)
         returns [string, string, string, string] {
-    panic error("Please implement the 'createRecord' function");
+    panic error("Please implement the 'createEntry' function");
 }

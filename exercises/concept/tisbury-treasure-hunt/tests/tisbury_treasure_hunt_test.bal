@@ -36,12 +36,12 @@ function convertCoordinateCases() returns map<[string, [string, string]]> {
 
 // Task 3: Match coordinates
 
-@test:Config {groups: ["task-3"], dataProvider: compareRecordsCases}
-function comparesCoordinates([string, string] azaraRecord, [string, [string, string], string] ruiRecord, boolean expected) {
-    test:assertEquals(compareRecords(azaraRecord, ruiRecord), expected);
+@test:Config {groups: ["task-3"], dataProvider: compareEntriesCases}
+function comparesCoordinates([string, string] azaraEntry, [string, [string, string], string] ruiEntry, boolean expected) {
+    test:assertEquals(compareEntries(azaraEntry, ruiEntry), expected);
 }
 
-function compareRecordsCases() returns map<[[string, string], [string, [string, string], string], boolean]> {
+function compareEntriesCases() returns map<[[string, string], [string, [string, string], string], boolean]> {
     return {
         "Scrimshaw Whale's Tooth at Deserted Docks": [
             ["Scrimshaw Whale's Tooth", "2A"],
@@ -91,15 +91,15 @@ function compareRecordsCases() returns map<[[string, string], [string, [string, 
     };
 }
 
-// Task 4: Combine matched records
+// Task 4: Combine matched entries
 
-@test:Config {groups: ["task-4"], dataProvider: createRecordCases}
-function combinesMatchedRecords([string, string] azaraRecord, [string, [string, string], string] ruiRecord,
+@test:Config {groups: ["task-4"], dataProvider: createEntryCases}
+function combinesMatchedEntries([string, string] azaraEntry, [string, [string, string], string] ruiEntry,
         [string, string, string, string] expected) {
-    test:assertEquals(createRecord(azaraRecord, ruiRecord), expected);
+    test:assertEquals(createEntry(azaraEntry, ruiEntry), expected);
 }
 
-function createRecordCases() returns map<[[string, string], [string, [string, string], string], [string, string, string, string]]> {
+function createEntryCases() returns map<[[string, string], [string, [string, string], string], [string, string, string, string]]> {
     return {
         "Scrimshaw Whale's Tooth at Deserted Docks": [
             ["Scrimshaw Whale's Tooth", "2A"],

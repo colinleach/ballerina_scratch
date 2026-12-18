@@ -23,6 +23,8 @@ quantities.sort(array:DESCENDING) // => [9, 8, 6, 5]
 ```
 
 Calling `sort` as a method needs no import: only the `array:` prefix does.
+The modules named after built-in types, such as `int`, `float` and `string`, are always available, which is why `float:floor` needs no import; `array` is not one of them.
+An import that is not used is a compile error, `unused module prefix 'array'`.
 
 ## Which types can be sorted
 
@@ -65,8 +67,20 @@ orders.sort(array:DESCENDING, o => o.quantity)
 // => [{customer: "Bo", quantity: 3}, {customer: "Ana", quantity: 2}, {customer: "Cy", quantity: 2}]
 ```
 
-A key function must not use a variable from around it that could change, such as a local array: the compiler rejects it.
+A key function must be *isolated*: it must not use a variable from around it that could change, such as a local array, or even a local `int`.
+The compiler rejects one that does, with `invalid access of mutable storage in an 'isolated' function`.
 An arrow function that uses only its parameter, as in these examples, is always allowed.
+
+A named function, as in the [Higher-Order Functions concept][concept-higher-order-functions], can be a key only if it is declared `isolated function`:
+
+```ballerina
+isolated function byQuantity(Order o) returns int => o.quantity;
+
+orders.sort(array:DESCENDING, byQuantity)
+```
+
+Without `isolated`, passing it is a compile error that begins `incompatible types: expected 'isolated function`.
+
 
 ## Stability
 

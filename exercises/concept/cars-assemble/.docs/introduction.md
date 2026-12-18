@@ -18,7 +18,9 @@ Ballerina has the usual comparison operators, which give a `boolean`, as in the 
 | `>=`     | greater than or equal to | `2 >= 3` | `false` |
 
 Both operands must have the same type: as with `+` and `-` in the [Numbers concept][concept-numbers], comparing an `int` with a `float` is a compile error.
-Convert one of them first, with `<float>` or `<int>`.
+This holds even for a number written directly: if `price` is a `float`, `price == 2` is a compile error, so write `price == 2.0`.
+Convert a variable first, with `<float>` or `<int>`.
+
 
 Comparisons are done before `&&` and `||`, so they combine without parentheses:
 

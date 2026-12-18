@@ -34,6 +34,8 @@
 
 - Arithmetic on times is done on `time:Utc` values, in seconds.
 - There are 24 × 60 × 60 seconds in 24 hours.
+- `time:utcAddSeconds` takes a `time:Seconds`, not an `int`, so write the number of seconds directly in the call, as the introduction shows, rather than in an `int` variable or constant.
+
 
 [concept-arrays]: https://exercism.org/tracks/ballerina/concepts/arrays
 [concept-errors]: https://exercism.org/tracks/ballerina/concepts/errors

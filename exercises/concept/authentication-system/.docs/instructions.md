@@ -70,6 +70,8 @@ Read-only identities cannot be changed, so a new email address needs a new ident
 Implement the `withEmail` function, which takes an identity, an `Identity`, and a new email address, a `string`.
 It returns a new identity, an `Identity`, with the new email address and the same eye color.
 The new identity can be changed, and the original is left unchanged, whether it is read-only or not.
+There is no need to test which it is: reading its fields works the same for both.
+
 
 ```ballerina
 Identity admin = createAdmin("admin@ex.ism", "green");

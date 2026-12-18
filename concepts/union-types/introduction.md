@@ -48,7 +48,33 @@ s = "dim"; // compile error: incompatible types: expected 'Switch', found 'strin
 ## Values of any type
 
 `anydata` is a built-in type that includes every kind of plain data: nil, booleans, numbers, strings, and arrays and records of them.
-A function that takes `anydata` can be given almost anything, and uses `is` to find out what it has.
+A function that takes `anydata` can be given almost anything, and uses `is` to find out what it has:
+
+```ballerina
+type Point record {|
+    int x;
+    int y;
+|};
+
+function describe(anydata item) returns string {
+    if item is string {
+        return "a string";
+    } else if item is Point {
+        return "a point";
+    }
+    return "something else";
+}
+
+Point p = {x: 1, y: 2};
+describe("hi")         // => "a string"
+describe(p)            // => "a point"
+describe({x: 1, y: 2}) // => "something else"
+```
+
+A value is a `Point` only if it was made as one.
+A record literal passed straight to an `anydata` parameter has no record type to take, so it does not become a `Point`, and `is Point` is `false`: give it its type first, by assigning it to a `Point` variable.
+
+
 
 ## Library functions that return unions
 

@@ -19,7 +19,8 @@ string:Char two = "ab"; // compile error
 ```
 
 A `string:Char` can be used wherever a `string` can.
-Indexing a string, as in the [Strings concept][concept-strings], gives a `string:Char`.
+Indexing a string gives a `string:Char`: `"Hello"[0]` is `"H"`, and, as for an array, the first index is 0.
+
 
 ### Looping over a string
 
@@ -77,6 +78,5 @@ Arithmetic on code points moves between related characters.
 For example, each lowercase ASCII letter's code point is 32 more than its capital's, and the Greek alphabet has the same gap: `Γ` is 915, and `γ` is 947.
 
 [concept-loops]: https://exercism.org/tracks/ballerina/concepts/loops
-[concept-strings]: https://exercism.org/tracks/ballerina/concepts/strings
 [wiki-ascii]: https://en.wikipedia.org/wiki/ASCII
 [wiki-unicode]: https://en.wikipedia.org/wiki/Unicode

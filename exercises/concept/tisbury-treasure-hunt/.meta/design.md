@@ -15,7 +15,7 @@ Teach the `tuples` concept: tuple types, literals, indexing, nesting, comparison
 ## Out of scope
 
 - Rest types, and destructuring assignment, which `about.md` covers but no task needs.
-- Returning nothing when the records do not match, as Julia's task 4 does: it would need a union or optional type, and neither `union-types` nor `nil` is a prerequisite.
+- Returning nothing when the entries do not match, as Julia's task 4 does: it would need a union or optional type, and neither `union-types` nor `nil` is a prerequisite.
 
 ## Concepts
 

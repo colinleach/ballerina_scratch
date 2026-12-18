@@ -6,7 +6,8 @@ Orders come in throughout the day, each with a customer's name and a quantity of
 They are processed in the morning, before the day's production starts.
 
 You get to go home with full pay as soon as all the day's orders are filled, so you want the workday to be as short as possible.
-Each order is made on a single machine, and scheduling the largest orders first pushes the overhead of starting a job onto the smaller orders, which shortens the total production time.
+The biggest orders take the longest to make, so you schedule them first, where nothing can hold them up.
+
 So you have decided to write some sorting functions to speed up the scheduling, and get home in time to knit a sweater for your turtle.
 
 ## 1. Sort the quantities
@@ -62,19 +63,22 @@ productionSchedule([
 
 ## 4. Make the shipping schedule
 
-The quilts are made in the order of the production schedule, but they must be shipped in the order the orders arrived.
+The quilts are made in the order of the production schedule, but they are shipped by customer, so that all of a customer's quilts go out together.
 
 Implement the `shippingSchedule` function, which takes the production schedule, an `Order[]`.
-It returns a new `Order[]`, sorted by `id`, smallest first.
+It returns a new `Order[]`, sorted by customer name, in the order that `<` gives for strings.
+A customer's orders are shipped in the order they arrived, smallest `id` first.
 
 ```ballerina
 shippingSchedule([
     {id: 2, customer: "Bo", quantity: 3},
+    {id: 4, customer: "Ana", quantity: 3},
     {id: 1, customer: "Ana", quantity: 2},
     {id: 3, customer: "Cy", quantity: 2}
 ])
 // => [
 //     {id: 1, customer: "Ana", quantity: 2},
+//     {id: 4, customer: "Ana", quantity: 3},
 //     {id: 2, customer: "Bo", quantity: 3},
 //     {id: 3, customer: "Cy", quantity: 2}
 // ]

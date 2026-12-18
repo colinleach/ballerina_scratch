@@ -138,7 +138,9 @@ function scaleRecipeCases() returns map<[float[], int, float[]]> {
         "6 portions": [[0.5, 250.0, 150.0, 3.0, 0.5], 6, [1.5, 750.0, 450.0, 9.0, 1.5]],
         "3 portions": [[0.6, 300.0, 1.0, 0.5, 50.0, 0.1, 100.0], 3, [0.9, 450.0, 1.5, 0.75, 75.0, 0.15, 150.0]],
         "1 portion": [[0.5, 250.0, 150.0, 3.0, 0.5], 1, [0.25, 125.0, 75.0, 1.5, 0.25]],
+        "4 portions": [[1.2, 3.6, 10.5], 4, [2.4, 7.2, 21.0]],
         "no amounts": [[], 100, []]
+
     };
 }
 
@@ -147,4 +149,26 @@ function scaleRecipeLeavesOriginalUnchanged() {
     float[] amounts = [1.2, 3.6, 10.5];
     _ = scaleRecipe(amounts, 4);
     test:assertEquals(amounts, [1.2, 3.6, 10.5]);
+}
+
+// Task 5: Plan the lasagna
+
+@test:Config {groups: ["task-5"]}
+function plansLasagnaWithFewLayers() {
+    test:assertEquals(planLasagna(["noodles", "sauce", "noodles"]), [6, 100, 0.2]);
+}
+
+@test:Config {groups: ["task-5"]}
+function plansLasagnaWithManyLayers() {
+    test:assertEquals(planLasagna(["sauce", "noodles", "sauce", "meat", "mozzarella", "noodles"]), [12, 100, 0.4]);
+}
+
+@test:Config {groups: ["task-5"]}
+function plansLasagnaWithoutNoodlesOrSauce() {
+    test:assertEquals(planLasagna(["meat", "mozzarella"]), [4, 0, 0.0]);
+}
+
+@test:Config {groups: ["task-5"]}
+function plansLasagnaWithNoLayers() {
+    test:assertEquals(planLasagna([]), [0, 0, 0.0]);
 }

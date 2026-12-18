@@ -60,7 +60,7 @@ Being budding Ballerina programmers, they have come to you for help in writing a
 
 ## 1. Extract coordinates
 
-Complete the `getCoordinate` function, which takes an entry from Azara's list, `azaraRecord`, and returns only its coordinate:
+Complete the `getCoordinate` function, which takes an entry from Azara's list, `azaraEntry`, and returns only its coordinate:
 
 ```ballerina
 getCoordinate(["Scrimshaw Whale's Tooth", "2A"])
@@ -78,24 +78,24 @@ convertCoordinate("2A")
 
 ## 3. Match coordinates
 
-Complete the `compareRecords` function, which takes an entry from Azara's list, `azaraRecord`, and an entry from Rui's list, `ruiRecord`.
+Complete the `compareEntries` function, which takes an entry from Azara's list, `azaraEntry`, and an entry from Rui's list, `ruiEntry`.
 It returns `true` if their coordinates are the same, and `false` otherwise:
 
 ```ballerina
-compareRecords(["Brass Spyglass", "4B"], ["Seaside Cottages", ["1", "C"], "Blue"])
+compareEntries(["Brass Spyglass", "4B"], ["Seaside Cottages", ["1", "C"], "Blue"])
 // => false
 
-compareRecords(["Model Ship in Large Bottle", "8A"], ["Harbor Managers Office", ["8", "A"], "Purple"])
+compareEntries(["Model Ship in Large Bottle", "8A"], ["Harbor Managers Office", ["8", "A"], "Purple"])
 // => true
 ```
 
-## 4. Combine matched records
+## 4. Combine matched entries
 
-Complete the `createRecord` function, which takes an entry from Azara's list, `azaraRecord`, and an entry from Rui's list, `ruiRecord`.
+Complete the `createEntry` function, which takes an entry from Azara's list, `azaraEntry`, and an entry from Rui's list, `ruiEntry`.
 It returns a single tuple of four strings: the coordinate in Azara's format, the location, the quadrant and the treasure.
 
 ```ballerina
-createRecord(["Brass Spyglass", "4B"], ["Abandoned Lighthouse", ["4", "B"], "Blue"])
+createEntry(["Brass Spyglass", "4B"], ["Abandoned Lighthouse", ["4", "B"], "Blue"])
 // => ["4B", "Abandoned Lighthouse", "Blue", "Brass Spyglass"]
 ```
 

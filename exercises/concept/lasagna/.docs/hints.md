@@ -4,7 +4,7 @@
 
 - Ballerina by Example shows how to write [functions][ref-bbe-functions] and [constants][ref-bbe-const-and-final].
 - A function gives its result with `return`.
-- If you work on your own computer, run the tests with `bal test` in the exercise's directory.
+- If you work on your own computer, run the tests with `bal test --offline` in the exercise's directory.
   An error from the compiler, marked `ERROR`, stops every test from running, so fix those first.
 
 ## 1. Set the expected bake time

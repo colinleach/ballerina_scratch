@@ -91,8 +91,9 @@ The type of a variable never changes: assigning a value of another type is a com
 A variable declared `final` can be assigned only once:
 
 ```ballerina
-final int limit = 100;
-limit = 200; // compile error: cannot assign a value to final 'limit'
+final int maxCount = 100;
+maxCount = 200; // compile error: cannot assign a value to final 'maxCount'
+
 ```
 
 ## Constants

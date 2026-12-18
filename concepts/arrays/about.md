@@ -5,12 +5,12 @@ The [Arrays][ref-bbe-arrays] example gives a short tour.
 
 ## Array types and literals
 
-An array type is the member type followed by `[]`: `int[]` is an array of integers, and `string[]` an array of strings.
+An array type is the member type followed by `[]`: `int[]` is an array of integers, and `float[]` an array of floats.
 An array literal lists the members between square brackets, separated by commas:
 
 ```ballerina
 int[] cards = [5, 9, 7, 1];
-string[] names = ["Elyse", "Ann"];
+float[] prices = [1.5, 2.25];
 int[] none = [];
 ```
 
@@ -46,7 +46,7 @@ This is rarely what you want; `push` states the intention more clearly.
 
 ## Library functions
 
-As with the `string` module in the [Strings concept][concept-strings], the functions for arrays are in a module, `array`, and are usually called as methods.
+As with the `float` module in the [Numbers concept][concept-numbers], the functions for arrays are in a module, `array`, and are usually called as methods.
 
 ### Length
 
@@ -92,7 +92,8 @@ _ = stack.pop();
 
 ### Slices
 
-`slice(start, end)` returns a new array of the members from `start` up to, but not including, `end`, just as `substring` does for strings.
+`slice(start, end)` returns a new array of the members from `start` up to, but not including, `end`.
+
 Without `end`, it goes to the end of the array.
 It leaves the original array as it was:
 
@@ -186,6 +187,7 @@ grid.length()   // => 2
 [concept-basics]: https://exercism.org/tracks/ballerina/concepts/basics
 [concept-higher-order-functions]: https://exercism.org/tracks/ballerina/concepts/higher-order-functions
 [concept-nil]: https://exercism.org/tracks/ballerina/concepts/nil
+[concept-numbers]: https://exercism.org/tracks/ballerina/concepts/numbers
 [concept-sorting]: https://exercism.org/tracks/ballerina/concepts/sorting
-[concept-strings]: https://exercism.org/tracks/ballerina/concepts/strings
+
 [ref-bbe-arrays]: https://ballerina.io/learn/by-example/arrays/

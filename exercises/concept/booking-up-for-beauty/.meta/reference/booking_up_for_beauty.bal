@@ -35,8 +35,9 @@ public function description(time:Civil appointment) returns string|error {
     }
     string day = days[dayOfWeek];
     string month = months[appointment.month - 1];
-    string hour = appointment.hour < 10 ? string `0${appointment.hour}` : appointment.hour.toString();
-    string minute = appointment.minute < 10 ? string `0${appointment.minute}` : appointment.minute.toString();
+    string hour = appointment.hour.toString().padZero(2);
+    string minute = appointment.minute.toString().padZero(2);
+
     return string `You have an appointment on ${day}, ${month} ${appointment.day}, ${appointment.year} at ${hour}:${minute}`;
 }
 

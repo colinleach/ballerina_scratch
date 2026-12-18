@@ -19,5 +19,6 @@ public function productionSchedule(Order[] orders) returns Order[] {
 }
 
 public function shippingSchedule(Order[] schedule) returns Order[] {
-    return schedule.sort(array:ASCENDING, o => o.id);
+    Order[] byArrival = schedule.sort(array:ASCENDING, o => o.id);
+    return byArrival.sort(array:ASCENDING, o => o.customer);
 }

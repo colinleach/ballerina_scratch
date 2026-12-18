@@ -13,3 +13,7 @@ public function addSecretIngredient(string[] friendsList, string[] myList) {
 public function scaleRecipe(float[] amounts, int portions) returns float[] {
     panic error("Please implement the 'scaleRecipe' function");
 }
+
+public function planLasagna(string[] layers) returns [int, int, float] {
+    panic error("Please implement the 'planLasagna' function");
+}

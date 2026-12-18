@@ -46,6 +46,8 @@ annualBalanceUpdate(200.75d) // => 201.75375
 Implement the `yearsBeforeDesiredBalance` function, which takes a balance and a target balance, both `decimal`.
 It returns the smallest number of whole years, an `int`, after which the balance is at least the target, with the interest added once a year.
 If the balance has already reached the target, it returns 0.
+You can assume that the balance is positive.
+
 
 ```ballerina
 yearsBeforeDesiredBalance(200.75d, 214.88d) // => 14

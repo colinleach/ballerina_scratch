@@ -11,7 +11,12 @@ An XML value is written with `xml` and a backtick template, and the compiler che
 xml book = xml `<book id="b1"><title>Dune</title><year>1965</year></book>`;
 ```
 
-`${...}` inserts a value: a string is inserted as text, with characters such as `&` escaped.
+`${...}` inserts a value, as in a string template from the [String Templates concept][concept-string-templates]: a string is inserted as text, with characters such as `&` escaped.
+
+```ballerina
+string name = "Dune & Co";
+xml title = xml `<title>${name}</title>`; // => <title>Dune &amp; Co</title>
+```
 
 ## Sequences
 
@@ -39,7 +44,12 @@ A selection that matches nothing gives an empty sequence.
 (book/<title>).data() // => "Dune"
 ```
 
-Attributes are read with a dot, as in `book.id`; since an attribute may be missing, the result can be an error, as the full documentation of this concept describes.
+Attributes are read with a dot.
+Since an attribute may be missing, the result is a `string|error`, so use `check`, from the [Errors concept][concept-errors]:
+
+```ballerina
+string id = check book.id; // => "b1"
+```
 
 ## Queries
 
@@ -51,4 +61,7 @@ string[] titles = from xml b in library/<book>
     select (b/<title>).data(); // => ["A", "B"]
 ```
 
+[concept-errors]: https://exercism.org/tracks/ballerina/concepts/errors
 [concept-query-expressions]: https://exercism.org/tracks/ballerina/concepts/query-expressions
+[concept-string-templates]: https://exercism.org/tracks/ballerina/concepts/string-templates
+

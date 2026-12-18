@@ -16,7 +16,7 @@ Planets in the Star Trek universe are divided into classes, according to their p
 For example, Earth is a class M planet.
 The planetary classes are D, H, J, K, L, M, N, R, T and Y.
 
-Implement the `randomPlanet` function, which returns one of the planetary classes at random, as a one-letter `string`.
+Implement the `randomPlanet` function, which returns one of the planetary classes at random, as a one-letter `string`, or an error from the `random` module, so its return type is `string|error`.
 
 ```ballerina
 randomPlanet() // => "K", for example
@@ -29,7 +29,7 @@ When it meets another starship, Mary needs to log that starship's registry numbe
 
 Registry numbers start with the prefix `"NCC-"`, followed by a number from 1000 to 9999, including both.
 
-Implement the `randomShipRegistryNumber` function, which returns a random starship registry number, as a `string`.
+Implement the `randomShipRegistryNumber` function, which returns a random starship registry number, as a `string`, or an error from the `random` module (`string|error`).
 
 ```ballerina
 randomShipRegistryNumber() // => "NCC-1947", for example
@@ -44,6 +44,7 @@ The adventures of the _Starship Enterprise_ in the first season of _The Next Gen
 The "4" stands for the 24th century, and the "1" for the first season.
 
 Implement the `randomStardate` function, which returns a random `float` from 41000.0 up to, but not including, 42000.0.
+Its return type is a plain `float`, since the function that makes a random `float` cannot fail.
 
 ```ballerina
 randomStardate() // => 41458.15721310934, for example
@@ -55,7 +56,7 @@ There have been complaints about the number of decimal places in stardates, so M
 
 This could be done by rounding the results of `randomStardate`, but there is a simpler way.
 
-Implement the `randomRoundedStardate` function, which returns a random `float` from 41000.0 to 42000.0, including both, with a single decimal place.
+Implement the `randomRoundedStardate` function, which returns a random `float` from 41000.0 to 42000.0, including both, with a single decimal place, or an error from the `random` module (`float|error`).
 Every possible value, from 41000.0, 41000.1, 41000.2 and so on up to 42000.0, should be equally likely.
 
 ```ballerina
@@ -69,7 +70,8 @@ One version of the game involves meeting other starships, and Mary needs a selec
 There is a full list of possible starships, but only a few of them are needed in each game, chosen at random.
 
 Implement the `pickStarships` function, which takes an array of different starship registry numbers, a `string[]`, and the number of starships needed, an `int`.
-It returns an array of that many starships, a `string[]`, chosen at random from the list, with no starship chosen twice.
+It returns an array of that many starships, a `string[]`, chosen at random from the list, with no starship chosen twice, or an error from the `random` module (`string[]|error`).
+
 The number needed is never negative, and never more than the length of the list.
 Do not change the list itself.
 

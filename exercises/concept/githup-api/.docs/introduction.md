@@ -10,7 +10,7 @@ Ballerina has a built-in `json` type for JSON values, and functions to read and 
 `json` is a union type, as in the [Union Types concept][concept-union-types], of everything a JSON document can hold: nil, `boolean`, `int`, `float`, `decimal` (another kind of number, for exact decimal fractions), `string`, arrays of `json`, and maps of `json`, `map<json>`.
 JSON's `null` is nil, `()`, and JSON's objects are maps, as in the [Maps concept][concept-maps].
 
-Mapping and list constructors build JSON values directly:
+Map and array literals build JSON values directly; as in a record literal, keys can be written without quotes:
 
 ```ballerina
 json user = {id: 101, login: "octodog", name: ()};
@@ -32,7 +32,6 @@ json point = {x: 1, y: 2};
 point.toJsonString() // => "{\"x\":1, \"y\":2}"
 ```
 
-
 ### Reading fields
 
 Since a `json` value might not be an object, or might not have a field, reading a field with a dot gives `json|error`, and `check`, from the [Errors concept][concept-errors], passes any error on:
@@ -42,6 +41,8 @@ int id = check otto.id; // => 10
 ```
 
 Assigning the result to a narrower type, such as `int`, checks its type when the program runs, and gives an error if it does not match.
+The narrower type must come from a variable, as above: in a function that returns `int|error`, `return check otto.id;` is a compile error, `incompatible types: expected '(int|error)', found '(json|error)'`.
+
 A missing field is an error too, but optional field access, `?.`, gives nil instead: `check otto?.email` is `()`.
 
 ### Converting JSON to records
