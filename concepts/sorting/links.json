@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://ballerina.io/spec/lang/2024R1/#section_6.27",
+    "description": "Relational expressions, which define the ordered types, in the language specification"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Sorting_algorithm#Stability",
+    "description": "Stable sorting"
+  }
+]

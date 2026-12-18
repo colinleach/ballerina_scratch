@@ -252,6 +252,19 @@
           "loops"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "ordering-ordeal",
+        "name": "Ordering Ordeal",
+        "uuid": "5f3fdd71-2c9e-4189-a978-1c43546e9482",
+        "concepts": [
+          "sorting"
+        ],
+        "prerequisites": [
+          "higher-order-functions",
+          "records"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1034,6 +1047,11 @@
       "uuid": "05817081-a38c-4dac-b139-855d913c72cd",
       "slug": "higher-order-functions",
       "name": "Higher-Order Functions"
+    },
+    {
+      "uuid": "deef4881-5b4d-4cb3-9b99-2df9dde60b42",
+      "slug": "sorting",
+      "name": "Sorting"
     }
   ],
   "key_features": [

@@ -75,6 +75,7 @@ style higher-order-functions fill:#0f0
 
 higher-order-functions --sorting--> sorting["ordering-ordeal"]
 records --sorting--> sorting["ordering-ordeal"]
+style sorting fill:#0f0
 
 match --enums--> enums["logs-logs-logs"]
 union-types --enums--> enums["logs-logs-logs"]

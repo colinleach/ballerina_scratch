@@ -166,11 +166,13 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: As on the Scheme track, the matrix is an array of rows, `int[][]`, and a fifth task scores each cheese.
   A customer is only an array of ratings, without a name, since `tuples` and `records` are not prerequisites.
 
-### `sorting`
+### `sorting` ✅
 
 - **Prerequisites**: `higher-order-functions`, `records`
 - **Teaches**: `sort`, which returns a new sorted array, with `array:ASCENDING` and `array:DESCENDING`, sorting by a key function, sorting records by a field, and which types can be sorted.
 - **Concept Exercise**: *Ordering Ordeal* (`ordering-ordeal`, existing story, from `julia/ordering-ordeal`): sort quantities, customers and a production schedule.
+- **Note**: Ballerina's `sort` never sorts in place, and its key function must be `isolated`, so it cannot read a local array for Julia's sort permutation.
+  The exercise sorts `Order` records by quantity, then back by `id`, in place of Julia's permutation and inverse permutation.
 
 ### `enums`
 

@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "ordering_ordeal.bal"
+    ],
+    "test": [
+      "tests/ordering_ordeal_test.bal"
+    ],
+    "exemplar": [
+      ".meta/reference/ordering_ordeal.bal"
+    ]
+  },
+  "forked_from": [
+    "julia/ordering-ordeal"
+  ],
+  "blurb": "Learn about sorting by scheduling the production of quilts for turtles."
+}
