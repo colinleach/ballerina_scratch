@@ -1,0 +1,7 @@
+{
+  "blurb": "A table is a collection of records, kept in order and looked up by a key field, like an array and a map at once: table types with key(...), table constructors, add and put, get and [key], remove, and foreach.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

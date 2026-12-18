@@ -33,7 +33,7 @@ It is planned and built with Claude Code skills: `syllabus-design` writes and up
 - **Types in stubs**: a test that builds a record, or calls a method, does not compile unless the stub already declares the type.
   But writing the type is much of what `records`, `objects` and `object-types` teach.
   Decide for each when its exercise is written; the Fortran track's choices (in `../fortran_scratch/docs/learning-path-development/LEARNING_PATH_ROADMAP.md`) are a starting point.
-- **New stories needed**: `json` has no existing story, and `tables` may want one if *High Score Board* fits badly.
+- **New stories needed**: `json` has no existing story.
 - **Test results**: the test runner reports only pass or fail with a message (version 1 of the interface), so the website cannot show tests under their tasks.
   Concept exercises work with this, but launching them is better after the runner supports version 3.
 
@@ -207,12 +207,13 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: Items are records with a `category` and one `quantity`, in place of Elixir's maps of quantities by size; Elixir's `with_missing_price` and `update_names` are dropped.
   `limit 0` panics in Ballerina 2201.13, so `cheapestItems` must check for a count below 1.
 
-### `tables`
+### `tables` ✅
 
 - **Prerequisites**: `records`, `maps`
 - **Teaches**: Table types such as `table<Player> key(name)`, table constructors, `add` and `put`, access by key, `hasKey`, `remove`, `foreach` over a table, and key fields being `readonly`.
 - **Concept Exercise**: *High Score Board* (`high-score-board`, existing story, from `javascript/high-score-board`, adapted): keep players and scores in a table.
-- **Note**: If a table of records fits this story badly, invent a new one; see **Open questions**.
+- **Note**: The story fits: the score board is a `table<Player> key(name)`, and the functions change it in place instead of returning it.
+  Task 2 replaces an existing player's score (`put`), and task 4 adds a missing player (`hasKey`); JavaScript specifies neither.
 
 ### `readonly`
 

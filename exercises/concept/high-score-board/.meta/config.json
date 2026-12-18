@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "high_score_board.bal"
+    ],
+    "test": [
+      "tests/high_score_board_test.bal"
+    ],
+    "exemplar": [
+      ".meta/reference/high_score_board.bal"
+    ]
+  },
+  "forked_from": [
+    "javascript/high-score-board"
+  ],
+  "blurb": "Learn about tables by keeping track of the high scores in an arcade hall."
+}

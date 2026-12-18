@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://ballerina.io/learn/by-example/table/",
+    "description": "Tables, by example"
+  },
+  {
+    "url": "https://ballerina.io/learn/by-example/table-types/",
+    "description": "Table types, by example"
+  },
+  {
+    "url": "https://ballerina.io/spec/lang/2024R1/#section_6.7.3",
+    "description": "Table constructors in the language specification"
+  }
+]

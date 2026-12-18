@@ -94,6 +94,7 @@ style query-aggregation fill:#0f0
 
 records --tables--> tables["high-score-board"]
 maps --tables--> tables["high-score-board"]
+style tables fill:#0f0
 
 records --readonly--> readonly["authentication-system"]
 maps --readonly--> readonly["authentication-system"]

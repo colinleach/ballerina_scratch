@@ -316,6 +316,19 @@
           "sorting"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "high-score-board",
+        "name": "High Score Board",
+        "uuid": "4a764356-41d5-456d-bd1a-f49b9069965e",
+        "concepts": [
+          "tables"
+        ],
+        "prerequisites": [
+          "records",
+          "maps"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1123,6 +1136,11 @@
       "uuid": "073988d9-27bc-420c-8391-96cf0e2f60d8",
       "slug": "query-aggregation",
       "name": "Query Aggregation"
+    },
+    {
+      "uuid": "c8211235-12b3-43bc-ab05-cc9a654ed555",
+      "slug": "tables",
+      "name": "Tables"
     }
   ],
   "key_features": [
