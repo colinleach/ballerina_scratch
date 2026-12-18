@@ -82,6 +82,7 @@ union-types --enums--> enums["logs-logs-logs"]
 style enums fill:#0f0
 
 loops --decimal--> decimal["interest-is-interesting"]
+style decimal fill:#0f0
 
 records --query-expressions--> query-expressions["boutique-suggestions"]
 higher-order-functions --query-expressions--> query-expressions["boutique-suggestions"]

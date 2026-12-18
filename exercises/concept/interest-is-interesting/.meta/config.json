@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "interest_is_interesting.bal"
+    ],
+    "test": [
+      "tests/interest_is_interesting_test.bal"
+    ],
+    "exemplar": [
+      ".meta/reference/interest_is_interesting.bal"
+    ]
+  },
+  "forked_from": [
+    "csharp/interest-is-interesting"
+  ],
+  "blurb": "Learn about the decimal type by adding interest to savings accounts."
+}

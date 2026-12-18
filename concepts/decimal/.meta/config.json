@@ -1,0 +1,7 @@
+{
+  "blurb": "Ballerina's decimal type holds decimal numbers exactly, for money and similar values: d literals, exact arithmetic compared with float, mixing with int, conversion with <decimal>, and rounding half to even.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

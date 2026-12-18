@@ -182,11 +182,13 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: The stub declares the `LogLevel` enum, since the tests use its members; task 1 gives the members their log codes as values, in place of C#'s task of writing the enum.
   Ballerina 2201.13 does not check that a `match` covers every member of an enum.
 
-### `decimal`
+### `decimal` ✅
 
 - **Prerequisites**: `loops`
 - **Teaches**: The `decimal` type, `d` literals such as `0.1d`, exact decimal arithmetic compared with `float` (`0.1d + 0.2d` is `0.3`), conversion with `<decimal>`, and rounding.
 - **Concept Exercise**: *Interest is Interesting* (`interest-is-interesting`, existing story, from `csharp/interest-is-interesting`): compute interest rates, balances, and the years to reach a target.
+- **Note**: A fifth task, rounding a balance to cents with `round(2)`, is added to the C# tasks, which have no rounding.
+  As in C#, the interest rate is a `float`, which `interest` converts with `<decimal>`.
 
 ### `query-expressions`
 

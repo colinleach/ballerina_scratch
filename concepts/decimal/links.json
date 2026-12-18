@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://ballerina.io/learn/by-example/decimal-type/",
+    "description": "The decimal type, by example"
+  },
+  {
+    "url": "https://ballerina.io/spec/lang/2024R1/#section_5.2.4.2",
+    "description": "The decimal type in the language specification"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Rounding#Rounding_half_to_even",
+    "description": "Rounding half to even, or banker's rounding"
+  }
+]

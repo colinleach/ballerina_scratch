@@ -278,6 +278,18 @@
           "union-types"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "interest-is-interesting",
+        "name": "Interest is Interesting",
+        "uuid": "71bf9fd6-3cbc-477f-9c50-cd0b2a82035e",
+        "concepts": [
+          "decimal"
+        ],
+        "prerequisites": [
+          "loops"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1070,6 +1082,11 @@
       "uuid": "b8318452-59a7-4c08-81f6-af6d85726590",
       "slug": "enums",
       "name": "Enums"
+    },
+    {
+      "uuid": "d6a14dec-2c8d-4290-87fb-bc29419d44cd",
+      "slug": "decimal",
+      "name": "Decimal"
     }
   ],
   "key_features": [
