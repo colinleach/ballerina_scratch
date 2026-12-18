@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://ballerina.io/learn/by-example/strings/",
+    "description": "Strings, including looping over their characters, by example"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Code_point",
+    "description": "Code points"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Unicode",
+    "description": "Unicode"
+  }
+]

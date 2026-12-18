@@ -1,0 +1,7 @@
+{
+  "blurb": "Ballerina has no character type: a character is a string of length 1, string:Char. Loop over a string with foreach, convert characters to and from Unicode code points, and classify characters by code point.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

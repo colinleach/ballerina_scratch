@@ -214,6 +214,19 @@
           "strings"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "squeaky-clean",
+        "name": "Squeaky Clean",
+        "uuid": "bb03cb91-80dd-431a-a9e6-2d7325e42e82",
+        "concepts": [
+          "code-points"
+        ],
+        "prerequisites": [
+          "strings",
+          "loops"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -981,6 +994,11 @@
       "uuid": "01841889-378f-49b1-a23b-949cc5706b1b",
       "slug": "string-templates",
       "name": "String Templates"
+    },
+    {
+      "uuid": "513a2b1b-86c8-417c-a9a5-33a739bc08c2",
+      "slug": "code-points",
+      "name": "Code Points"
     }
   ],
   "key_features": [

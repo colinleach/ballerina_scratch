@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "squeaky_clean.bal"
+    ],
+    "test": [
+      "tests/squeaky_clean_test.bal"
+    ],
+    "exemplar": [
+      ".meta/reference/squeaky_clean.bal"
+    ]
+  },
+  "forked_from": [
+    "julia/squeaky-clean"
+  ],
+  "blurb": "Learn about characters and code points by cleaning up badly named identifiers."
+}

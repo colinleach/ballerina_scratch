@@ -64,6 +64,7 @@ style string-templates fill:#0f0
 
 strings --code-points--> code-points["squeaky-clean"]
 loops --code-points--> code-points["squeaky-clean"]
+style code-points fill:#0f0
 
 tuples --function-parameters--> function-parameters["lasagna-master"]
 

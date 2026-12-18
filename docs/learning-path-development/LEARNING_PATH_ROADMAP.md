@@ -142,12 +142,13 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: String templates `` string `...${expr}...` ``, which values can be interpolated, `float`'s `toFixedString`, and `padStart`, `padEnd` and `padZero`.
 - **Concept Exercise**: *Party Robot* (`party-robot`, existing story, from `go/party-robot`): welcome guests and give directions with formatted strings; no task needs `padStart` or `padEnd`.
 
-### `code-points`
+### `code-points` ✅
 
 - **Prerequisites**: `strings`, `loops`
 - **Teaches**: Characters as strings of length 1 (`string:Char`), `foreach` over a string, `toCodePointInt` and `string:fromCodePointInt`, `toCodePointInts` and `string:fromCodePointInts`, and classifying characters by code point.
-- **Concept Exercise**: *Squeaky Clean* (`squeaky-clean`, existing story, from `julia/squeaky-clean`): clean up identifiers character by character.
+- **Concept Exercise**: *Squeaky Clean* (`squeaky-clean`, existing story, from `julia/squeaky-clean`): clean up identifiers character by character; the instructions give the code point ranges, since Ballerina has no `isdigit` or Unicode case conversion, and capitals are lowercased by adding 32 to the code point.
 - **Note**: Ballerina has no character type, so this concept replaces the `chars` concept of other tracks.
+  `string:fromCodePointInt` returns `string:Char|error`, and `errors` is not a prerequisite, so the introduction explains `checkpanic` in a sentence.
 
 ### `function-parameters`
 
