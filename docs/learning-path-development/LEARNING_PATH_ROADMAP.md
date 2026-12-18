@@ -150,12 +150,13 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: Ballerina has no character type, so this concept replaces the `chars` concept of other tracks.
   `string:fromCodePointInt` returns `string:Char|error`, and `errors` is not a prerequisite, so the introduction explains `checkpanic` in a sentence.
 
-### `function-parameters`
+### `function-parameters` ✅
 
-- **Prerequisites**: `tuples`
+- **Prerequisites**: `tuples`, `loops`
 - **Teaches**: Default parameter values, named arguments, rest parameters such as `int... values`, and passing an array as rest arguments with `...`.
   `about.md` also covers included record parameters.
-- **Concept Exercise**: *Lasagna Master* (`lasagna-master`, existing story, from `go/lasagna-master`): estimate preparation time, quantities and scaling for a recipe.
+- **Concept Exercise**: *Lasagna Master* (`lasagna-master`, existing story, from `go/lasagna-master`): estimate preparation time, quantities and scaling for a recipe; `preparationTime` has a default average time, and `quantities` takes its layers as a rest parameter, as in Swift's version.
+- **Note**: `loops` was added to the prerequisites, since counting layers and scaling amounts need loops.
 
 ### `higher-order-functions`
 

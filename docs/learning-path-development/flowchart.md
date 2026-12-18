@@ -67,6 +67,8 @@ loops --code-points--> code-points["squeaky-clean"]
 style code-points fill:#0f0
 
 tuples --function-parameters--> function-parameters["lasagna-master"]
+loops --function-parameters--> function-parameters["lasagna-master"]
+style function-parameters fill:#0f0
 
 loops --higher-order-functions--> higher-order-functions["cheese-club"]
 

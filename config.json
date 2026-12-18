@@ -227,6 +227,19 @@
           "loops"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "lasagna-master",
+        "name": "Lasagna Master",
+        "uuid": "cb3de950-59aa-4eac-a2a3-220d368aec6a",
+        "concepts": [
+          "function-parameters"
+        ],
+        "prerequisites": [
+          "tuples",
+          "loops"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -999,6 +1012,11 @@
       "uuid": "513a2b1b-86c8-417c-a9a5-33a739bc08c2",
       "slug": "code-points",
       "name": "Code Points"
+    },
+    {
+      "uuid": "3c1f6787-da05-421c-888b-c7a3258a0d9d",
+      "slug": "function-parameters",
+      "name": "Function Parameters"
     }
   ],
   "key_features": [

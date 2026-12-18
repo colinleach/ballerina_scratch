@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://ballerina.io/learn/by-example/default-values-for-function-parameters/",
+    "description": "Default values for function parameters, by example"
+  },
+  {
+    "url": "https://ballerina.io/learn/by-example/provide-function-arguments-by-name/",
+    "description": "Named arguments, by example"
+  },
+  {
+    "url": "https://ballerina.io/learn/by-example/rest-parameters/",
+    "description": "Rest parameters, by example"
+  },
+  {
+    "url": "https://ballerina.io/learn/by-example/included-record-parameters/",
+    "description": "Included record parameters, by example"
+  }
+]

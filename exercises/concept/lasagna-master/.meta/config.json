@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "lasagna_master.bal"
+    ],
+    "test": [
+      "tests/lasagna_master_test.bal"
+    ],
+    "exemplar": [
+      ".meta/reference/lasagna_master.bal"
+    ]
+  },
+  "forked_from": [
+    "go/lasagna-master"
+  ],
+  "blurb": "Learn about default values, named arguments and rest parameters by cooking your lasagna to perfection."
+}

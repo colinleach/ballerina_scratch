@@ -1,0 +1,7 @@
+{
+  "blurb": "More ways to pass arguments to a Ballerina function: default parameter values, named arguments, rest parameters, and spreading an array into rest arguments with ...; and parameters being final.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}
