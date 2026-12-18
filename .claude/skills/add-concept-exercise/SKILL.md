@@ -53,9 +53,23 @@ In `exercises/concept/<slug>/`, where `<snake>` is the slug with `-` replaced by
   distribution = "2201.13.3"
   ```
 
-- `Dependencies.toml`: generated, never written by hand.
-  Once the other files exist, run `bal test --offline` in the exercise directory; it writes `Dependencies.toml`, and a `target/` directory, which is gitignored.
-  Rerun it if the stub or tests import a new module.
+- `Dependencies.toml`: generated, never written by hand, and always generated with the **exemplar** in place, not the stub.
+  `bal test` writes it from the modules that the solution and the tests import.
+  A module that only the exemplar imports, such as `ballerina/random`, is then missing from a file generated from the stub.
+  So is its own dependency: `random` needs `time`.
+  With such a file, `bal test --offline` fails on every solution that imports the module, with an error such as `cannot resolve module ballerina/time:2.7.0`.
+  Once the other files exist, generate it in the scratchpad, and copy it back, with `slug`, `snake`, `dir` and `tmp` set as in **Verify** below:
+
+  ```sh
+  cp -r "$dir"/{Ballerina.toml,tests} "$tmp"
+  cp "$dir/.meta/reference/$snake.bal" "$tmp/$snake.bal"
+  (cd "$tmp" && bal test --offline)
+  cp "$tmp/Dependencies.toml" "$dir/"
+  ```
+
+  Never run `bal test` in the exercise directory itself: on the stub, it rewrites `Dependencies.toml` without the exemplar's modules.
+  Regenerate the file in the same way whenever the exemplar or the tests import a new module.
+  `practice/dnd-character` and `concept/captains-log` are examples: their files list `random` and `time`.
 - `<snake>.bal`: the stub.
   Declare every function the tests call as a `public function`, with its full signature: parameter names from the instructions, types and return type.
   Declare any type the tests use, such as a record or an enum, unless writing it is part of a task.
@@ -150,6 +164,7 @@ Report which checks ran and their results; if one could not run, say so, and nev
 3. The stub compiles, and fails cleanly.
    Copy `$dir/$snake.bal` over `$tmp/$snake.bal`, and run `bal test --offline` again: there should be no compile error, and every test should fail.
    Note any tests that pass on the stub, and why.
+   Running the stub may rewrite `$tmp/Dependencies.toml`, so copy `$dir/Dependencies.toml` back into `$tmp` before each later run.
 
 4. The exercise is accretive: for each task K, a solution with tasks 1..K done and the rest still stubs passes every test for tasks 1..K.
    Write each partial solution to `$tmp/$snake.bal`, never over the stub, and run `bal test --offline --groups task-1,...,task-K`: it should report `0 failing`.

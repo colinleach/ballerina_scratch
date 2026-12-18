@@ -268,11 +268,12 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Piper's Pie* (`pipers-pie`, existing story, from `elm/pipers-pie`, as on the Scheme and Fortran tracks): compute factorials, double factorials and an approximation of π.
 - **Note**: Ballerina does not optimize tail calls, and overflows the stack at around ten thousand calls deep, so the exercise asks for recursion, not tail recursion; `limit` is a reserved word, so the parameter is `maxTerm`.
 
-### `randomness`
+### `randomness` ✅
 
 - **Prerequisites**: `string-templates`, `errors`
 - **Teaches**: Importing `ballerina/random`, `random:createIntInRange`, which returns `int|error`, and `random:createDecimal`, which returns a `float` from 0 up to 1, and picking random elements from an array.
 - **Concept Exercise**: *Captain's Log* (`captains-log`, existing story, from `julia/captains-log`): generate random planets, registry numbers and stardates.
+- **Note**: `createIntInRange` excludes its end, and `ballerina/random` cannot be seeded, so the tests are statistical. The exercise's `Dependencies.toml` must be generated with the exemplar in place, so that it lists `random` and `time`.
 
 ### `dates-times`
 

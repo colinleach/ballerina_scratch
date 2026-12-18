@@ -121,6 +121,7 @@ style recursion fill:#0f0
 
 string-templates --randomness--> randomness["captains-log"]
 errors --randomness--> randomness["captains-log"]
+style randomness fill:#0f0
 
 errors --dates-times--> dates-times["booking-up-for-beauty"]
 string-templates --dates-times--> dates-times["booking-up-for-beauty"]

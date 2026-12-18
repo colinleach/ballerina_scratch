@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "captains_log.bal"
+    ],
+    "test": [
+      "tests/captains_log_test.bal"
+    ],
+    "exemplar": [
+      ".meta/reference/captains_log.bal"
+    ]
+  },
+  "forked_from": [
+    "julia/captains-log"
+  ],
+  "blurb": "Learn about randomness by generating random data for a captain's log."
+}

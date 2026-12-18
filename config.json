@@ -415,6 +415,19 @@
           "conditionals"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "captains-log",
+        "name": "Captain's Log",
+        "uuid": "21e414b6-3e31-46e7-a3a8-0df14a4a2a58",
+        "concepts": [
+          "randomness"
+        ],
+        "prerequisites": [
+          "string-templates",
+          "errors"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1262,6 +1275,11 @@
       "uuid": "b4ea0a9e-4b12-4e51-9b71-c71d50e20bd7",
       "slug": "recursion",
       "name": "Recursion"
+    },
+    {
+      "uuid": "9b18ce31-1967-494e-aa69-f3edcdd458aa",
+      "slug": "randomness",
+      "name": "Randomness"
     }
   ],
   "key_features": [

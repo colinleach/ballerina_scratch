@@ -1,0 +1,7 @@
+{
+  "blurb": "The ballerina/random module makes pseudo-random numbers: createDecimal for a float from 0 up to 1, and createIntInRange for an int in a range that excludes its end. Covers importing it, scaling, and random choices from arrays.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

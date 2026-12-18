@@ -1,0 +1,5 @@
+[package]
+org = "ballerina_exercism"
+name = "captains_log"
+version = "0.1.0"
+distribution = "2201.13.3"
