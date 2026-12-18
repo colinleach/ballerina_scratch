@@ -3,6 +3,11 @@ import ballerina/test;
 // Task 1: Welcome a new guest to the party
 
 @test:Config {groups: ["task-1"]}
+function welcomesChristiane() {
+    test:assertEquals(welcome("Christiane"), "Welcome to my party, Christiane!");
+}
+
+@test:Config {groups: ["task-1"]}
 function welcomesChihiro() {
     test:assertEquals(welcome("Chihiro"), "Welcome to my party, Chihiro!");
 }
@@ -20,6 +25,11 @@ function welcomesGuestWithLongName() {
 // Task 2: Welcome a new guest to the party whose birthday is today
 
 @test:Config {groups: ["task-2"]}
+function wishesFrankHappyBirthday() {
+    test:assertEquals(happyBirthday("Frank", 58), "Happy birthday Frank! You are now 58 years old!");
+}
+
+@test:Config {groups: ["task-2"]}
 function wishesChihiroHappyBirthday() {
     test:assertEquals(happyBirthday("Chihiro", 61), "Happy birthday Chihiro! You are now 61 years old!");
 }
@@ -35,6 +45,14 @@ function wishesCentenarianHappyBirthday() {
 }
 
 // Task 3: Give directions
+
+@test:Config {groups: ["task-3"]}
+function givesDirectionsFromTheExample() {
+    test:assertEquals(assignTable("Christiane", 27, "Frank", "on the left", 23.7834298),
+            "Welcome to my party, Christiane!\n"
+            + "You have been assigned to table 027. Your table is on the left, exactly 23.8 meters from here.\n"
+            + "You will be sitting next to Frank.");
+}
 
 @test:Config {groups: ["task-3"]}
 function givesDirectionsWithTwoDigitTable() {

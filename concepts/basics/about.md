@@ -56,7 +56,7 @@ frameLength(3, 1) // => 20
   The tests of an exercise are in the same module as the solution, so they would work either way.
   Even so, the solutions on this track mark their functions `public`.
 - `return` ends the function, giving its result.
-  Every path through a function with a `returns` type must end in a `return`; otherwise, it is a compile error.
+  Every path through a function with a `returns` type must end in a `return`; otherwise, for the types met so far, it is a compile error.
 - A function with no result leaves out `returns`, and ends when its last statement has run.
   `main` is an example.
 - A function's parameters cannot be assigned new values inside the function: they are *final*.

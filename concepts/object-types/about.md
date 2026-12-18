@@ -72,7 +72,7 @@ This is the main use of object types: code that does not need to know which clas
 
 ## Inclusion with `*`
 
-A class can *include* an object type, with `*` and the type's name, as its first line:
+A class can *include* an object type, with `*` and the type's name, usually as its first line:
 
 ```ballerina
 class Circle {

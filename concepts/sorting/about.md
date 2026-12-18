@@ -18,7 +18,7 @@ To keep the sorted array, assign it: `quantities = quantities.sort();`.
 
 `sort` sorts in ascending order unless it is told otherwise.
 Its first argument is the direction: `array:ASCENDING` or `array:DESCENDING`.
-These are constants of the `array` module, so a module that uses them must import it, as the [Basics concept][concept-basics] imports `io`:
+These are constants of the `array` module, so a module that uses them must import it:
 
 ```ballerina
 import ballerina/lang.array;
@@ -142,7 +142,6 @@ The method form is the usual one.
 
 Query expressions, from the [Query Expressions concept][concept-query-expressions], can also sort, with an `order by` clause.
 
-[concept-basics]: https://exercism.org/tracks/ballerina/concepts/basics
 [concept-conditionals]: https://exercism.org/tracks/ballerina/concepts/conditionals
 [concept-higher-order-functions]: https://exercism.org/tracks/ballerina/concepts/higher-order-functions
 [concept-nil]: https://exercism.org/tracks/ballerina/concepts/nil

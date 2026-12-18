@@ -11,7 +11,7 @@ public function getValueOfBills(int denomination, int numberOfBills) returns int
 }
 
 public function getNumberOfBills(float amount, int denomination) returns int {
-    return <int>float:floor(amount) / denomination;
+    return (<int>float:floor(amount)) / denomination;
 }
 
 public function getLeftoverOfBills(float amount, int denomination) returns float {

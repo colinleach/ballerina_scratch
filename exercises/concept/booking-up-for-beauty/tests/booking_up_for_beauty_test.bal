@@ -59,7 +59,7 @@ function appointmentNextCenturyHasNotPassed() {
 }
 
 @test:Config {groups: ["task-2"]}
-function appointmentWithoutTimeZoneIsAnErrorWhenChecked() {
+function hasPassedWithoutTimeZoneIsAnError() {
     time:Civil appointment = {year: 2023, month: 3, day: 29, hour: 15, minute: 0};
     test:assertTrue(hasPassed(appointment) is error);
 }

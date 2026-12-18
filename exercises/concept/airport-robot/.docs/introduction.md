@@ -46,6 +46,8 @@ Shape shape = new Square(2.0);
 shape.area() // => 4.0
 ```
 
+A class with no fields, or with a default value for every field, needs no `init`, and `new` makes an object of it with no arguments: for a class `Robot` with no fields, `new Robot()`.
+
 Visibility must match exactly: a `public` method in a class does not fit a method declared without `public` in the type.
 
 A function that takes an object type works with objects of every class that fits, and calls only the methods the type declares:

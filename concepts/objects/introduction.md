@@ -50,7 +50,7 @@ clicks.increment();
 clicks.value() // => 2
 ```
 
-Like arrays and records, objects are shared, not copied, when they are assigned or passed to a function.
+Like arrays, from the [Arrays concept][concept-arrays], and records, objects are shared, not copied, when they are assigned or passed to a function.
 Unlike records, objects cannot be compared with `==`.
 
 ## Errors from `init`
@@ -76,5 +76,6 @@ function openAccount(int deposit) returns Account|error {
 }
 ```
 
+[concept-arrays]: https://exercism.org/tracks/ballerina/concepts/arrays
 [concept-errors]: https://exercism.org/tracks/ballerina/concepts/errors
 [concept-records]: https://exercism.org/tracks/ballerina/concepts/records

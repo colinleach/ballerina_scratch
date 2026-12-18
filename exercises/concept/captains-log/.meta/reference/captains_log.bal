@@ -25,7 +25,7 @@ public function pickStarships(string[] starships, int numberNeeded) returns stri
         remaining.push(starship);
     }
     string[] picked = [];
-    foreach int i in 0 ..< numberNeeded {
+    foreach int _ in 0 ..< numberNeeded {
         picked.push(remaining.remove(check random:createIntInRange(0, remaining.length())));
     }
     return picked;

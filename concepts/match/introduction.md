@@ -64,4 +64,6 @@ advice(18) // => "stand"
 advice(12) // => "hit"
 ```
 
+A guard can follow any pattern, not only `var`: `21 if dealer < 10 => {...}` matches 21 only when `dealer` is below 10.
+
 A match guard can test anything in scope, not only the matched value.

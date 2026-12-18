@@ -33,6 +33,8 @@ foreach string:Char c in "a b c" {
 result // => "abc"
 ```
 
+`+=` joins strings too, so `result += c` adds `c` to the end of `result`.
+
 ## Code points
 
 `toCodePointInt` gives the code point of a `string:Char`, as an `int`:

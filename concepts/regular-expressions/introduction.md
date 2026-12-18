@@ -59,7 +59,7 @@ spans[1].substring() // => "22"
 
 `findGroups` finds the first match, and returns its groups as a `regexp:Groups`, or nil if there is no match.
 A `Groups` is an array: index 0 is the whole match, and index 1 onwards are the groups in parentheses.
-Each group is a `regexp:Span?`, so check it before use:
+Index 0 is always a `regexp:Span`, but each capturing group is a `regexp:Span?`, so check it before use:
 
 ```ballerina
 regexp:Groups? groups = re `(\d+)-(\d+)`.findGroups("pages 10-25");

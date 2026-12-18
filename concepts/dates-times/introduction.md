@@ -6,6 +6,8 @@ Ballerina's standard library handles dates and times in the module `ballerina/ti
 import ballerina/time;
 ```
 
+The modules named after built-in types, such as `int` and `string`, are always available, but every other module must be imported, and an import that is never used is a compile error.
+
 It has two main ways of representing a moment:
 
 - `time:Civil`, the date and time as people write them, which is good for reading and showing them;

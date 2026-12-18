@@ -54,6 +54,8 @@ column // => "A"
 The types can be written out instead, as a tuple type before the pattern: `[string, string] [row, column] = splitCoordinate("6A");`.
 `_` in a pattern skips a member: `var [_, column] = splitCoordinate("6A");` declares only `column`.
 
+An array of tuples has a type such as `[string, int][]`, as for any other member type.
+
 ## Comparing tuples
 
 `==` compares tuples member by member:

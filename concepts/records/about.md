@@ -172,8 +172,8 @@ The same is true of `toString()` and `toBalString()`.
 A *binding pattern* takes a record apart into variables, one per field:
 
 ```ballerina
-var {x, y} = p;
-x + y // => 8
+var {x: px, y: py} = p;
+px + py // => 8
 ```
 
 The [Binding patterns in match statement][ref-bbe-binding-patterns] example shows how the same patterns work in `match`, as in the [Match concept][concept-match].

@@ -62,7 +62,7 @@ Inside `init`, the object's methods cannot be called until every field has a val
 
 A class needs no `init` if every field has a default value.
 
-Since parameters are `final`, an `init` parameter with the same name as a field cannot be assigned to: the field must be written `self.step`, and the parameter `step`.
+When an `init` parameter has the same name as a field, `step = step` assigns to the parameter, which is a compile error (`cannot assign a value to function argument 'step'`): write `self.step = step`.
 
 `init` can return an error, from the [Errors concept][concept-errors], to say that the arguments are not valid.
 Then `new` gives the object or the error, and the caller must handle both:

@@ -3,7 +3,7 @@
 [XML][wiki-xml] is a format for documents and data, made of nested *elements* such as `<title>Dune</title>`, with *attributes* such as `id="b1"`.
 It is older than JSON, from the [JSON concept][concept-json], and still common in configuration files, office documents, and enterprise web services such as those that use SOAP.
 
-Ballerina has XML built into the language, as it has JSON: there is an `xml` type, XML literals, and operators to navigate and query XML.
+Ballerina has XML built into the language, as it has JSON: there is an `xml` type, XML templates, and operators to navigate and query XML.
 The [XML data model][ref-bbe-xml-data-model], [XML templates][ref-bbe-xml-templates], [XML navigation][ref-bbe-xml-navigation] and [XML access][ref-bbe-xml-access] examples give a short tour.
 
 ## XML values are sequences
@@ -43,7 +43,7 @@ xml both = xml `<a/>` + xml `<b/>`;
 both.length() // => 2
 ```
 
-Note that `` xml `` `` is not empty: it is a sequence of one empty text item, whose `length()` is 1.
+Note that ``` xml `` ``` is not empty: it is a sequence of one empty text item, whose `length()` is 1.
 `xml:concat()`, with no arguments, gives an empty sequence.
 
 `xml:fromString` parses XML text that arrives while the program runs, and returns an error, from the [Errors concept][concept-errors], if the text is not well-formed:

@@ -12,6 +12,10 @@
     "description": "Time formatting and parsing, by example"
   },
   {
+    "url": "https://central.ballerina.io/ballerina/time/latest",
+    "description": "The API docs of the ballerina/time module"
+  },
+  {
     "url": "https://www.rfc-editor.org/rfc/rfc3339",
     "description": "RFC 3339, the date and time format that ballerina/time reads and writes"
   }

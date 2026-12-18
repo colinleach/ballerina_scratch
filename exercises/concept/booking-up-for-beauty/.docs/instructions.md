@@ -56,7 +56,7 @@ Implement the `anniversaryDate` function, which returns this year's anniversary 
 Take this year from the current moment, in UTC.
 
 ```ballerina
-anniversaryDate() // => {year: 2025, month: 9, day: 15}, if run during 2025
+anniversaryDate() // => {year: 2026, month: 9, day: 15}, if run during 2026
 ```
 
 ## 6. Send a reminder

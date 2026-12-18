@@ -20,7 +20,7 @@ Where the compiler expects a `decimal`, such as in a declaration, a literal with
 `+`, `-`, `*`, `/` and `%` work on decimals, with the same rules for mixing types as for `float`:
 
 - `+` and `-` need both operands to be `decimal`, so write `balance + 1d`, not `balance + 1`.
-- `*`, `/` and `%` also accept an `int` as the second operand, so `balance / 100` is fine.
+- `*`, `/` and `%` also accept an `int` as the second operand, and `*` accepts one as either operand, so `balance / 100` is fine.
 - A `decimal` and a `float` never mix.
 
 Comparisons, such as `<` and `>=`, need both operands to be `decimal` too, so write `balance < 1000d`, not `balance < 1000`.
@@ -59,6 +59,6 @@ When a value is exactly halfway, it rounds to the even digit, a rule called *ban
 (2.5d).round()    // => 2
 ```
 
-`floor`, `ceiling` and `abs` work as they do for a `float`.
+`floor` and `ceiling` work as they do for a `float`, and `abs` gives the absolute value, the number without its sign.
 
 [concept-numbers]: https://exercism.org/tracks/ballerina/concepts/numbers

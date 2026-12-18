@@ -363,9 +363,20 @@ On 2026-12-18 the user chose to apply the Must Fix items and the Suggestions, bu
 - Track files: `exercises/shared/.docs/tests.md` and `docs/TESTS.md` now describe concept and practice exercises, with `--offline` and `--groups`. `docs/INSTALLATION.md` gives 2201.13. `help.md` has its 404 link and its contraction fixed. The `lasagna` hint uses `bal test --offline`.
 - The roadmap gives `xml` the prerequisites `query-expressions`, `string-templates` and `errors`, and its introduction links the last two.
 
-### Not applied
+### Nits, applied later
 
-- Nits, as the user chose. One of them is a factual slip, and is worth fixing anyway: `pipers-pie` task 2 says "since `35!!` is too large", but `34!!` already overflows.
+- The `34!!` slip in `pipers-pie` was fixed in `03a8aae`.
+- On 2026-12-18 the user had the other Nits applied, again leaving practice exercises alone:
+  - concept docs: basics, strings, arrays, loops, match, records, tuples, maps, code-points, sorting, enums, decimal, query-expressions, query-aggregation, tables, objects, object-types, json, regular-expressions, bitwise-operations, recursion, dates-times and xml;
+  - exemplars: annalyns-infiltration, currency-exchange, captains-log and booking-up-for-beauty;
+  - tests: the instructions' examples added to factory-sensors, party-robot and squeaky-clean; a zero battery drain in jedliks-toys; a clearer test name in booking-up-for-beauty;
+  - instructions: sorting-room (rounding halves to even) and booking-up-for-beauty (the year in an example);
+  - track files: `docs/ABOUT.md`, `LEARNING.md`, `RESOURCES.md` and `INSTALLATION.md` rewritten in the house style; the stale "Graphical" key feature replaced by "Built for integration"; `distribution-version` set to 2201.13.3 in every concept exercise's `Dependencies.toml`; module API links added to `randomness` and `dates-times`, and a Ballerina by Example link to `recursion`; the rule for imports added to the dates-times introduction.
+- Left as they are, as judgement calls:
+  - the `text` and `json` fences, which mark content that is not Ballerina code;
+  - githup-api's joke task titles, which are inherited from Elm.
+
+### Not applied
 - Suggestions about practice exercises (`practices` and `prerequisites`, and `practices: ["xml"]`), as the user chose.
 - Practising `?:` in `cars-assemble`: the reviewer marked this optional, and no existing task needs it.
 - Gaps that would extend the syllabus: concurrency, services and clients, streams, `do { } on fail`, and printing with `io:println`. These need `syllabus-design`, not a fix. The roadmap left concurrency out on purpose.

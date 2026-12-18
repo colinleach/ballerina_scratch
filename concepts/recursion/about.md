@@ -1,7 +1,7 @@
 # About
 
 A [*recursive*][wiki-recursion] function is one that calls itself.
-Some problems are defined in terms of a smaller version of themselves, such as the factorial of a number or the sum of a list, and recursion lets the code follow the definition.
+Some problems are defined in terms of a smaller version of themselves, such as the factorial of a number or the sum of an array, and recursion lets the code follow the definition.
 
 Ballerina needs nothing special for recursion: any function can call itself.
 
@@ -120,7 +120,7 @@ isEven(10) // => true
 
 ## Recursion on data
 
-Recursion suits data that contains smaller data of the same shape, such as a string and its substrings, or an array, from the [Arrays concept][concept-arrays], and its slices:
+Recursion suits data that contains smaller data of the same shape, such as a string and its substrings:
 
 ```ballerina
 function reverse(string s) returns string {

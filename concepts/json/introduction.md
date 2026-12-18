@@ -1,12 +1,13 @@
 # Introduction
 
 JSON is the most common format for data sent between programs, such as the requests and responses of web services.
-Ballerina has a built-in `json` type for JSON values, and functions to read and write JSON text, and to turn JSON into records.
+Ballerina has a built-in `json` type for JSON values, and functions to read and write JSON text, and to turn JSON into records, from the [Records concept][concept-records].
 
 ## The `json` type
 
-`json` is a union type, as in the [Union Types concept][concept-union-types], of everything a JSON document can hold: nil, `boolean`, `int`, `float`, `decimal` (another kind of number, for exact decimal fractions), `string`, arrays of `json`, and maps of `json`, `map<json>`.
-JSON's `null` is nil, `()`, and JSON's objects are maps, as in the [Maps concept][concept-maps].
+`json` is a union type, as in the [Union Types concept][concept-union-types], of everything a JSON document can hold.
+That is nil, `boolean`, `int`, `float`, `decimal`, `string`, arrays of `json`, and maps of `json`, `map<json>`; `decimal` is another kind of number, for exact decimal fractions.
+JSON's `null` is nil, `()`, from the [Nil concept][concept-nil], and JSON's objects are maps, as in the [Maps concept][concept-maps].
 
 Map and array literals build JSON values directly; as in a record literal, keys can be written without quotes:
 
@@ -84,4 +85,6 @@ An optional field that is absent from the record is left out of the JSON.
 
 [concept-errors]: https://exercism.org/tracks/ballerina/concepts/errors
 [concept-maps]: https://exercism.org/tracks/ballerina/concepts/maps
+[concept-nil]: https://exercism.org/tracks/ballerina/concepts/nil
+[concept-records]: https://exercism.org/tracks/ballerina/concepts/records
 [concept-union-types]: https://exercism.org/tracks/ballerina/concepts/union-types

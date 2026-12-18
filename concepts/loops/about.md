@@ -45,7 +45,7 @@ A range expression gives a sequence of integers:
 | `a ..< b` | from `a` to `b - 1`   | `0 ..< 3`  | 0, 1, 2    |
 | `a ... b` | from `a` to `b`       | `1 ... 3`  | 1, 2, 3    |
 
-`..<` matches the indexes of an array, and the way `substring` and `slice` treat their end positions.
+`..<` matches the indexes of an array, and the way `slice` treats its end position.
 A range whose end comes before its start is empty, so `5 ..< 5` and `3 ... 1` give nothing.
 A range always counts up by one; to step by more, or count down, use `while`.
 

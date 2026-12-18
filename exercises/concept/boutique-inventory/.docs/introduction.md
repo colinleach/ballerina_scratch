@@ -57,7 +57,7 @@ string[] cheapestTwo = from Item item in inventory
 // => ["Socks", "Red Skirt"]
 ```
 
-A limit below 1 panics, so check for it first if it can happen.
+A limit below 1 stops the program with an error (it *panics*), so check for it first if it can happen.
 
 ### `collect` and aggregates
 

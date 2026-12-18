@@ -54,7 +54,7 @@ table<Player> key(name) board = table [
 ];
 ```
 
-Two records with the same key are a compile error here, `duplicate key found in table row`.
+Two records with the same key are a compile error here, such as `duplicate key found in table row key('name') : 'Dave'`.
 
 ## Adding records
 

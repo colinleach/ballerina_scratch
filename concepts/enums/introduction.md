@@ -1,7 +1,8 @@
 # Introduction
 
 An *enumeration*, or *enum*, names a fixed set of values, such as the suits of a deck of cards.
-It is declared outside any function, with `enum`, a name, and its *members* in braces:
+It is declared outside any function, with `enum`, a name, and its *members* in braces.
+An enum that `public` functions take or return is declared `public enum`, as in the exercise.
 
 ```ballerina
 enum Suit {

@@ -1,5 +1,9 @@
 [
   {
+    "url": "https://ballerina.io/learn/by-example/functions/",
+    "description": "Functions, by example"
+  },
+  {
     "url": "https://en.wikipedia.org/wiki/Recursion_(computer_science)",
     "description": "Recursion in computer science, on Wikipedia"
   },

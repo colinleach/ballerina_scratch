@@ -20,7 +20,7 @@ A literal can include the members of another array, with `...`:
 int[] more = [...cards, 3]; // => [5, 9, 7, 1, 3]
 ```
 
-`io:println` prints an array in a form much like a literal, `[5,9,7,1]`, and `toString()` gives the same as a string.
+`io:println`, from the `ballerina/io` module, prints an array in a form much like a literal, `[5,9,7,1]`.
 
 ## Indexing
 

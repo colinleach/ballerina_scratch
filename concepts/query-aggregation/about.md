@@ -110,7 +110,7 @@ The aggregate functions are those of the number modules, from the [Numbers conce
 | `min`    | the smallest value, optional             | `()`           |
 | `avg`    | the average, as a `decimal?` for `int`s  | `()`           |
 
-`avg` of `int` values gives a `decimal`, from the [Decimal concept][concept-decimal].
+`avg` of `int` values gives a `decimal`, a number type for exact decimal fractions, from the [Decimal concept][concept-decimal].
 `max`, `min` and `avg` give nil, from the [Nil concept][concept-nil], when there are no values, so their result type is optional:
 
 ```ballerina

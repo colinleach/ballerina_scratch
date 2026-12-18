@@ -5,7 +5,8 @@ public function scheduleAppointment(string appointment) returns time:Civil|error
 }
 
 public function hasPassed(time:Civil appointment) returns boolean|error {
-    return check time:utcFromCivil(appointment) < time:utcNow();
+    time:Utc utc = check time:utcFromCivil(appointment);
+    return utc < time:utcNow();
 }
 
 public function isAfternoonAppointment(time:Civil appointment) returns boolean {

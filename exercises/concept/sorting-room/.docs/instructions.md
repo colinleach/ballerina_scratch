@@ -17,7 +17,7 @@ public type FancyNumberBox record {|
 ```
 
 Jen writes every number with exactly one digit after the decimal point, whether it is an `int` or a `float`.
-The `toFixedString` function of the `float` module does this for a `float`: `x.toFixedString(1)` gives `x` with one decimal place, rounded to the nearest.
+The `toFixedString` function of the `float` module does this for a `float`: `x.toFixedString(1)` gives `x` with one decimal place, rounded to the nearest, with a value exactly halfway rounded to an even digit.
 
 ## 1. Describe simple numbers
 

@@ -138,6 +138,16 @@ function rejectsNegativeBatteryDrain() {
 }
 
 @test:Config {groups: ["task-4"]}
+function rejectsZeroBatteryDrain() {
+    Car|error car = new (5, 0);
+    if car is error {
+        test:assertEquals(car.message(), "Battery drain must be positive");
+    } else {
+        test:assertFail("new Car(5, 0) should be an error");
+    }
+}
+
+@test:Config {groups: ["task-4"]}
 function checksSpeedBeforeBatteryDrain() {
     Car|error car = new (-3, 0);
     if car is error {

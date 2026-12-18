@@ -6,7 +6,7 @@ The [Strings][ref-bbe-strings] example gives a short tour.
 ## String literals
 
 A string literal is written between double quotes: `"Hello"`.
-Single quotes do not make a string: in Ballerina, `'` starts a quoted identifier, which this syllabus does not cover.
+Single quotes do not make a string: in Ballerina, `'` starts a quoted identifier, as in `'from`, which the [Basics concept][concept-basics] shows.
 
 ### Escapes
 
@@ -97,8 +97,8 @@ So `s.substring(0, n)` is the first `n` characters of `s`, and `s.substring(n)` 
 A position below 0 or beyond the end of the string, or an `end` before `start`, panics:
 
 ```ballerina
-"abc".substring(2, 9) // panics: string index out of range
-greeting[20]          // panics: string index out of range
+"abc".substring(2, 9) // panics: string index out of range ...
+greeting[20]          // panics: string index out of range ...
 ```
 
 ### Searching
@@ -165,6 +165,7 @@ float:fromString("2.5") // => 2.5
 Since the string might not hold a number, they return an error value in that case, so their result has the type `int|error` or `float|error`.
 The [Errors concept][concept-errors] shows how to deal with it.
 
+[concept-basics]: https://exercism.org/tracks/ballerina/concepts/basics
 [concept-code-points]: https://exercism.org/tracks/ballerina/concepts/code-points
 [concept-conditionals]: https://exercism.org/tracks/ballerina/concepts/conditionals
 [concept-errors]: https://exercism.org/tracks/ballerina/concepts/errors

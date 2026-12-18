@@ -58,7 +58,6 @@ The module has no functions to add months or years, whose lengths vary: build a 
 A `time:Civil` is a record, from the [Records concept][concept-records], with the fields `year`, `month` (1 to 12), `day`, `hour` and `minute`, and some optional ones:
 
 - `second`, a `time:Seconds`, which is a `decimal`;
-
 - `utcOffset`, a record of `hours` and `minutes`, which says which time zone the time is in;
 - `timeAbbrev`, such as `"Z"`;
 - `dayOfWeek`, a `time:DayOfWeek`, from 0 for Sunday to 6 for Saturday, as the constants `time:SUNDAY` to `time:SATURDAY`.

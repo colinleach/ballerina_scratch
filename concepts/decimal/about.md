@@ -91,7 +91,7 @@ Converting infinity or NaN panics.
 `<float>` and `<int>` convert the other way.
 `<int>` rounds to the nearest integer, with halves to even, as it does for a `float`: `<int>2.5d` is `2`.
 
-`decimal:fromString("12.50")` reads a decimal from a string, and returns `decimal|error`, as `int:fromString` does in the [Strings concept][concept-strings].
+`decimal:fromString("12.50")` reads a decimal from a string, and returns `decimal|error`, since the string may not hold a number.
 
 ## Rounding
 
@@ -127,7 +127,6 @@ Use `float` for measurements and scientific calculations, where tiny errors do n
 The `decimal` module has no square roots, powers or trigonometry.
 
 [concept-numbers]: https://exercism.org/tracks/ballerina/concepts/numbers
-[concept-strings]: https://exercism.org/tracks/ballerina/concepts/strings
 [ref-bbe-decimal-type]: https://ballerina.io/learn/by-example/decimal-type/
 [ref-spec-decimal]: https://ballerina.io/spec/lang/2024R1/#section_5.2.4.2
 [wiki-decimal128]: https://en.wikipedia.org/wiki/Decimal128_floating-point_format

@@ -1323,8 +1323,8 @@
       "icon": "homoiconic"
     },
     {
-      "title": "Graphical",
-      "content": "Programs have both a textual syntax and an equivalent graphical form based on sequence diagrams.",
+      "title": "Built for integration",
+      "content": "Services, clients, JSON and XML are part of the language, so code that connects systems stays short.",
       "icon": "interactive"
     },
     {

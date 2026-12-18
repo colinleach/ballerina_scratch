@@ -103,6 +103,7 @@ function cleanCases() returns map<[string, string]> {
         "hyphens": ["my-long-id", "my_long_id"],
         "camelCase": ["myLongId", "my-long-id"],
         "punctuation next to the ranges unchanged": ["a@b[c/d:e", "a@b[c/d:e"],
-        "everything at once": ["9 cAbcΔ😀ω", "c-abc-δ😀?"]
+        "everything at once": ["9 cAbcΔ😀ω", "c-abc-δ😀?"],
+        "example from the instructions": ["  a2b Cd-ω😀  ", "ab-cd_?😀"]
     };
 }

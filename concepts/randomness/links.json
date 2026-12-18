@@ -4,6 +4,10 @@
     "description": "Random numbers, by example"
   },
   {
+    "url": "https://central.ballerina.io/ballerina/random/latest",
+    "description": "The API docs of the ballerina/random module"
+  },
+  {
     "url": "https://en.wikipedia.org/wiki/Pseudorandom_number_generator",
     "description": "Pseudorandom number generators, on Wikipedia"
   }

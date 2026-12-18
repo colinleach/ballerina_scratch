@@ -40,7 +40,8 @@ A dot reads a field, and assigning to it changes the field:
 ```ballerina
 p.x     // => 1
 p.x = 5;
-p       // => {x: 5, y: 2}
+p.y += 1;
+p       // => {x: 5, y: 3}
 ```
 
 ### Default values

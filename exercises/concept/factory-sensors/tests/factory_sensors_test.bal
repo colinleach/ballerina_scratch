@@ -82,8 +82,15 @@ function monitorMachineCases() returns map<[int, int?, string[]]> {
         "sensor broken": [52, (), ["sensor is broken"]],
         "overheating": [21, 540, ["overheating detected: 540 °C"]],
         "humidity too high and sensor broken": [100, (), ["humidity level check failed: 100%", "sensor is broken"]],
-        "humidity too high and overheating": [93, 521, ["humidity level check failed: 93%", "overheating detected: 521 °C"]]
+        "humidity too high and overheating": [93, 521, ["humidity level check failed: 93%", "overheating detected: 521 °C"]],
+        "example with humidity too high and overheating": [82, 521, ["humidity level check failed: 82%", "overheating detected: 521 °C"]],
+        "example with sensor broken": [42, (), ["sensor is broken"]]
     };
+}
+
+@test:Config {groups: ["task-3"]}
+function machineWithNoProblemsFromExample() {
+    test:assertEquals(monitorMachine(42, 450), ());
 }
 
 // Task 4: Read the humidity from text

@@ -60,7 +60,7 @@ int[] evenSquares = from int n in numbers
 A `let` clause declares a variable that later clauses can use:
 
 ```ballerina
-string[] withTax = from Item item in items
+string[] doubledPrices = from Item item in items
     let int total = item.price * 2
     where total > 65
     select item.name + " costs " + total.toString();

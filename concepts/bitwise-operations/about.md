@@ -9,7 +9,7 @@ The language specification describes [shift expressions][ref-spec-shift] and [bi
 
 ## Writing bit patterns
 
-Ballerina has no binary literals, such as Java's and Python's `0b1010`: `0b1010` is a compile error.
+Ballerina has no binary literals, such as Java's and Python's `0b1010`: `0b1010` is a compile error, with the puzzling message `undefined symbol 'b1010'`.
 Bit patterns are usually written in [hexadecimal][wiki-hexadecimal] instead, with `0x` or `0X` and the digits `0`–`9` and `a`–`f` (in either case), since each hex digit stands for exactly four bits:
 
 ```ballerina

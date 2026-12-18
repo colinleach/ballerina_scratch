@@ -13,5 +13,5 @@ public function canSignalPrisoner(boolean archerIsAwake, boolean prisonerIsAwake
 public function canFreePrisoner(boolean knightIsAwake, boolean archerIsAwake, boolean prisonerIsAwake,
         boolean petDogIsPresent) returns boolean {
     return (petDogIsPresent && !archerIsAwake)
-        || (prisonerIsAwake && !knightIsAwake && !archerIsAwake);
+        || (!petDogIsPresent && prisonerIsAwake && !knightIsAwake && !archerIsAwake);
 }

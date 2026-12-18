@@ -24,7 +24,11 @@ stock["gold"] ?: 0 // => 0
 ```
 
 `get(key)` gives the value as an `int`, but panics if the key is missing, stopping the program.
-Use it only for a key you know is there.
+Use it only for a key you know is there:
+
+```ballerina
+stock.get("coal") // => 1
+```
 
 `hasKey(key)` tests whether the map has a key:
 

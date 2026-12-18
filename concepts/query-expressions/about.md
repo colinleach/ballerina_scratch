@@ -65,7 +65,7 @@ A query can be written on one line, but `bal format` puts each clause on a line 
 A `let` clause declares a variable for the rest of the query, so that a value worked out once can be used in later clauses:
 
 ```ballerina
-string[] withTax = from Item item in items
+string[] doubledPrices = from Item item in items
     let int total = item.price * 2
     where total > 65
     select item.name + " costs " + total.toString();
