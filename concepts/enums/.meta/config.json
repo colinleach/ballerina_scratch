@@ -1,0 +1,7 @@
+{
+  "blurb": "Ballerina enums name a fixed set of string constants: declaring them, explicit member values, an enum as a union of singleton types, testing strings with is, and matching on members.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

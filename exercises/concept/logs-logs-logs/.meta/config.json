@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "logs_logs_logs.bal"
+    ],
+    "test": [
+      "tests/logs_logs_logs_test.bal"
+    ],
+    "exemplar": [
+      ".meta/reference/logs_logs_logs.bal"
+    ]
+  },
+  "forked_from": [
+    "csharp/logs-logs-logs"
+  ],
+  "blurb": "Learn about enums by parsing log levels and converting them to short codes."
+}

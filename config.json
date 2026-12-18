@@ -265,6 +265,19 @@
           "records"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "logs-logs-logs",
+        "name": "Logs, Logs, Logs!",
+        "uuid": "3c91b068-725a-4fb9-b742-c9a693545651",
+        "concepts": [
+          "enums"
+        ],
+        "prerequisites": [
+          "match",
+          "union-types"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1052,6 +1065,11 @@
       "uuid": "deef4881-5b4d-4cb3-9b99-2df9dde60b42",
       "slug": "sorting",
       "name": "Sorting"
+    },
+    {
+      "uuid": "b8318452-59a7-4c08-81f6-af6d85726590",
+      "slug": "enums",
+      "name": "Enums"
     }
   ],
   "key_features": [

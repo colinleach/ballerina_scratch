@@ -174,11 +174,13 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: Ballerina's `sort` never sorts in place, and its key function must be `isolated`, so it cannot read a local array for Julia's sort permutation.
   The exercise sorts `Order` records by quantity, then back by `id`, in place of Julia's permutation and inverse permutation.
 
-### `enums`
+### `enums` ✅
 
 - **Prerequisites**: `match`, `union-types`
 - **Teaches**: `enum` declarations, members as string constants, explicit member values, an enum as a union of singleton types, and `match` over an enum.
 - **Concept Exercise**: *Logs, Logs, Logs!* (`logs-logs-logs`, existing story, from `csharp/logs-logs-logs`, whose tasks fit better than Go's): parse log levels into an enum, and convert them to short codes.
+- **Note**: The stub declares the `LogLevel` enum, since the tests use its members; task 1 gives the members their log codes as values, in place of C#'s task of writing the enum.
+  Ballerina 2201.13 does not check that a `match` covers every member of an enum.
 
 ### `decimal`
 
