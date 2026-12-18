@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "regular_chatbot.bal"
+    ],
+    "test": [
+      "tests/regular_chatbot_test.bal"
+    ],
+    "exemplar": [
+      ".meta/reference/regular_chatbot.bal"
+    ]
+  },
+  "forked_from": [
+    "julia/regular-chatbot"
+  ],
+  "blurb": "Learn about regular expressions by helping a chatbot understand its users."
+}

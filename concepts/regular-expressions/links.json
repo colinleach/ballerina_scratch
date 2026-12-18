@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://ballerina.io/learn/by-example/regexp-type/",
+    "description": "The RegExp type, by example"
+  },
+  {
+    "url": "https://ballerina.io/learn/by-example/regexp-match-operations/",
+    "description": "RegExp match operations, by example"
+  },
+  {
+    "url": "https://ballerina.io/learn/by-example/regexp-find-operations/",
+    "description": "RegExp find operations, by example"
+  },
+  {
+    "url": "https://ballerina.io/learn/by-example/regexp-replace-operations/",
+    "description": "RegExp replace operations, by example"
+  },
+  {
+    "url": "https://regex101.com/",
+    "description": "Regex101, to try out regular expressions"
+  }
+]

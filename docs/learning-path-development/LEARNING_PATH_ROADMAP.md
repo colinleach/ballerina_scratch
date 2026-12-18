@@ -247,11 +247,12 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *GitHup API* (`githup-api`, existing story, from `elm/githup-api`): read pull-request comments from a code-hosting site's JSON, and write a new comment back as JSON.
 - **Note**: The stub declares `User`, and a `Comment` with only some of its fields, which task 4 completes; the record types do the work of most of Elm's decoders.
 
-### `regular-expressions`
+### `regular-expressions` ✅
 
 - **Prerequisites**: `nil`
 - **Teaches**: Regular expression literals `` re `...` ``, `isFullMatch`, `find` and `findAll`, capture groups with `findGroups`, `replace` and `replaceAll`, and `split`.
 - **Concept Exercise**: *Regular Chatbot* (`regular-chatbot`, existing story, from `julia/regular-chatbot`): check commands and phone numbers, remove emojis, and extract links.
+- **Note**: Task 5 (greeting by name) practises `findGroups`; `split`, `replace` and `find` are in `about.md` only. In 2201.13, groups that take no part in a match are dropped from `Groups`, which `about.md` warns about.
 
 ### `bitwise-operations`
 

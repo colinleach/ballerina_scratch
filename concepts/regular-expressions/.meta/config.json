@@ -1,0 +1,7 @@
+{
+  "blurb": "Ballerina has regular expressions built in: re `...` literals checked by the compiler, isFullMatch, find and findAll with spans, capturing groups with findGroups, replace and replaceAll, and split.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

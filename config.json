@@ -379,6 +379,18 @@
           "errors"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "regular-chatbot",
+        "name": "Regular Chatbot",
+        "uuid": "78874e4f-4829-4251-8fcf-ec35de44fc29",
+        "concepts": [
+          "regular-expressions"
+        ],
+        "prerequisites": [
+          "nil"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1211,6 +1223,11 @@
       "uuid": "13a29cdb-e0df-4943-9a0e-dfefb42ea08b",
       "slug": "json",
       "name": "JSON"
+    },
+    {
+      "uuid": "5bc66e02-360c-436a-aac3-207016eb23bc",
+      "slug": "regular-expressions",
+      "name": "Regular Expressions"
     }
   ],
   "key_features": [
