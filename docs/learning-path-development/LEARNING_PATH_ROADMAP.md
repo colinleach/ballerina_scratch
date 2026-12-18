@@ -282,7 +282,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Booking up for Beauty* (`booking-up-for-beauty`, existing story, from `julia/booking-up-for-beauty`, adapted): parse, check and describe appointment dates.
 - **Note**: `ballerina/time` parses only RFC 3339, so task 1 parses `"2023-07-25T13:45:00Z"` instead of Julia's US format (decided 2026-12-18). A new task 6, `reminderTime`, practises `time:utcAddSeconds`.
 
-### `xml`
+### `xml` ✅
 
 - **Prerequisites**: `query-expressions`
 - **Teaches**: The `xml` type, XML literals and templates, XML sequences, element names, attributes and `data()`, navigation such as `x/<tag>`, and queries over XML.

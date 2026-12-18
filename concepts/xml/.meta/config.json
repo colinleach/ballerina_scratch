@@ -1,0 +1,7 @@
+{
+  "blurb": "Ballerina has XML built in: the xml type is a sequence of elements, text, comments and processing instructions, written with xml templates, navigated with x/<tag> and x/**/<tag>, read with data() and attribute access, and queried like any sequence.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://ballerina.io/learn/by-example/xml-data-model/",
+    "description": "The XML data model, by example"
+  },
+  {
+    "url": "https://ballerina.io/learn/by-example/xml-templates/",
+    "description": "XML templates, by example"
+  },
+  {
+    "url": "https://ballerina.io/learn/by-example/xml-navigation/",
+    "description": "XML navigation, by example"
+  },
+  {
+    "url": "https://ballerina.io/learn/by-example/xml-access/",
+    "description": "XML access, by example"
+  },
+  {
+    "url": "https://ballerina.io/spec/lang/2024R1/#section_6.36",
+    "description": "XML navigation expressions in the language specification"
+  }
+]
