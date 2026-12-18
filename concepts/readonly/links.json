@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://ballerina.io/learn/by-example/immutability/",
+    "description": "Immutability, by example"
+  },
+  {
+    "url": "https://ballerina.io/learn/by-example/readonly-type/",
+    "description": "The readonly type, by example"
+  },
+  {
+    "url": "https://ballerina.io/spec/lang/2024R1/#section_5.6.5",
+    "description": "The readonly type in the language specification"
+  },
+  {
+    "url": "https://ballerina.io/spec/lang/2024R1/#section_5.6.8",
+    "description": "Intersection types in the language specification"
+  }
+]

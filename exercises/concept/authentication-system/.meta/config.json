@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "authentication_system.bal"
+    ],
+    "test": [
+      "tests/authentication_system_test.bal"
+    ],
+    "exemplar": [
+      ".meta/reference/authentication_system.bal"
+    ]
+  },
+  "forked_from": [
+    "csharp/authentication-system"
+  ],
+  "blurb": "Learn about read-only values by making an authentication system's identities safe from tampering."
+}

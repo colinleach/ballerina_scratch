@@ -98,6 +98,7 @@ style tables fill:#0f0
 
 records --readonly--> readonly["authentication-system"]
 maps --readonly--> readonly["authentication-system"]
+style readonly fill:#0f0
 
 errors --objects--> objects["jedliks-toys"]
 

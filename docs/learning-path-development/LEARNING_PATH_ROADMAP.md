@@ -215,11 +215,14 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: The story fits: the score board is a `table<Player> key(name)`, and the functions change it in place instead of returning it.
   Task 2 replaces an existing player's score (`put`), and task 4 adds a missing player (`hasKey`); JavaScript specifies neither.
 
-### `readonly`
+### `readonly` ✅
 
 - **Prerequisites**: `records`, `maps`
-- **Teaches**: `final` variables, `readonly` and intersection types such as `Account & readonly`, `cloneReadOnly()` and `isReadOnly()`, the compile errors and panics when changing an immutable value, and how `const` differs from `final`.
+- **Teaches**: `final` variables, `readonly` and intersection types such as `Account & readonly`, `cloneReadOnly()` and the test `is readonly` (`isReadOnly()` is deprecated in 2201.13), the compile errors and panics when changing an immutable value, and how `const` differs from `final`.
 - **Concept Exercise**: *Authentication System* (`authentication-system`, existing story, from `csharp/authentication-system`, adapted to records and maps): make account data that cannot be tampered with.
+- **Note**: C#'s tasks are refactorings, which tests cannot check, so each task is a function whose result can be checked: a read-only admin and map of developers, `freeze`, `canEdit` and `withEmail`.
+  `final` and `const` are taught but not tested.
+  In 2201.13, reading a field after `is readonly` narrows a record variable crashes the compiler, so no task needs it.
 
 ### `objects`
 

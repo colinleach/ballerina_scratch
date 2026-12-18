@@ -329,6 +329,19 @@
           "maps"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "authentication-system",
+        "name": "Authentication System",
+        "uuid": "14caae85-7e3e-403f-8fc0-27189ec9f0f7",
+        "concepts": [
+          "readonly"
+        ],
+        "prerequisites": [
+          "records",
+          "maps"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1141,6 +1154,11 @@
       "uuid": "c8211235-12b3-43bc-ab05-cc9a654ed555",
       "slug": "tables",
       "name": "Tables"
+    },
+    {
+      "uuid": "1813f69f-4188-4c36-bc1f-e362c3e05a7a",
+      "slug": "readonly",
+      "name": "Readonly"
     }
   ],
   "key_features": [

@@ -1,0 +1,7 @@
+{
+  "blurb": "final stops a variable being assigned again; a read-only value, of a type such as Identity & readonly, cannot change at all. Covers const, cloneReadOnly(), the is readonly test, and the compile errors and panics that guard read-only values.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}
