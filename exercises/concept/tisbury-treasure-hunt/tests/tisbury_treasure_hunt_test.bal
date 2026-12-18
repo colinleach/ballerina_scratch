@@ -78,12 +78,12 @@ function compareEntriesCases() returns map<[[string, string], [string, [string, 
             ["Spiky Rocks", ["3", "D"], "Yellow"],
             false
         ],
-        "Brass Spyglass not at Hidden Spring, in the same row": [
+        "Brass Spyglass not at Hidden Spring but in the same row": [
             ["Brass Spyglass", "4B"],
             ["Hidden Spring (Island of Mystery)", ["4", "E"], "Yellow"],
             false
         ],
-        "Angry Monkey Figurine not at Abandoned Lighthouse, in the same column": [
+        "Angry Monkey Figurine not at Abandoned Lighthouse but in the same column": [
             ["Angry Monkey Figurine", "5B"],
             ["Abandoned Lighthouse", ["4", "B"], "Blue"],
             false

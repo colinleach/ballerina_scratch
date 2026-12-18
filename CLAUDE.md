@@ -115,8 +115,10 @@ How it and the test runner behave shapes what an exercise can ask for:
 
 ### Concept exercises and concepts
 
-The plan for the syllabus will be in `docs/learning-path-development/LEARNING_PATH_ROADMAP.md`, where a ✅ marks the concepts already written; keep it in step with `concepts/` and `config.json`.
-It does not exist yet: the `syllabus-design` skill creates it.
+The plan for the syllabus is `docs/learning-path-development/LEARNING_PATH_ROADMAP.md`, where a ✅ marks the concepts already written; keep it in step with `concepts/` and `config.json`.
+Every concept in it is written.
+`docs/learning-path-development/STATUS.md` records decisions made outside the roadmap, what is known about the real test runner, and deferred work; keep it up to date when you decide or defer something.
+`docs/learning-path-development/syllabus-review.md` is the report of the last whole-syllabus review.
 The syllabus is strictly one concept per concept exercise.
 `lasagna` (concept `basics`) is the first, and the model for the rest.
 

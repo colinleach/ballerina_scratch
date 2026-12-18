@@ -18,7 +18,7 @@
   | batch-7 | recursion, randomness, dates-times, xml (docs only) |
   | structure | order, docs-only concepts, track files, consistency, difficulty, checks, readiness |
 
-- **Raw reports**: `/tmp/claude-1000/s/151109855733/scratchpad/review/reports/` (unedited).
+- **Raw reports**: kept only in a temporary scratch directory, not in the repository.
 - **Checking findings**: every Must Fix was reproduced with `bal run --offline` or checked against the files (see the table). No finding was dropped; one detail was corrected (the structure reviewer gave the corrupted hints file as 55 KB; it is 497 KB).
 
 ## Summary
@@ -375,6 +375,11 @@ On 2026-12-18 the user chose to apply the Must Fix items and the Suggestions, bu
 - Left as they are, as judgement calls:
   - the `text` and `json` fences, which mark content that is not Ballerina code;
   - githup-api's joke task titles, which are inherited from Elm.
+
+### After the review
+
+- Test case names without commas, after a run of the real test runner (2026-12-18): see `STATUS.md`.
+- Deferred work, and decisions not recorded in the roadmap, are collected in `STATUS.md`.
 
 ### Not applied
 - Suggestions about practice exercises (`practices` and `prerequisites`, and `practices: ["xml"]`), as the user chose.

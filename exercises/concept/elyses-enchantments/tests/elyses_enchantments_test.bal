@@ -127,13 +127,13 @@ function checkSizeOfStackTest(int[] stack, int stackSize, boolean expected) {
 
 function checkSizeOfStackCases() returns map<[int[], int, boolean]> {
     return {
-        "empty stack, size 0": [[], 0, true],
-        "empty stack, size 1": [[], 1, false],
-        "one card, size 0": [[7], 0, false],
-        "one card, size 1": [[7], 1, true],
-        "one card, size 2": [[7], 2, false],
-        "four cards, size 3": [[2, 4, 6, 8], 3, false],
-        "four cards, size 4": [[2, 4, 6, 8], 4, true],
-        "four cards, size 15": [[2, 4, 6, 8], 15, false]
+        "empty stack and size 0": [[], 0, true],
+        "empty stack and size 1": [[], 1, false],
+        "one card and size 0": [[7], 0, false],
+        "one card and size 1": [[7], 1, true],
+        "one card and size 2": [[7], 2, false],
+        "four cards and size 3": [[2, 4, 6, 8], 3, false],
+        "four cards and size 4": [[2, 4, 6, 8], 4, true],
+        "four cards and size 15": [[2, 4, 6, 8], 15, false]
     };
 }

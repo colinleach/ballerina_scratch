@@ -101,6 +101,7 @@ In `exercises/concept/<slug>/`, where `<snake>` is the slug with `-` replaced by
   A test's function name is all the student sees of it on the website, so make it say what is tested, in camelCase, under about 60 characters, without the task number.
   Aim for 3 or more tests per task, including edge cases from the instructions.
   For a table of cases, use a `dataProvider` that returns a map from a short description of each case to its arguments and expected result, as `annalyns-infiltration` does: each case is reported as `<test function>#<description>`, which names the failing case for the student.
+  Write descriptions without commas: the test runner URL-encodes them, so `"archer awake, with dog"` reaches the student as `archer awake%2C with dog`; write `"archer awake with dog"` instead.
   Where a task returns an error, test that the result `is error`, and its `message()` if the instructions specify it.
   Declare nothing at the top level of the test file that a student might also declare, such as a helper function, a constant or a type: the tests share the solution's module, and a name in both is a compile error, which fails every test.
   Write values inline instead; where a declaration cannot be avoided, give it a name no student would choose, such as `testTabCharacter`.

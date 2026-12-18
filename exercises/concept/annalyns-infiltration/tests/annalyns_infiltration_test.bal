@@ -57,21 +57,21 @@ function freePrisonerOption(boolean knightIsAwake, boolean archerIsAwake, boolea
 
 function freePrisonerOptionCases() returns map<[boolean, boolean, boolean, boolean, boolean]> {
     return {
-        "nobody awake, no dog": [false, false, false, false, false],
-        "nobody awake, with dog": [false, false, false, true, true],
-        "prisoner awake, no dog": [false, false, true, false, true],
-        "prisoner awake, with dog": [false, false, true, true, true],
-        "archer awake, no dog": [false, true, false, false, false],
-        "archer awake, with dog": [false, true, false, true, false],
-        "archer and prisoner awake, no dog": [false, true, true, false, false],
-        "archer and prisoner awake, with dog": [false, true, true, true, false],
-        "knight awake, no dog": [true, false, false, false, false],
-        "knight awake, with dog": [true, false, false, true, true],
-        "knight and prisoner awake, no dog": [true, false, true, false, false],
-        "knight and prisoner awake, with dog": [true, false, true, true, true],
-        "knight and archer awake, no dog": [true, true, false, false, false],
-        "knight and archer awake, with dog": [true, true, false, true, false],
-        "everyone awake, no dog": [true, true, true, false, false],
-        "everyone awake, with dog": [true, true, true, true, false]
+        "nobody awake without dog": [false, false, false, false, false],
+        "nobody awake with dog": [false, false, false, true, true],
+        "prisoner awake without dog": [false, false, true, false, true],
+        "prisoner awake with dog": [false, false, true, true, true],
+        "archer awake without dog": [false, true, false, false, false],
+        "archer awake with dog": [false, true, false, true, false],
+        "archer and prisoner awake without dog": [false, true, true, false, false],
+        "archer and prisoner awake with dog": [false, true, true, true, false],
+        "knight awake without dog": [true, false, false, false, false],
+        "knight awake with dog": [true, false, false, true, true],
+        "knight and prisoner awake without dog": [true, false, true, false, false],
+        "knight and prisoner awake with dog": [true, false, true, true, true],
+        "knight and archer awake without dog": [true, true, false, false, false],
+        "knight and archer awake with dog": [true, true, false, true, false],
+        "everyone awake without dog": [true, true, true, false, false],
+        "everyone awake with dog": [true, true, true, true, false]
     };
 }

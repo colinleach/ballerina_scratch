@@ -98,7 +98,7 @@ Keep such a finding if it shows a real difficulty for students, and mention the 
 
 ### 5. Write the combined report
 
-Write `syllabus-review.md` in the repository root, and leave it uncommitted.
+Write `docs/learning-path-development/syllabus-review.md`, and leave it uncommitted.
 If it already exists, ask before replacing it.
 
 1. **Method**: date, commit, scope, batches and checks.

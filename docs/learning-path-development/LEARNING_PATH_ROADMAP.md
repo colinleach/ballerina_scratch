@@ -24,18 +24,21 @@ It is planned and built with Claude Code skills: `syllabus-design` writes and up
   The `numbers` exercise cannot use any branching.
 - **Network features (decided, 2026-12-17)**: services, listeners and clients are left out of the syllabus.
   They test badly without a network, and the track's practice exercises already cover them.
-- **Concurrency**: workers, `start` and `wait`, futures, `lock` and `isolated` are left out for now.
+- **Concurrency (deferred)**: workers, `start` and `wait`, futures, `lock` and `isolated` are left out for now.
   They could come back as one or two concepts after `objects`, if a story can be tested reliably.
+  The syllabus review (2026-12-18) named concurrency, and services and clients, as the biggest gaps, since two of the track's six key features depend on them; it also found that `do { } on fail` and printing with `io:println` are taught nowhere.
+  Adding any of these is a job for `syllabus-design`.
 - **`xml` (decided, 2026-12-17)**: docs only, since few students will need it and no existing story fits.
 - **`decimal` (decided, 2026-12-17)**: its own concept, after `loops`, rather than part of `numbers`, so that `numbers` stays at `int` and `float`.
 - **`query-expressions` (decided, 2026-12-17)**: split in two, since one exercise could not practise all of it: `query-expressions` keeps `from`, `where`, `let` and `select`, and `query-aggregation` takes `order by`, `limit`, `collect`, `group by` and `do`.
 - **`higher-order-functions` (decided, 2026-12-17)**: *Cheese Club*, as on the Julia and Scheme tracks, rather than Go's *Expenses*, which needs records.
-- **Types in stubs**: a test that builds a record, or calls a method, does not compile unless the stub already declares the type.
+- **Types in stubs (decided per exercise)**: a test that builds a record, or calls a method, does not compile unless the stub already declares the type.
   But writing the type is much of what `records`, `objects` and `object-types` teach.
-  Decide for each when its exercise is written; the Fortran track's choices (in `../fortran_scratch/docs/learning-path-development/LEARNING_PATH_ROADMAP.md`) are a starting point.
+  Each exercise's choice is in its **Note** below and its `.meta/design.md`: for example, `need-for-speed` declares empty records that the tests fill with `cloneWithType`, `jedliks-toys` declares the class without fields, and `githup-api` has the student complete a record.
 - **`json` story (decided, 2026-12-17)**: *GitHup API*, from Elm, the only JSON concept exercise on any track.
-- **Test results**: the test runner reports only pass or fail with a message (version 1 of the interface), so the website cannot show tests under their tasks.
+- **Test results (deferred)**: the test runner reports only pass or fail with a message (version 1 of the interface), so the website cannot show tests under their tasks.
   Concept exercises work with this, but launching them is better after the runner supports version 3.
+  A run of the real runner in Docker (2026-12-18) is described in `STATUS.md`, in this directory.
 
 Streams, `transaction`, annotations, configurable variables and the many kinds of binding pattern are left out, or covered only in the `about.md` of a related concept.
 
@@ -158,6 +161,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
   `about.md` also covers included record parameters.
 - **Concept Exercise**: *Lasagna Master* (`lasagna-master`, existing story, from `go/lasagna-master`): estimate preparation time, quantities and scaling for a recipe; `preparationTime` has a default average time, and `quantities` takes its layers as a rest parameter, as in Swift's version.
 - **Note**: `loops` was added to the prerequisites, since counting layers and scaling amounts need loops.
+  The stub must declare the default and the rest parameter, or the tests do not compile, so a new task 5, `planLasagna` (added after the syllabus review, 2026-12-18), has the student's own code call `preparationTime` without its default argument and `quantities` with a spread array.
 
 ### `higher-order-functions` ✅
 
@@ -173,7 +177,8 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: `sort`, which returns a new sorted array, with `array:ASCENDING` and `array:DESCENDING`, sorting by a key function, sorting records by a field, and which types can be sorted.
 - **Concept Exercise**: *Ordering Ordeal* (`ordering-ordeal`, existing story, from `julia/ordering-ordeal`): sort quantities, customers and a production schedule.
 - **Note**: Ballerina's `sort` never sorts in place, and its key function must be `isolated`, so it cannot read a local array for Julia's sort permutation.
-  The exercise sorts `Order` records by quantity, then back by `id`, in place of Julia's permutation and inverse permutation.
+  The exercise sorts `Order` records by quantity in task 3, in place of Julia's permutation.
+  Task 4 sorted them back by `id` until the syllabus review (2026-12-18) found that it repeated task 3; it now sorts by customer, then by `id`, which needs two sorts and relies on stability.
 
 ### `enums` ✅
 
@@ -223,6 +228,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: C#'s tasks are refactorings, which tests cannot check, so each task is a function whose result can be checked: a read-only admin and map of developers, `freeze`, `canEdit` and `withEmail`.
   `final` and `const` are taught but not tested.
   In 2201.13, reading a field after `is readonly` narrows a record variable crashes the compiler, so no task needs it.
+  Since the syllabus review (2026-12-18), task 5's instructions and hint say that no `is readonly` test is needed, so that students do not meet the crash.
 
 ### `objects` ✅
 
@@ -257,10 +263,10 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 ### `bitwise-operations` ✅
 
 - **Prerequisites**: `conditionals`
-
 - **Teaches**: `&`, `|`, `^` and `~`, the shifts `<<`, `>>` and `>>>`, and hexadecimal literals such as `0xFF` (Ballerina has no binary literals).
 - **Concept Exercise**: *Secrets* (`secrets`, existing story, from `julia/secrets`): shift, set, flip and clear bits.
 - **Note**: A new task 5, `isBitSet`, practises `1 << n` and the precedence of `&` below `!=`.
+  The prerequisite was `numbers` until the syllabus review (2026-12-18) found that task 5 needs `==` or `!=`, which `conditionals` teaches.
 
 ### `recursion` ✅
 
@@ -286,6 +292,8 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 ### `xml` ✅
 
 - **Prerequisites**: `query-expressions`, `string-templates`, `errors`
-
 - **Teaches**: The `xml` type, XML literals and templates, XML sequences, element names, attributes and `data()`, navigation such as `x/<tag>`, and queries over XML.
 - **Concept Exercise**: None: docs only
+- **Note**: Nothing on the website leads to a docs-only concept, since no exercise unlocks it; `json/about.md` links it (since 2026-12-18).
+  Its prerequisites were widened from `query-expressions` after the syllabus review found that its introduction uses string templates and `check`.
+  Still open: making the practice exercise `basics-transformation-xml` practise `xml`, or writing a concept exercise for it.

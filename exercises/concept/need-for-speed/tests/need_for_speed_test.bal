@@ -14,8 +14,8 @@ function newCarTest(int speed, int batteryDrain, map<int> expected) {
 
 function newCarCases() returns map<[int, int, map<int>]> {
     return {
-        "speed 5, drain 2": [5, 2, {speed: 5, batteryDrain: 2, battery: 100, distance: 0}],
-        "speed 12, drain 7": [12, 7, {speed: 12, batteryDrain: 7, battery: 100, distance: 0}]
+        "speed 5 and drain 2": [5, 2, {speed: 5, batteryDrain: 2, battery: 100, distance: 0}],
+        "speed 12 and drain 7": [12, 7, {speed: 12, batteryDrain: 7, battery: 100, distance: 0}]
     };
 }
 
@@ -58,11 +58,11 @@ function driveCases() returns map<[map<int>, map<int>]> {
             {speed: 5, batteryDrain: 5, battery: 4, distance: 0},
             {speed: 5, batteryDrain: 5, battery: 4, distance: 0}
         ],
-        "some distance driven, battery drained": [
+        "some distance driven and battery drained": [
             {speed: 5, batteryDrain: 3, battery: 2, distance: 1},
             {speed: 5, batteryDrain: 3, battery: 2, distance: 1}
         ],
-        "some distance driven, full battery": [
+        "some distance driven and full battery": [
             {speed: 5, batteryDrain: 3, battery: 100, distance: 1},
             {speed: 5, batteryDrain: 3, battery: 97, distance: 6}
         ]

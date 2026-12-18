@@ -85,6 +85,7 @@ If a check cannot run, say so; never report it as passed.
 - The test file imports `ballerina/test`, and tests the tasks in order.
 - Every test is in exactly one group, `task-N`, with its task's number, and no test has `enable: false`.
 - Each test function's name says what it tests, in camelCase, under about 60 characters, without the task number: it is all the student sees of a failing test.
+- A `dataProvider`'s case descriptions have no commas: the test runner shows a comma as `%2C`.
 - The actual value comes first in every `test:assertEquals`, then the expected one.
 - The test file declares no top-level name that a student's solution might also declare, such as a helper function, constant or type: the tests share the solution's module, and the clash is a compile error that fails every test.
   Check that the exemplar's names do not clash, and think of names a student might choose.

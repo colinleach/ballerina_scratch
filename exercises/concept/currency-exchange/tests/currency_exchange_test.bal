@@ -95,12 +95,12 @@ function exchangeableValueTest(float budget, float exchangeRate, int spread, int
 
 function exchangeableValueCases() returns map<[float, float, int, int, int]> {
     return {
-        "127.25 at rate 1.2, spread 10, bills of 20": [127.25, 1.2, 10, 20, 80],
-        "127.25 at rate 1.2, spread 10, bills of 5": [127.25, 1.2, 10, 5, 95],
-        "100000 at rate 10.61, spread 10, bills of 1": [100000.0, 10.61, 10, 1, 8568],
-        "1500 at rate 0.84, spread 25, bills of 40": [1500.0, 0.84, 25, 40, 1400],
-        "470000 at rate 1050, spread 30, bills of 10000000000": [470000.0, 1050.0, 30, 10000000000, 0],
-        "470000 at rate 0.00000009, spread 30, bills of 700": [470000.0, 0.00000009, 30, 700, 4017094016600],
-        "425.33 at rate 0.0009, spread 30, bills of 700": [425.33, 0.0009, 30, 700, 363300]
+        "127.25 at rate 1.2 with spread 10 in bills of 20": [127.25, 1.2, 10, 20, 80],
+        "127.25 at rate 1.2 with spread 10 in bills of 5": [127.25, 1.2, 10, 5, 95],
+        "100000 at rate 10.61 with spread 10 in bills of 1": [100000.0, 10.61, 10, 1, 8568],
+        "1500 at rate 0.84 with spread 25 in bills of 40": [1500.0, 0.84, 25, 40, 1400],
+        "470000 at rate 1050 with spread 30 in bills of 10000000000": [470000.0, 1050.0, 30, 10000000000, 0],
+        "470000 at rate 0.00000009 with spread 30 in bills of 700": [470000.0, 0.00000009, 30, 700, 4017094016600],
+        "425.33 at rate 0.0009 with spread 30 in bills of 700": [425.33, 0.0009, 30, 700, 363300]
     };
 }
